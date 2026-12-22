@@ -155,9 +155,13 @@ def robot(c,x,y,e,t):
     c.save();c.translate(x,y);c.scale(e,e)
     for X in(-110,0,110):circ(c,X,-30,32,(40,42,54));circ(c,X,-30,14,(130,136,150));linea(c,X,-30,0,-80,(150,156,170),1,9)
     caja(c,-130,-150,260,66,8,(214,206,190),(140,126,110));linea(c,60,-150,60,-270,(180,184,196),1,12);c.translate(60,-280);c.rotate(8*math.sin(t*.8));caja(c,-44,-30,88,46,8,(226,226,232),(150,150,160));circ(c,34,-8,12,(40,80,140));c.restore()
+def rojo(c,x,y,R):
+    """Convierte una esfera gris con cráteres en Marte: óxido y casquete polar."""
+    c.save();q=skia.Path();q.addCircle(x,y,R+1);c.clipPath(q,True);cap=pin((205,205,205),.55,blur=R*.02);forma_=skia.Path();r=np.random.default_rng(5);P=[(x+R*.34*math.cos(i*pi/12)*(1+.14*(r.random()-.5)),y-R*.945+R*.10*math.sin(i*pi/12)*(1+.3*(r.random()-.5))) for i in range(24)];forma_.addPoly([skia.Point(*k) for k in P],True)
+    p=pin((255,132,78));p.setBlendMode(skia.BlendMode.kMultiply);c.drawCircle(x,y,R+2,p);p=pin((120,46,20),.35);p.setBlendMode(skia.BlendMode.kScreen);cl=lin(x-R,y,x+R,y,(255,150,90),(0,0,0));p.setShader(cl);c.drawCircle(x,y,R,p);c.drawPath(forma_,cap);c.restore()
 def marte(m,t,q):
     t0=q(1)-.4;t5=q(5)-.35;t6=q(6)-.35
-    if t<t0:m.cielo(140+t*.3,4,.6,.8);m.esfera(1200,540,lerp(260,340,sm(t,0,t0)),2,rot=t*.03,T=t,L=(-.8,.3,.5),A=(.93,.48,.27),B=(.45,.2,.12));c=m.lienzo(.4);capitulo(c,6,"Un atardecer azul",t);return
+    if t<t0:m.cielo(140+t*.3,4,.6,.8);R=lerp(260,340,sm(t,0,t0));m.esfera(1200,540,R,3,rot=1.9+t*.02,T=t,L=(-.7,.3,.65),base=.03);c=m.lienzo(.35);rojo(c,1200,540,R);capitulo(c,6,"Un atardecer azul",t);return
     if t>=t6:
         m.cielo(180+t*.3,4,.6,.8);m.esfera(520,540,330,1,T=t);x=lerp(700,1020,sm(t,t6,q.d));m.esfera(x,480,70,2,rot=t*.1,T=t,L=(-.3,.1,-.9),A=(.4,.6,.9),B=(.2,.3,.5));c=m.lienzo(.5);circ(c,x,480,76,CI,.8,7,16);L=ap(t,q(6,.35),q.d)
         for i,(co,n,_) in enumerate(AR):caja(c,1260+i*90,560,84,170*(.5 if i in(1,4) else 1),4,co,None,L)
