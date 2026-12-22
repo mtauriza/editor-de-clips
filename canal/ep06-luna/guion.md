@@ -37,7 +37,7 @@ Duración: 8:03
 
 - `1:48` Al principio, hace más de cuatro mil millones de años, la Luna giraba mucho más rápido.
 - `1:55` Y estaba muchísimo más cerca. En el cielo de aquella Tierra joven, se habría visto enorme.
-- `2:03` La gravedad de la Tierra tira con más fuerza del lado cercano que del lejano. Eso la estira un poquito, como si fuera de goma.
+- `2:02` La gravedad de la Tierra tira con más fuerza del lado cercano que del lejano. Eso la estira un poquito, como si fuera de goma.
 - `2:12` Se le forma un bulto. Pero como la Luna giraba rápido, el bulto se adelantaba y quedaba fuera de línea.
 - `2:21` Entonces la Tierra tiraba de él hacia atrás, una y otra vez. Como una mano que frena una rueda.
 - `2:29` El giro se fue haciendo más lento, hasta que el bulto quedó apuntando siempre hacia nosotros.
@@ -53,7 +53,7 @@ Duración: 8:03
 - `3:06` Cuando para nosotros hay Luna nueva, y no la vemos, el otro lado está completamente iluminado.
 - `3:14` En la Luna, el día dura unas dos semanas. Y la noche, otras dos.
 - `3:20` De día la superficie supera los cien grados. De noche baja a más de ciento cincuenta bajo cero.
-- `3:28` Así que cuando alguien te hable del lado oscuro, ya sabes: oscuro, no. Misterioso, sí.
+- `3:27` Así que cuando alguien te hable del lado oscuro, ya sabes: oscuro, no. Misterioso, sí.
 
 ## 3:36 · Pausa
 
@@ -66,12 +66,12 @@ Duración: 8:03
 **En pantalla:** Sonda soviética fotografía la cara oculta; comparación de caras; sonda china con satélite de enlace.
 
 - `3:51` En mil novecientos cincuenta y nueve, una sonda soviética llamada Luna tres pasó por detrás y sacó las primeras fotos.
-- `4:00` Eran borrosas. Pero mostraban algo que nadie esperaba: el otro lado es completamente distinto.
+- `3:59` Eran borrosas. Pero mostraban algo que nadie esperaba: el otro lado es completamente distinto.
 - `4:08` La cara que vemos tiene grandes manchas oscuras. Son llanuras de lava que se enfrió hace miles de millones de años.
 - `4:17` El lado oculto casi no tiene. Está cubierto de cráteres, uno encima del otro.
 - `4:24` Una parte de la explicación es que allí la corteza es más gruesa, y a la lava le costó más salir. Pero todavía se investiga por qué.
 - `4:34` En dos mil diecinueve, una sonda china fue la primera en posarse allí. Y necesitó un satélite de ayuda, porque desde ese lado no se puede hablar directo con la Tierra.
-- `4:46` La propia Luna tapa la señal.
+- `4:45` La propia Luna tapa la señal.
 
 ## 4:50 · ¿De dónde salió la Luna?
 
@@ -80,9 +80,9 @@ Duración: 8:03
 - `4:51` Pero ¿cómo llegó la Luna hasta ahí? La historia es bastante violenta.
 - `4:56` La explicación más aceptada dice que la Tierra recién nacida chocó con otro planeta, del tamaño de Marte.
 - `5:05` El golpe derritió buena parte de la Tierra y lanzó una cantidad enorme de roca al espacio.
-- `5:12` Esos restos quedaron dando vueltas, se fueron juntando, y formaron la Luna.
+- `5:11` Esos restos quedaron dando vueltas, se fueron juntando, y formaron la Luna.
 - `5:18` Una gran pista son las rocas que trajeron los astronautas: son sorprendentemente parecidas a las de aquí.
-- `5:26` O sea que la Luna no es una visitante. En buena medida, es un pedazo de nuestra propia casa.
+- `5:25` O sea que la Luna no es una visitante. En buena medida, es un pedazo de nuestra propia casa.
 - `5:33` Y un detalle para los más observadores: la Luna se balancea un poquito mientras gira, como si dijera que no con la cabeza.
 - `5:42` Gracias a ese vaivén, con paciencia, desde la Tierra se llega a ver casi el sesenta por ciento de su superficie.
 
