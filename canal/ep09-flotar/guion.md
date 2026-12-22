@@ -108,5 +108,5 @@ Duración: 8:03
 - `7:06` Dos. Ese empuje es igual al peso del agua que apartas.
 - `7:11` Y tres. No importa solo cuánto pesas, sino cuánto lugar ocupas. Por eso flota un barco de acero.
 - `7:20` La próxima vez que entres a una piscina, mira cómo sube el agua. Estás viendo lo mismo que vio Arquímedes hace más de dos mil años.
-- `7:30` Si te gustó, dale me gusta, compártelo y suscríbete. Y cuéntanos: ¿qué objeto te sorprendió que flotara?
+- `7:31` Si te gustó, dale me gusta, compártelo y suscríbete. Y cuéntanos: ¿qué objeto te sorprendió que flotara?
 - `7:39` En el próximo episodio, la pregunta más grande de todas: ¿cómo va a terminar el universo? Hasta entonces. Y recuerda: ahora lo sabes.
