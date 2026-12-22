@@ -27,9 +27,12 @@ def giro(m,t,q):
         m.cielo(0,0,.6,0.);c=m.lienzo(0);velo(c,1,(16,24,48));x0,x1,y0,y1=460,1460,110,990;P=[((x0,y0,x1,y0+26),CO,"norte"),((x1-26,y0,x1,y1),AM,"este"),((x0,y1-26,x1,y1),VE,"sur"),((x0,y0,x0+26,y1),CI,"oeste")]
         k=0 if t<q(1,.1) else sm(t,q(1,.1),q(2,.9));cx,cy=960,550;c.drawRect(skia.Rect.MakeLTRB(x0,y0,x1,y1),pin((44,56,92)));[c.drawLine(x0,y0+i*80,x1,y0+i*80,pin((34,44,76),1,2)) for i in range(1,11)]
         z=2*pi*k+pi/2;px,py=cx+290*math.cos(z),cy+290*math.sin(z);esp={0:2,1:3,2:0,3:1}[int(((math.degrees(z)-90+45)%360)//90)]
-        for i,(r,co,n) in enumerate(P):c.drawRect(skia.Rect.MakeLTRB(*r),pin(co,1 if (i==esp and k>0) else .55))
+        for i,(r,co,n) in enumerate(P):
+            v=(math.exp(-(((t-q(2,.9))*1.6-[2,3,0,1][i])%4-.5)**2*6) if k>=1 else 0);c.drawRect(skia.Rect.MakeLTRB(*r),pin(co,1 if (i==esp and 0<k<1) else .55+.45*v));c.drawRect(skia.Rect.MakeLTRB(*r),pin(co,.8*v,blur=16)) if v>.02 else None
         circ(c,cx,cy,290,BL,.3,3,dash=(10,12));caja(c,cx-44,cy-44,88,88,12,(170,116,76),(120,80,52));caja(c,cx-44,cy-58,88,18,8,(130,86,56))
-        c.save();c.translate(px,py);c.rotate(math.degrees(z)+180);c.drawOval(skia.Rect.MakeLTRB(-30,-62,30,62),pin(CI));bola(c,0,0,38,(120,84,60));c.drawPath(skia.Path().moveTo(34,-14).lineTo(56,0).lineTo(34,14).close(),pin((226,176,140)));c.restore()
+        
+        if k<=0:u=(t*.8)%1;circ(c,px,py,50+50*u,CI,.7*(1-u),4);[linea(c,px,py-90-60*j-40*((t*1.2)%1)*0,px,py-120-60*j,(226,176,140),.35+.35*math.sin(t*5-j*1.4),6) for j in range(2)]
+        c.save();c.translate(px,py);c.rotate(math.degrees(z)+180);c.scale(1+.035*math.sin(t*3),1+.035*math.sin(t*3));c.drawOval(skia.Rect.MakeLTRB(-30,-62,30,62),pin(CI));bola(c,0,0,38,(120,84,60));c.drawPath(skia.Path().moveTo(34,-14).lineTo(56,0).lineTo(34,14).close(),pin((226,176,140)));c.restore()
         flecha(c,px-46*0+(px-cx)*.2,py+(py-cy)*.2,px+(px-cx)*.42,py+(py-cy)*.42,(P[esp][1]),(1 if 0<k<1 else 0)*.9,8);texto(c,"tu espalda",px+(px-cx)*.33+(170 if abs(px-cx)<150 else 0),py+(py-cy)*.33+(10 if abs(px-cx)<150 else -40),30,BL,1 if .02<k<.98 else 0,"Bold")
         capitulo(c,1,"Gira, pero con truco",t);subir(c,"tú también giraste: 1 vuelta",960,1048,t,q(3,.35),t4,z=62,p="ExtraBold",co=AM);return
     m.cielo(90+t*.2,6,.6,.6);t6=q(6)-.3
