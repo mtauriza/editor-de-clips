@@ -64,7 +64,7 @@ def helado(m,t,q):
     if t<t3:
         k=sm(t,q(1,.1),q(2,.2));e=lerp(.75,4.5,k**1.6);m.cielo(30,10,.6,.0);campo(m,e,t,luz=1-.9*k,tin=lerp_c((.9,.9,1.),(1.,.35,.2),k) if k>.02 else None);galaxia(m,960,520,lerp(170,360,k),.5,-.3,1+t*.03);c=m.lienzo(.5);persona(c,960,1060,.001,CI) if False else None;subir(c,"como barcos en el horizonte",960,120,t,q(1,.5),q(2)-.1,z=52,p="Bold");subir(c,"¿no existe nada más?",960,120,t,q(2,.6),t3,z=60,p="Bold",co=HI)
     elif t<t4:
-        k=sm(t,t3,q(3,.7));m.cielo(0,0,.6,0);galaxia(m,960,520,440,.5,-.3,1+t*.02,1-.72*k,lerp_c((.8,.9,1.),(1.,.4,.22),k));m.esfera(1530,300,90,1,T=t*.4,alfa=sm(t,q(3,.5),q(3,.65)),luz=.55);c=m.lienzo(.5);texto(c,"enana roja",1530,470,40,RO,sm(t,q(3,.55),q(3,.7)),"Bold")
+        k=sm(t,t3,q(3,.7));m.cielo(0,0,.6,0);galaxia(m,960,520,440,.5,-.3,1+t*.02,1-.72*k,lerp_c((.8,.9,1.),(1.,.4,.22),k));m.esfera(1530,300,90,1,T=t*.4,alfa=sm(t,q(3,.5),q(3,.65)),luz=.55);c=m.lienzo(.5);w=lambda u:col(tuple(lerp(255,v,u) for v in(255,92,54)),1);p=pin(BL);p.setShader(skia.GradientShader.MakeRadial(skia.Point(1530,300),200,[w(1),w(1),w(0)],[0,.6,1]));p.setBlendMode(skia.BlendMode.kMultiply);c.drawCircle(1530,300,200,p);texto(c,"enana roja",1530,470,40,RO,sm(t,q(3,.55),q(3,.7)),"Bold")
     elif t<t5:
         m.cielo(0,0,.6,0);c0=1;r=np.random.default_rng(4);k=(t-q(4))/(q.f[4]-q.i[4]);c=m.lienzo(.5)
         for i in range(60):f=.05+.75*r.random();z=1-sm(k,f-.08,f);circ(c,120+1680*r.random(),130+760*r.random(),3+6*r.random(),(255,110,70),z*.9,glow=14)
