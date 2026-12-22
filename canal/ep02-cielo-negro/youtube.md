@@ -1,0 +1,60 @@
+# ¿Por qué el cielo de noche es negro?
+
+## Título
+¿Por qué el cielo de noche es negro?
+
+## Descripción (copiar y pegar)
+```
+El universo está lleno de estrellas. Entonces, ¿por qué la noche es oscura? La respuesta parece obvia, pero esconde una de las pistas más importantes sobre el origen del universo: la paradoja de Olbers.
+
+👍 Si te gustó, dale me gusta, compártelo y suscríbete a @ahoralose_ciencia: el cielo y la Tierra, explicados simple.
+
+CAPÍTULOS
+0:00 La pregunta
+0:47 La respuesta fácil no alcanza
+1:37 Un bosque sin fin
+2:39 ¿Y si algo tapa la luz?
+3:37 La luz llega tarde
+4:41 El universo tuvo un comienzo
+5:45 El cielo no es negro del todo
+6:59 Lo que nos llevamos
+
+SOBRE ESTE VIDEO
+Animaciones originales, hechas para explicar: los tamaños y las distancias no siempre están a escala.
+Narración con voz sintética. Música original.
+Texturas de la Tierra y la Luna: NASA.
+
+#CieloNocturno #ParadojaDeOlbers #Astronomía
+```
+
+## Etiquetas
+cielo nocturno, paradoja de Olbers, astronomía, Big Bang, fondo cósmico de microondas, velocidad de la luz, universo observable, divulgación científica
+
+## Ajustes
+- Categoría: Educación · Idioma: español · No es contenido creado para niños
+- Miniatura: `miniatura.jpg` · Subtítulos: `subtitulos_es.srt`
+- Pantalla final: últimos 12 segundos, con un video a la izquierda, otro a la derecha y el botón de suscripción en el centro
+- Comentario fijado: ¿alguna vez te lo habías preguntado?
+
+## Shorts
+
+### shorts/short1.mp4
+**Título:** El cielo debería cegarnos #Shorts
+
+**Descripción:** ¿Por qué el cielo de noche es negro? Míralo completo en @ahoralose_ciencia. #CieloNocturno #ParadojaDeOlbers #Astronomía
+
+**Video relacionado:** enlázalo con el episodio completo.
+
+### shorts/short2.mp4
+**Título:** Mirar lejos es mirar el pasado #Shorts
+
+**Descripción:** ¿Por qué el cielo de noche es negro? Míralo completo en @ahoralose_ciencia. #CieloNocturno #ParadojaDeOlbers #Astronomía
+
+**Video relacionado:** enlázalo con el episodio completo.
+
+### shorts/short3.mp4
+**Título:** El eco del nacimiento del universo #Shorts
+
+**Descripción:** ¿Por qué el cielo de noche es negro? Míralo completo en @ahoralose_ciencia. #CieloNocturno #ParadojaDeOlbers #Astronomía
+
+**Video relacionado:** enlázalo con el episodio completo.

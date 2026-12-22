@@ -2,6 +2,8 @@
 import math,numpy as np,skia
 from motor import W,H
 from dibujo import *
+from comunes import *
+import guion as G
 pi=math.pi
 def fmt(v):return f"{v:,.0f}".replace(",",".")
 class Q:
@@ -311,10 +313,6 @@ def cierre(m,t,q):
         im=skia.Image.fromarray(m.buf.copy(),skia.kRGBA_8888_ColorType);p=pin(BL,k);b=.1+26*k;p.setImageFilter(skia.ImageFilters.Blur(b,b));c.drawImage(im,0,0,skia.SamplingOptions(),p)
         a=ap(t,q(4,.3),e1);texto(c,"2019 · M87*",960,150,60,AM,a,"ExtraBold");texto(c,"Telescopio del Horizonte de Sucesos",960,204,32,BL,a,"Medium");texto(c,"Recreación ilustrativa, no es la fotografía original",960,1010,26,GR,a,"Medium");velo(c,max(1-sm(t,e0+.6,e0+1.2),sm(t,e1-.7,e1-.1)),(0,0,0));return
     k=sm(t,0,q.d);m.bh(lerp(24,46,k),lerp(10,18,k),200+t*.7,t,fov=.42,off=(lerp(.42,0,sm(t,e0,e1)),0));c=m.lienzo(.5)
-    for i,(A,B,co) in enumerate((("No es una aspiradora","es un lugar sin salida",CI),("El tamaño importa","pequeño: espagueti · gigante: ni lo notas",AM),("El tiempo es personal","depende de dónde estés",CO))):
-        a=ap(t,q(1+i,.02),e0+.5);y=240+i*220
-        if a>0:
-            x=90-50*(1-sm(t,q(1+i,.02),q(1+i,.02)+.7));panel(c,x,y,830,170,a,op=.82);circ(c,x+88,y+85,44,co,a);texto(c,str(i+1),x+88,y+104,54,(8,12,24),a,"ExtraBold",sombra=False);texto(c,A,x+165,y+80,42,BL,a,"Bold","l");texto(c,B,x+165,y+126,29,GR,a,"Medium","l")
-    velo(c,max(sm(t,e0,e0+.6)*(t<e1),1-sm(t,e1-.1,e1+.7) if t>=e1-.1 else 0),(0,0,0))
-    subir(c,"¿Te animarías a cruzar?",960,200,t,q(6,.6),q(7,-.0)-.1,z=64,p="ExtraBold",co=AM)
-    a=sm(t,q(7,.02),q(7,.02)+.8);velo(c,a*.62);texto(c,"PRÓXIMO EPISODIO",960,400,34,AM,a,"Bold");texto(c,"¿Por qué el cielo de noche",960,510,76,BL,a,"ExtraBold");texto(c,"es negro?",960,604,76,BL,a,"ExtraBold")
+    cierre_comun(c,t,q,G.IDEAS,G.PROX);velo(c,max(sm(t,e0,e0+.6)*(t<e1),1-sm(t,e1-.1,e1+.7) if t>=e1-.1 else 0),(0,0,0))
+def mini(m):
+    m.bh(19,9,20,6.,fov=.36,off=(.36,.0),brillo=.7);c=m.lienzo(.6,1.1);astronauta(c,1090,860,1.05,1.5,24);return c

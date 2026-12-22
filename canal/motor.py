@@ -2,6 +2,7 @@
 import os,numpy as np,moderngl,skia,math
 from PIL import Image
 W,H=1920,1080
+GW,GH=(1920,1080) if os.environ.get('FONDO_COMPLETO') else (1280,720)  # resolución de los fondos; la capa vectorial siempre va a 1080p
 AQUI=os.path.dirname(os.path.abspath(__file__))
 VS="#version 330\nin vec2 p;out vec2 uv;void main(){uv=p;gl_Position=vec4(p,0,1);}"
 SKY="""
@@ -37,8 +38,8 @@ void main(){vec4 c=vec4(0);vec2 h=vec2(1./1920.,1./1080.)*.5;
  if(AA==1)c=shade(uv);else{c+=shade(uv+h*vec2(-1,-.4));c+=shade(uv+h*vec2(.4,-1));c+=shade(uv+h*vec2(1,.4));c+=shade(uv+h*vec2(-.4,1));c*=.25;}o=c;}"""
 F_SKY="#version 330\nin vec2 uv;out vec4 o;"+SKY+"uniform mat3 cam;uniform float fov,skyk;void main(){o=vec4(skyk*cielo(normalize(cam*vec3(uv*vec2(1.7777778,1.)*fov,1.))),1);}"
 F_SPH="""#version 330
-in vec2 uv;out vec4 o;uniform sampler2D tex,noc,noi;uniform vec2 c;uniform float R,T,rot,tilt,alfa,luz;uniform int modo;uniform vec3 L,A,B;
-void main(){vec2 p=(uv*vec2(960,540)-c)/R;float d=length(p);float px=1.5/R;
+in vec2 uv;out vec4 o;uniform sampler2D tex,noc,noi,lun;uniform float luzb;uniform vec2 c;uniform float R,T,rot,tilt,alfa,luz;uniform int modo;uniform vec3 L,A,B;
+void main(){vec2 p=(uv*vec2(960,540)-c)/R;float d=length(p);float px=1.9/R;
  if(modo==1){float n0=texture(noi,vec2(atan(p.y,p.x)/6.283*2.+T*.004,.15*d-T*.01)).r;float e=max(d,1.);float g=exp(-(e-1.)*4.5)*.9+.22/(e*e)*(.6+.8*n0);
   vec3 h=vec3(1.,.45,.1)*g*smoothstep(3.6,1.2,d);
   if(d<1.){float z=sqrt(1.-d*d);vec2 q=vec2(atan(p.x,z)/6.283+rot,asin(p.y)/3.1416);
@@ -47,7 +48,7 @@ void main(){vec2 p=(uv*vec2(960,540)-c)/R;float d=length(p);float px=1.5/R;
   o=vec4(h*luz*alfa,(d<1.?alfa:0.));return;}
  if(d>1.35){discard;}
  vec3 atm=modo==0?vec3(.25,.55,1.):A*.4;vec3 l=normalize(L);
- float ld=dot(normalize(vec3(p,.25)),l);vec3 ha=atm*exp(-(d-1.)*22.)*smoothstep(-.35,.7,ld)*(modo==0?.9:.15)*step(1.,d);
+ float ld=dot(normalize(vec3(p,.25)),l);vec3 ha=(modo==3?0.:1.)*atm*exp(-(d-1.)*22.)*smoothstep(-.35,.7,ld)*(modo==0?.9:.15)*step(1.,d);
  float m=smoothstep(1.+px,1.-px,d);vec3 col=ha;
  if(d<1.+px){float z=sqrt(max(0.,1.-d*d));vec3 n=vec3(p,z);float ct=cos(tilt),st=sin(tilt);vec3 k=vec3(n.x,ct*n.y+st*n.z,ct*n.z-st*n.y);
   float lon=atan(k.x,k.z)/6.2831853+rot,lat=asin(clamp(k.y,-1.,1.))/3.14159265;float di=dot(n,l),day=smoothstep(-.08,.3,di);vec3 s;
@@ -55,6 +56,7 @@ void main(){vec2 p=(uv*vec2(960,540)-c)/R;float d=length(p);float px=1.5/R;
    float cl=smoothstep(.52,.78,.65*textureLod(noi,vec2(lon*2.+T*.0006,lat*1.6),0.).r+.35*textureLod(noi,vec2(lon*6.,lat*5.),0.).g);
    e=mix(e,vec3(.95),cl*.75);float sp=pow(max(0.,dot(reflect(-l,n),vec3(0,0,1))),24.)*.10*(1.-cl);
    s=e*max(di,0.)*1.25*day+sp+ng*(1.-day)*(1.-cl*.7)*vec3(1.,.75,.45);s+=atm*pow(1.-z,2.6)*day*.95;}
+  else if(modo==3){vec3 e=pow(textureLod(lun,vec2(lon+.5,lat+.5),0.).rgb,vec3(1.7));s=e*(max(di,0.)*1.35+luzb)*mix(vec3(1),A,.0)+vec3(0);}
   else{float bn=textureLod(noi,vec2(lon*.7,lat*2.),0.).r;float ba=.5+.5*sin(lat*42.+bn*5.);s=mix(A,B,mix(bn,ba,.55))*(max(di,0.)*1.1+.015)+A*pow(1.-z,3.)*day*.25;}
   col=mix(col,s,m);}
  o=vec4(col*luz*alfa,m*alfa);}"""
@@ -115,14 +117,14 @@ class Motor:
         for n,f in dict(bh=F_BH,sky=F_SKY,sph=F_SPH,rio=F_RIO,bri=F_BRI,blu=F_BLU,post=F_POST).items():
             p=x.program(vertex_shader=VS,fragment_shader=f);s.pr[n]=(p,x.vertex_array(p,[(s.vb,"2f","p")]))
         ft=lambda w,h,t="f2":x.framebuffer([x.texture((w,h),4,dtype=t)])
-        s.hdr=ft(W,H);s.b=[ft(W//4,H//4),ft(W//4,H//4),ft(W//16,H//16),ft(W//16,H//16)];s.out=x.framebuffer([x.texture((W,H),4)])
+        s.hdr=ft(GW,GH);s.b=[ft(W//4,H//4),ft(W//4,H//4),ft(W//16,H//16),ft(W//16,H//16)];s.out=x.framebuffer([x.texture((GW,GH),4)])
         for f in s.b:f.color_attachments[0].repeat_x=f.color_attachments[0].repeat_y=False
         c=cache+"/cielo.npy"
         if not os.path.exists(c):np.save(c+f".{os.getpid()}.npy",hacer_cielo());os.replace(c+f".{os.getpid()}.npy",c)
         k=np.load(c);s.t={};s.t["sky"]=x.texture((4096,2048),3,k.astype("f2").tobytes(),dtype="f2")
         n=np.dstack([ruido(1024,1.45,3),ruido(1024,1.2,4)]);s.t["noi"]=x.texture((1024,1024),2,n.astype("f2").tobytes(),dtype="f2")
-        for n,f in (("tex","earth-blue-marble.jpg"),("noc","earth-night.jpg")):
-            im=Image.open(AQUI+"/ep01-agujero-negro/assets/"+f).convert("RGB").transpose(Image.FLIP_TOP_BOTTOM);s.t[n]=x.texture(im.size,3,im.tobytes())
+        for n,f in (("tex","earth-blue-marble.jpg"),("noc","earth-night.jpg"),("lun","luna.jpg")):
+            im=Image.open(AQUI+"/assets/"+f).convert("RGB").transpose(Image.FLIP_TOP_BOTTOM);s.t[n]=x.texture(im.size,3,im.tobytes())
         s.NA,s.NP,s.PM=2048,944,3*np.pi;s.t["lut"]=x.texture((s.NA,s.NP),1,dtype="f4");s.t["esc"]=x.texture((s.NA,1),1,dtype="f4")
         for k in("lut","esc"):s.t[k].repeat_x=s.t[k].repeat_y=False
         s.t["esc"].filter=(moderngl.NEAREST,moderngl.NEAREST)
@@ -149,14 +151,15 @@ class Motor:
         s.run("bh",s.hdr,D=D,amax=amax,fov=fov,T=T,disco=disco,brillo=brillo,nphi=float(s.NP),phimax=s.PM,rout=rout,skyk=skyk,off=off,cam=m,cpos=pos,AA=AA)
     def cielo(s,az=0,el=10,fov=.6,k=1.):
         a,e=math.radians(az),math.radians(el);s.run("sky",s.hdr,cam=mirar(np.array([math.cos(e)*math.cos(a),math.sin(e),math.cos(e)*math.sin(a)])),fov=fov,skyk=k)
-    def esfera(s,x,y,R,modo=0,rot=0.,tilt=.35,T=0.,L=(-.7,.35,.55),A=(1,1,1),B=(1,1,1),alfa=1.,luz=1.):
+    def esfera(s,x,y,R,modo=0,rot=0.,tilt=.35,T=0.,L=(-.7,.35,.55),A=(1,1,1),B=(1,1,1),alfa=1.,luz=1.,base=.012):
         s.x.enable(moderngl.BLEND);s.x.blend_func=(moderngl.ONE,moderngl.ONE_MINUS_SRC_ALPHA)
-        s.run("sph",s.hdr,c=(x-W/2,H/2-y),R=float(R),modo=modo,rot=rot,tilt=tilt,T=T,L=L,A=A,B=B,alfa=alfa,luz=luz);s.x.disable(moderngl.BLEND)
+        s.run("sph",s.hdr,c=(x-W/2,H/2-y),R=float(R),modo=modo,rot=rot,tilt=tilt,T=T,L=L,A=A,B=B,alfa=alfa,luz=luz,luzb=base);s.x.disable(moderngl.BLEND)
     def rio(s,T,oscuro=0.):s.run("rio",s.hdr,T=T,oscuro=oscuro)
     def lienzo(s,bloom=.5,expo=1.):
         a=lambda f:f.color_attachments[0];b=s.b
         s.run("bri",b[0],{"a":a(s.hdr)});s.run("blu",b[1],{"a":a(b[0])},d=(4/W,0.));s.run("blu",b[0],{"a":a(b[1])},d=(0.,4/H))
         s.run("blu",b[2],{"a":a(b[0])},d=(16/W,0.));s.run("blu",b[3],{"a":a(b[2])},d=(0.,16/H))
         s.n+=1;s.run("post",s.out,{"a":a(s.hdr),"b1":a(b[0]),"b2":a(b[3])},bloom=bloom,expo=expo,seed=float(s.n%64))
-        s.buf[:]=np.frombuffer(s.out.read(components=4),"u1").reshape(H,W,4)[::-1];s.buf[...,3]=255
-        s.sf=skia.Surface(s.buf,colorType=skia.kRGBA_8888_ColorType);return s.sf.getCanvas()
+        g=np.frombuffer(s.out.read(components=4),"u1").reshape(GH,GW,4);k=skia.Image.frombytes(g.tobytes(),(GW,GH),skia.kRGBA_8888_ColorType,skia.kOpaque_AlphaType)
+        s.sf=skia.Surface(s.buf,colorType=skia.kRGBA_8888_ColorType);c=s.sf.getCanvas();c.save();c.translate(0,H);c.scale(W/GW,-H/GH)
+        c.drawImage(k,0,0,skia.SamplingOptions(skia.FilterMode.kLinear));c.restore();return c

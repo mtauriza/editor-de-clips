@@ -10,6 +10,7 @@ ESCENAS = [
  "Hoy vamos a hacer ese viaje, paso a paso, y sin una sola fórmula.",
  "Y te adelanto algo: lo más extraño no es lo que le pasa a tu cuerpo. Es lo que le pasa al tiempo.",
 ]),
+("intro","Presentación","Logo animado del canal.",[]),
 ("escape", "Qué es un agujero negro", "La Tierra; lanzamientos de una pelota; contadores de velocidad de escape; la Tierra se comprime hasta una canica.", [
  "Empecemos por algo conocido. Lanza una pelota hacia arriba: sube, se frena, y vuelve a caer.",
  "Si la lanzas más fuerte, llega más alto. Pero siempre vuelve.",
@@ -61,6 +62,9 @@ ESCENAS = [
  "A esa distancia, tus pies y tu cabeza están prácticamente igual de lejos. La diferencia de gravedad entre ellos es tan pequeña que ni la notarías.",
  "Es como pararse en una colina suave, en lugar de hacerlo al borde de un precipicio.",
 ]),
+("cta","Pausa","Botones animados: me gusta, compartir y suscribirse.",[
+ "Si te está gustando el viaje, dale me gusta, compártelo con alguien curioso y suscríbete. Seguimos, porque ahora viene lo más extraño.",
+]),
 ("tiempo", "El tiempo se rompe", "Dos relojes: nave lejana y astronauta. El del astronauta se frena; su imagen se enrojece y se apaga.", [
  "Así que elegimos el gigante. Tú caes, y una amiga te observa desde una nave, a una distancia segura.",
  "Los dos llevan relojes idénticos. Y aquí empieza lo verdaderamente extraño.",
@@ -101,9 +105,17 @@ ESCENAS = [
  "Y tres. El tiempo no es igual para todos. Depende de dónde estés.",
  "Lo más increíble es que esto no es ciencia ficción. En dos mil diecinueve, vimos por primera vez la imagen de uno: una sombra, rodeada de luz, tal como predecían las ecuaciones.",
  "Quizás nunca viajemos a un agujero negro. Pero con lápiz, papel y curiosidad, ya hemos llegado hasta su orilla.",
- "Si te gustó este viaje, suscríbete, y cuéntanos en los comentarios: ¿te animarías a cruzar?",
- "En el próximo episodio: ¿por qué el cielo de noche es negro, si está lleno de estrellas? Nos vemos allá arriba.",
+ "Si te gustó el viaje, dale me gusta, compártelo y suscríbete. Y cuéntanos en los comentarios: ¿te animarías a cruzar?",
+ "En el próximo episodio: ¿por qué el cielo de noche es negro, si está lleno de estrellas? Hasta entonces. Y recuerda: ahora lo sabes.",
 ]),
 ]
+TONO=0
+SFX=[("cruce",0,.3,"brillo")]
+IDEAS=[("No es una aspiradora","es un lugar sin salida"),("El tamaño importa","pequeño: espagueti · gigante: ni lo notas"),("El tiempo es personal","depende de dónde estés")]
+PROX=["¿Por qué el cielo de noche","es negro?"]
+MINI=["¿Y SI","CAES","ADENTRO?"]
+SHORTS=[("espagueti",2,7,"Así te estiraría un agujero negro"),("tiempo",5,9,"Para ella nunca caes. Para ti, sí"),("cruce",2,7,"El río que explica un agujero negro")]
 if __name__=="__main__":
     n=[len(" ".join(e[3]).split()) for e in ESCENAS]; print(n,sum(n))
+DESCRIPCION="Un viaje paso a paso hacia un agujero negro, sin fórmulas: por qué no son aspiradoras, qué es la espaguetización, por qué conviene elegir uno gigante y qué le pasa a tu reloj al acercarte."
+ETIQUETAS="agujeros negros, astronomía, física, relatividad, espaguetización, horizonte de sucesos, Sagitario A, M87, espacio, divulgación científica"

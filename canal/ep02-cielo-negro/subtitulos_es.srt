@@ -1,0 +1,474 @@
+1
+00:00:01,400 --> 00:00:06,651
+Sal a la calle esta noche y mira
+hacia arriba. ¿Qué color ves?
+
+2
+00:00:07,501 --> 00:00:11,418
+Negro. Tan obvio que casi
+nadie se pregunta por qué.
+
+3
+00:00:12,268 --> 00:00:15,569
+Pero piénsalo un momento.
+El universo está lleno
+
+4
+00:00:15,569 --> 00:00:19,214
+de estrellas. Miles de
+millones de miles de millones.
+
+5
+00:00:20,064 --> 00:00:24,551
+Si hay tantas, ¿por qué no vemos una
+estrella en cada punto del cielo?
+
+6
+00:00:25,401 --> 00:00:30,596
+El cielo entero debería brillar como la
+superficie del Sol. De día y de noche.
+
+7
+00:00:31,446 --> 00:00:35,067
+Y sin embargo, está oscuro.
+Esa oscuridad esconde una
+
+8
+00:00:35,067 --> 00:00:38,483
+de las pistas más grandes
+sobre el origen de todo.
+
+9
+00:00:48,133 --> 00:00:53,390
+Vamos primero con la respuesta fácil: de
+noche está oscuro porque no está el Sol.
+
+10
+00:00:54,240 --> 00:00:57,555
+Es cierto, pero solo a
+medias. La Tierra gira, y
+
+11
+00:00:57,555 --> 00:01:01,146
+durante unas horas quedamos
+en el lado de la sombra.
+
+12
+00:01:01,996 --> 00:01:04,896
+De día, el aire desparrama la luz del Sol
+
+13
+00:01:04,896 --> 00:01:08,502
+en todas direcciones, y el
+cielo entero se ilumina.
+
+14
+00:01:09,352 --> 00:01:14,768
+En la Luna, que no tiene aire, el
+cielo es negro incluso al mediodía.
+
+15
+00:01:15,618 --> 00:01:20,804
+O sea que el color natural del espacio
+es el negro. Lo raro es el cielo azul.
+
+16
+00:01:21,654 --> 00:01:25,023
+Pero eso no resuelve el
+misterio. Porque de noche
+
+17
+00:01:25,023 --> 00:01:28,461
+el Sol no está, pero todas
+las demás estrellas sí.
+
+18
+00:01:29,311 --> 00:01:35,682
+Y son soles. Cada una de ellas. La pregunta
+correcta es: ¿dónde está toda esa luz?
+
+19
+00:01:38,433 --> 00:01:41,983
+Imagina que estás en medio
+de un bosque pequeño. Entre
+
+20
+00:01:41,983 --> 00:01:45,204
+los árboles puedes ver el
+campo que hay más allá.
+
+21
+00:01:46,054 --> 00:01:51,453
+Ahora imagina que el bosque no termina
+nunca. Mires hacia donde mires, tarde o
+
+22
+00:01:51,453 --> 00:01:54,083
+temprano tu vista choca con un tronco.
+
+23
+00:01:54,933 --> 00:01:58,333
+No queda ni un solo
+hueco. Solo ves madera.
+
+24
+00:01:59,183 --> 00:02:04,614
+Con las estrellas debería pasar lo mismo.
+Si el universo fuera infinito y eterno,
+
+25
+00:02:04,614 --> 00:02:08,570
+cada línea que sale de tus ojos
+terminaría en una estrella.
+
+26
+00:02:09,420 --> 00:02:12,898
+Es verdad que las lejanas
+se ven más débiles.
+
+27
+00:02:12,898 --> 00:02:16,839
+Pero también hay muchas más
+cuanto más lejos miras.
+
+28
+00:02:17,689 --> 00:02:21,167
+Una cosa compensa
+exactamente a la otra. Cada
+
+29
+00:02:21,167 --> 00:02:24,877
+capa del bosque aporta la
+misma cantidad de luz.
+
+30
+00:02:25,727 --> 00:02:30,633
+Y si sumas infinitas capas, el
+resultado es un cielo cegador.
+
+31
+00:02:31,483 --> 00:02:34,390
+A esto se lo llama la
+paradoja de Olbers, por
+
+32
+00:02:34,390 --> 00:02:37,942
+el astrónomo alemán que la
+hizo famosa hace dos siglos.
+
+33
+00:02:40,700 --> 00:02:44,359
+Quizás estás pensando: a
+lo mejor hay algo en el
+
+34
+00:02:44,359 --> 00:02:48,248
+medio que tapa la luz. Nubes
+de polvo, por ejemplo.
+
+35
+00:02:49,098 --> 00:02:55,517
+Es una muy buena idea. De hecho, fue la
+explicación que propuso el propio Olbers.
+
+36
+00:02:56,367 --> 00:03:02,400
+Y el polvo existe. Esas manchas oscuras de
+la Vía Láctea son justamente eso: polvo
+
+37
+00:03:02,400 --> 00:03:04,755
+que tapa las estrellas de atrás.
+
+38
+00:03:05,605 --> 00:03:08,977
+Pero no funciona. Piensa
+en una piedra junto a
+
+39
+00:03:08,977 --> 00:03:12,861
+una fogata: primero está
+fría, pero se va calentando.
+
+40
+00:03:13,711 --> 00:03:16,486
+Si el polvo recibiera luz de las estrellas
+
+41
+00:03:16,486 --> 00:03:19,987
+durante una eternidad, se
+calentaría y se calentaría.
+
+42
+00:03:20,837 --> 00:03:23,862
+Hasta que terminaría
+brillando tanto como las
+
+43
+00:03:23,862 --> 00:03:27,357
+propias estrellas. El cielo
+seguiría siendo cegador.
+
+44
+00:03:28,207 --> 00:03:33,838
+Entonces, si nada tapa la luz, solo
+queda una posibilidad: una de nuestras
+
+45
+00:03:33,838 --> 00:03:36,045
+suposiciones está equivocada.
+
+46
+00:03:38,799 --> 00:03:44,155
+Aquí viene la pieza clave. La luz es
+rapidísima, pero no es instantánea.
+
+47
+00:03:45,005 --> 00:03:50,438
+Tarda ocho minutos en llegar desde el
+Sol. Si el Sol se apagara ahora mismo, lo
+
+48
+00:03:50,438 --> 00:03:52,639
+verías brillar ocho minutos más.
+
+49
+00:03:53,489 --> 00:03:56,888
+Desde la estrella más cercana
+tarda más de cuatro años.
+
+50
+00:03:57,738 --> 00:04:03,616
+Y desde la galaxia de Andrómeda, que puedes
+ver a simple vista en una noche oscura,
+
+51
+00:04:03,616 --> 00:04:05,669
+dos millones y medio de años.
+
+52
+00:04:06,519 --> 00:04:10,965
+Esa luz salió de allí cuando en la Tierra
+todavía no existía nuestra especie.
+
+53
+00:04:11,815 --> 00:04:18,362
+Por eso, mirar lejos es mirar hacia el
+pasado. El cielo no es una foto: es un álbum
+
+54
+00:04:18,362 --> 00:04:20,965
+con imágenes de épocas distintas.
+
+55
+00:04:21,815 --> 00:04:25,220
+Ahora une las piezas. ¿Qué
+pasa si una estrella está
+
+56
+00:04:25,220 --> 00:04:28,757
+tan lejos que su luz todavía
+no tuvo tiempo de llegar?
+
+57
+00:04:31,000 --> 00:04:36,468
+Antes de darte la respuesta: si te está
+gustando, dale me gusta, compártelo con
+
+58
+00:04:36,468 --> 00:04:39,513
+quien siempre pregunta
+por qué y suscríbete.
+
+59
+00:04:42,266 --> 00:04:46,403
+Que no la vemos. Así de
+simple. Y así de profundo.
+
+60
+00:04:47,253 --> 00:04:52,918
+El cielo es negro porque el universo no
+existió siempre. Tuvo un comienzo, hace unos
+
+61
+00:04:52,918 --> 00:04:55,547
+trece mil ochocientos millones de años.
+
+62
+00:04:56,397 --> 00:04:59,896
+Desde entonces, solo alcanzó
+a llegarnos la luz de
+
+63
+00:04:59,896 --> 00:05:03,325
+una parte del universo.
+El resto sigue en camino.
+
+64
+00:05:04,175 --> 00:05:09,828
+Es como estar en una isla rodeada de
+niebla. El mar no termina donde termina tu
+
+65
+00:05:09,828 --> 00:05:12,547
+vista, pero tú no puedes ver más allá.
+
+66
+00:05:13,397 --> 00:05:16,786
+Además, las estrellas no son eternas. Se
+
+67
+00:05:16,786 --> 00:05:20,599
+encienden, gastan su
+combustible y se apagan.
+
+68
+00:05:21,449 --> 00:05:27,318
+En el bosque del universo, faltan árboles.
+No hubo tiempo suficiente para llenarlo.
+
+69
+00:05:28,168 --> 00:05:33,706
+Lo más curioso es quién lo intuyó. En mil
+ochocientos cuarenta y ocho, el escritor
+
+70
+00:05:33,706 --> 00:05:36,205
+Edgar Allan Poe propuso que la luz de
+
+71
+00:05:36,205 --> 00:05:39,784
+las estrellas más lejanas
+aún no nos había alcanzado.
+
+72
+00:05:40,634 --> 00:05:43,938
+Un autor de cuentos de terror
+se adelantó a los astrónomos.
+
+73
+00:05:46,700 --> 00:05:53,057
+Y todavía falta una sorpresa. El cielo,
+en realidad, no es completamente negro.
+
+74
+00:05:53,907 --> 00:05:58,963
+El universo se expande, y al estirarse
+estira también la luz que lo atraviesa.
+
+75
+00:05:59,813 --> 00:06:06,105
+La luz estirada se vuelve roja. Si se
+estira más, se vuelve infrarroja, y después
+
+76
+00:06:06,105 --> 00:06:09,291
+microondas. Y nuestros ojos ya no la ven.
+
+77
+00:06:10,141 --> 00:06:15,920
+Hace mucho, todo el universo era una sopa
+caliente y luminosa. Aquel resplandor
+
+78
+00:06:15,920 --> 00:06:19,358
+sigue llegando, pero
+estirado más de mil veces.
+
+79
+00:06:20,208 --> 00:06:25,768
+En mil novecientos sesenta y cinco, dos
+ingenieros captaron con una antena un
+
+80
+00:06:25,768 --> 00:06:28,224
+zumbido que venía de todas partes.
+
+81
+00:06:29,074 --> 00:06:34,669
+Pensaron que era una falla. Hasta limpiaron
+los excrementos de las palomas que
+
+82
+00:06:34,669 --> 00:06:36,964
+anidaban ahí. El zumbido seguía.
+
+83
+00:06:37,814 --> 00:06:42,620
+Era la luz más antigua que existe.
+El eco del nacimiento del universo.
+
+84
+00:06:43,470 --> 00:06:49,651
+Así que el cielo entero sí brilla, en todas
+direcciones, tal como decía la paradoja.
+
+85
+00:06:49,651 --> 00:06:55,758
+Solo que brilla en un color que no podemos
+ver. Si tus ojos captaran microondas, la
+
+86
+00:06:55,758 --> 00:06:57,597
+noche nunca sería oscura.
+
+87
+00:07:00,333 --> 00:07:01,831
+Hagamos un repaso.
+
+88
+00:07:02,681 --> 00:07:06,313
+Uno. Si el universo fuera
+infinito y eterno, el
+
+89
+00:07:06,313 --> 00:07:09,945
+cielo de noche sería tan
+brillante como el Sol.
+
+90
+00:07:10,795 --> 00:07:13,905
+Dos. Es oscuro porque tuvo un comienzo, y
+
+91
+00:07:13,905 --> 00:07:17,698
+la luz más lejana todavía
+no llegó hasta nosotros.
+
+92
+00:07:18,548 --> 00:07:22,482
+Y tres. No es negro del todo:
+guarda el resplandor de
+
+93
+00:07:22,482 --> 00:07:26,416
+su nacimiento, en una luz
+que tus ojos no pueden ver.
+
+94
+00:07:27,266 --> 00:07:33,272
+La próxima vez que mires la noche, recuerda
+que esa oscuridad no es un vacío. Es la
+
+95
+00:07:33,272 --> 00:07:36,528
+prueba de que el universo
+tiene una historia.
+
+96
+00:07:37,378 --> 00:07:40,453
+Si te gustó, dale me gusta, compártelo y
+
+97
+00:07:40,453 --> 00:07:45,142
+suscríbete. Y cuéntanos: ¿alguna
+vez te lo habías preguntado?
+
+98
+00:07:45,992 --> 00:07:52,598
+En el próximo episodio bajamos a la Tierra:
+¿cómo se forma un rayo? Hasta entonces.
+
+99
+00:07:52,598 --> 00:07:54,747
+Y recuerda: ahora lo sabes.

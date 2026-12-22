@@ -1,18 +1,24 @@
 # Plan del canal
 
-**Promesa:** un fenómeno del universo explicado sin fórmulas, en unos 10 minutos, con una analogía cotidiana por idea.
+**Promesa:** un fenómeno del cielo o de la Tierra explicado sin fórmulas, en 8 a 12 minutos, con una analogía cotidiana por idea.
 
-**Estructura fija de cada episodio (8 a 12 min, unas 1.400 palabras):** pregunta gancho → algo conocido → un mito que derribar → el fenómeno paso a paso → lo que todavía no sabemos → tres ideas para llevarse.
+**Estructura de cada episodio (unas 1.300 palabras):** pregunta gancho → presentación animada → algo conocido → un mito que derribar → el fenómeno paso a paso → pausa para pedir me gusta, compartir y suscribirse (tras la primera gran revelación, entre el 50 y el 65 % del video) → lo que falta por saber → tres ideas para llevarse → cierre y próximo episodio.
 
-| # | Pregunta | Analogía central |
-|---|---|---|
-| 1 | ¿Qué pasaría si cayeras en un agujero negro? | El río y la cascada |
-| 2 | ¿Por qué el cielo de noche es negro? | Un bosque sin fin |
-| 3 | ¿Por qué no podemos viajar más rápido que la luz? | Un presupuesto que se reparte entre espacio y tiempo |
-| 4 | ¿De qué está hecho el Sol y por qué no explota? | Una pulseada que nadie gana |
-| 5 | ¿Qué había antes del Big Bang? | Preguntar qué hay al norte del polo norte |
-| 6 | ¿Por qué la Luna siempre nos muestra la misma cara? | Bailar mirando a tu pareja |
-| 7 | ¿Qué es la materia oscura? | El viento: no se ve, pero mueve las hojas |
-| 8 | ¿Cómo sabemos la edad de las estrellas? | La foto de una multitud |
-| 9 | ¿Qué es una aurora y por qué tiene esos colores? | Un cartel de neón gigante |
-| 10 | ¿Cómo va a terminar el universo? | Tres finales para una misma película |
+**Voz:** femenina, español neutro, de «tú».
+
+| # | Pregunta | Tema | Analogía o experimento |
+|---|---|---|---|
+| 1 | ¿Qué pasaría si cayeras en un agujero negro? | Espacio | El río y la cascada |
+| 2 | ¿Por qué el cielo de noche es negro? | Espacio | Un bosque sin fin |
+| 3 | ¿Cómo se forma un rayo? | Tierra | Los segundos entre el rayo y el trueno |
+| 4 | ¿Por qué el Sol no explota? | Espacio | Una pulseada que nadie gana |
+| 5 | ¿Por qué el cielo es azul y el atardecer rojo? | Tierra | Un vaso de agua con leche |
+| 6 | ¿Por qué la Luna siempre muestra la misma cara? | Espacio | Caminar alrededor de una silla |
+| 7 | ¿Qué provoca un terremoto? | Tierra | Una regla que se dobla hasta soltarse |
+| 8 | ¿Qué es la materia oscura? | Espacio | Un carrusel que debería deshacerse |
+| 9 | ¿Por qué flota un barco de acero y se hunde una moneda? | Tierra | La naranja con chaleco salvavidas |
+| 10 | ¿Cómo va a terminar el universo? | Espacio | Un pan con pasas en el horno |
+
+**Ritmo sugerido:** un episodio por semana, y sus tres shorts repartidos en los días siguientes, enlazados al video completo.
+
+**Ideas para después:** ¿por qué no podemos viajar más rápido que la luz? · ¿por qué hay auroras de colores? · ¿cómo nace un tornado? · ¿qué había antes del Big Bang? · ¿por qué el mar es salado? · ¿cómo sabemos la edad de las estrellas?

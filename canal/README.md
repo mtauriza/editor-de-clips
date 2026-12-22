@@ -1,18 +1,35 @@
-# Producción de videos
+# Producción de videos de «Ahora lo sé»
 
-Cada episodio es una carpeta con `guion.py` (texto) y `escenas.py` (animación). La animación se sincroniza sola con la duración de cada frase.
+Cada episodio es una carpeta con `guion.py` (texto, título, descripción, shorts) y `escenas.py` (animación). La animación se sincroniza sola con la duración de cada frase.
+
+| Archivo de cada episodio | Qué es |
+|---|---|
+| `build/EPISODIO.mp4` | Video final, 1080p |
+| `miniatura.jpg`, `youtube.md`, `subtitulos_es.srt` | Todo lo necesario para publicar |
+| `shorts/short1.mp4` a `short3.mp4` | Shorts verticales con subtítulos |
+| `guion.md` | Guion con tiempos |
+
+## Preparar el equipo (Linux)
 
 ```bash
 sudo apt-get install -y ffmpeg libegl1 libgl1-mesa-dri libegl-mesa0 fonts-montserrat
-pip install kokoro-onnx soundfile moderngl skia-python scipy pillow numpy
-# modelos de voz: kokoro-v1.0.onnx (guardar como kokoro.onnx) y voices-v1.0.bin (como voices.bin)
-# https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
-cd canal/ep01-agujero-negro && VOZ=em_alex VEL=0.9 python voz.py CARPETA_MODELOS && cd ..   # ef_dora = voz femenina
-python render.py ep01-agujero-negro tiempos
-python audio.py ep01-agujero-negro
-python render.py ep01-agujero-negro cuadros prueba.png tiempo:5,.9        # vista previa
-python render.py ep01-agujero-negro video salida.mp4 0 99999              # sin audio; se puede dividir por rangos
-ffmpeg -i salida.mp4 -i ep01-agujero-negro/build/audio.wav -c:v copy -c:a aac -b:a 256k final.mp4
+pip install piper-tts soundfile moderngl skia-python scipy pillow numpy
 ```
 
-Los videos y audios quedan en `build/`, fuera de git por su tamaño.
+La voz es Piper `es_MX-claude-high` (licencia Apache 2.0), un archivo `.onnx` más su `.json`.
+
+## Producir un episodio
+
+```bash
+./armar.sh ep02-cielo-negro /ruta/es_MX-claude-high.onnx   # voz, música, animación y montaje
+python publicar.py ep02-cielo-negro                        # miniatura, descripción y guion
+python cortos.py ep02-cielo-negro                          # los tres shorts
+./verificar.sh ep02-cielo-negro                            # control de calidad
+./hoja.sh ep02-cielo-negro prueba.png                      # vista previa: un cuadro por frase
+```
+
+`armar.sh` se puede interrumpir: al volver a lanzarlo conserva las partes terminadas. **Si cambias el texto o las escenas, vacía antes `build/partes` de ese episodio**, o reutilizará las viejas.
+
+Los fondos se calculan a 720p y el resto a 1080p; con `FONDO_COMPLETO=1` todo va a 1080p y tarda más. En un equipo de 4 núcleos, un episodio tarda unos 20 a 30 minutos.
+
+`marca/` tiene el logo, la portada y la descripción del canal. Los videos no se guardan en git por su tamaño.
