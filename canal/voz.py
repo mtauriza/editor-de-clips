@@ -7,7 +7,7 @@ def cargar(p,vel=1.02):
         o=[]
         for ph in m.phonemize(x):
             # espeak nuevo agrega glides (ʲ ʷ) que esta voz no conoce y pronuncia como «l»
-            q="".join(ph).replace("ʲ","").replace("ʷ","").replace("aɣux","aɣɣux").replace("ʝˈeɣ","ʝˈeɡ");q=re.sub(r"([ɾlrs])ɣ",r"\1ɣɣ",q)
+            q="".join(ph).replace("ʲ","").replace("ʷ","").replace("aɣux","aɣɣux").replace("aɣˈam","aɣɣˈam").replace("ʝˈeɣ","ʝˈeɡ");q=re.sub(r"([ɾlrs])ɣ",r"\1ɣɣ",q)
             a=m.phoneme_ids_to_audio(m.phonemes_to_ids(list(q)),cf);a=np.asarray(a[0] if isinstance(a,tuple) else a,"f").ravel()
             z=np.where(np.abs(a)>.012)[0]
             if len(z)==0:continue

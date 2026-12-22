@@ -34,7 +34,7 @@ def nube(m,t,q):
         for i in range(9):
             u=(t*.28+i/9)%1;x=640+(i%3)*300+26*math.sin(u*9+i);y=880-u*470;b=math.sin(pi*u);P=[(x+16*math.sin(j*.8+t*3),y+j*14) for j in range(8)];poli(c,P,(255,140,90) if u<.55 else CI,b*.9,7,8);flecha(c,x+16*math.sin(t*3),y+6,x+16*math.sin(t*3),y-44,(255,140,90) if u<.55 else CI,b,7,6)
         k=sm(t,q(1,.2),q(1,1));nubecita(c,960,330,.5+1.55*k,k);nubecita(c,730,370,.3+1.0*k,k);nubecita(c,1200,365,.3+1.05*k,k);casa(c,360,960);arbol(c,1550,960,1.2)
-        subir(c,"aire caliente y húmedo",960,985,t,q(0,.4),q(1,.3),z=46,p="Bold",co=(255,190,150));subir(c,"se enfría: aparecen gotitas",960,985,t,q(1,.35),t2,z=46,p="Bold",co=BL);return
+        subir(c,"aire caliente y húmedo",1240,985,t,q(0,.4),q(1,.3),z=46,p="Bold",co=(255,190,150));subir(c,"se enfría: aparecen gotitas",960,985,t,q(1,.35),t2,z=46,p="Bold",co=BL);return
     paisaje(m,t,dia=.28,monte=.35,hor=.13,estrellas=.2,sol=(3,3));k=sm(t,t2,q(2,.7));z=sm(t,q(6),q(6,.8));c=m.lienzo(.35);velo(c,.25);corte(c,t,1,z,960,lerp(.5,1.12,k),sm(t,q(3,.1),q(3,.5)))
     a=ap(t,q(2,.45),q(3,.2));forma(c,[(1360,975),(1560,430),(1590,470),(1640,400),(1860,975)],(196,206,228),(70,80,110),a);texto(c,"Everest",1610,1030,36,BL,a,"Bold")
     flecha(c,300,930,300,120,BL,ap(t,q(2,.45),q(3)),6);texto(c,"12 km o más",250,90,40,BL,ap(t,q(2,.5),q(3)),"Bold")
