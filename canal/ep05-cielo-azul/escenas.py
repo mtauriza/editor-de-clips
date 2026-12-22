@@ -1,4 +1,5 @@
 from comunes import *
+capitulo=capitulo_placa
 import guion as G
 AR=[((255,70,60),"rojo",1.),((255,150,50),"naranja",.88),((255,225,70),"amarillo",.80),((90,220,110),"verde",.72),((70,140,255),"azul",.62),((165,90,255),"violeta",.54)]
 def ocas(t,a,b):return sm(t,a,b)

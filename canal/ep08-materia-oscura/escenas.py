@@ -1,4 +1,5 @@
 from comunes import *
+capitulo=capitulo_placa
 import guion as G
 VI=(150,110,255)
 def halo(c,x,y,R,a,t=0.,b=.5):

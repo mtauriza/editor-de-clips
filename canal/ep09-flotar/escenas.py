@@ -1,4 +1,5 @@
 from comunes import *
+capitulo=capitulo_placa
 import guion as G
 _subir=subir
 def subir(c,s,x,y,t,a,b,z=60,p="Bold",co=BL):

@@ -75,3 +75,8 @@ class Q:
     """Tiempos de las frases: q(n, x) = instante en la fracción x de la frase n."""
     def __init__(s,ini,fin,dur):s.i,s.f,s.d=ini,fin,dur
     def __call__(s,n,x=0.):return s.i[n]+(s.f[n]-s.i[n])*x
+def capitulo_placa(c,n,s,t):
+    """Rótulo de capítulo con placa oscura: se lee sobre cualquier fondo."""
+    a=ap(t,.4,4.6,.7)
+    if a>.004:caja(c,72,912,fuente(46,"Bold").measureText(s)+92,124,18,(8,14,34),None,.62*a)
+    capitulo(c,n,s,t)

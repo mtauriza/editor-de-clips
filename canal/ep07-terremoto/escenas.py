@@ -1,4 +1,5 @@
 from comunes import *
+capitulo=capitulo_placa
 import guion as G
 def edif(c,x,y,w,h,k=0.,co=(92,102,140),luz=1.,s=1):
     """Edificio que se inclina k (cizalla)."""
@@ -141,7 +142,7 @@ def corte(c,y0=430):
 def ondas(m,t,q):
     t4=q(4)-.35;t5=q(5)-.35;paisaje(m,t,dia=1,nubes=.45,monte=.8,hor=.60,sol=(1.55,.88));c=m.lienzo(.35);hx,hy=520,850
     if t<t5:
-        s=q(3,.1);sac=ap(t,q(3,.3),t4,1.);xs=9*sac*math.sin(t*26);corte(c);capitulo(c,3,"Un aviso escondido",t);casa(c,1480+xs,426,1.5);arbol(c,1650+xs*1.3,426,1.3,mece=8*sac*math.sin(t*20));casa(c,1300+xs*.8,426,1.1)
+        s=q(3,.1);sac=ap(t,q(3,.3),t4,1.);xs=9*sac*math.sin(t*26);corte(c);casa(c,1480+xs,426,1.5);arbol(c,1650+xs*1.3,426,1.3,mece=8*sac*math.sin(t*20));casa(c,1300+xs*.8,426,1.1)
         r=np.random.default_rng(4);poli(c,[(hx-140,H+10),(hx-60,960),(hx,hy),(hx+50,740),(hx+120,600)],(24,10,10),1,12);circ(c,hx,hy,24+5*math.sin(t*8),CO,1,glow=36)
         etiqueta(c,"hipocentro",hx,hy,820,960,t,q(0,.35),q(2),CO,46);a=ap(t,q(0,.6),q(2));linea(c,hx,hy,hx,430,BL,a,4,0,dash=(14,12));circ(c,hx,428,16,AM,a,glow=20);texto(c,"epicentro",hx,370,46,AM,a,"Bold")
         cl=skia.Path();cl.addRect(skia.Rect.MakeLTRB(0,430,W,H));c.save();c.clipPath(cl)
@@ -151,7 +152,7 @@ def ondas(m,t,q):
         for i in range(5):u=((t-q(2))*.32-i*.05);circ(c,hx,hy,1500*(u%1.25),CI,p*(.85 if i%2==0 else .4)*(1-sm(u%1.25,.8,1.2)),9) if u>0 else None
         if t>s:
             for i in range(4):u=((t-s)*.19-i*.05);R=1500*(u%1.25);circ(c,hx,hy,R,CO,(1-sm(u%1.25,.8,1.2)),13) if u>0 else None
-        c.restore();subir(c,"ondas P: rápidas, un golpe seco",1000,120,t,q(2,.1),q(3),z=52,p="Bold",co=BL);subir(c,"ondas S: más lentas y más dañinas",1000,120,t,q(3,.05),t4,z=52,p="Bold",co=BL)
+        c.restore();capitulo(c,3,"Un aviso escondido",t);subir(c,"ondas P: rápidas, un golpe seco",1000,120,t,q(2,.1),q(3),z=52,p="Bold",co=BL);subir(c,"ondas S: más lentas y más dañinas",1000,120,t,q(3,.05),t4,z=52,p="Bold",co=BL)
         a=ap(t,t4,t5);panel(c,700,560,1130,370,a,op=.95)
         if a>0:
             n=300;k=sm(t,q(4)-.3,q(4,.7));P=[]

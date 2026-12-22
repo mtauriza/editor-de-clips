@@ -1,4 +1,5 @@
 from comunes import *
+capitulo=capitulo_placa
 import guion as G
 HI,RO,MO=(150,215,255),(255,110,90),(200,150,255)
 _r=np.random.default_rng(21);_G=[((a-.5)*2,(b-.5)*2,28+44*e,.35+.6*f,g*6,h*3) for a,b,e,f,g,h in _r.random((26,6))]
