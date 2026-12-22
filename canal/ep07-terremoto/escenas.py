@@ -1,6 +1,14 @@
 from comunes import *
 capitulo=capitulo_placa
 import guion as G
+def liso(c,t):
+    """Fondo liso con trazos de sismógrafo que se deslizan: nunca queda del todo quieto."""
+    velo(c,1,(16,24,48));r=np.random.default_rng(12)
+    for j,(y,v,A) in enumerate(((170,70,34),(540,110,60),(920,85,40))):
+        P=[]
+        for i in range(0,W+16,8):u=(i+t*v)/260+j*3.1;e=.12+max(0,math.sin(u*.9))**6+.5*max(0,math.sin(u*.37+1))**8;P.append((i,y+A*e*math.sin(u*17+2*math.sin(u*5))))
+        poli(c,P,CI,.085,3)
+    for i in range(46):a,b,d,f=r.random(4);circ(c,(a*W+t*(6+16*d))%W,(b*H-t*(5+12*f))%H,1.6+2.2*d,BL,.10+.12*(.5+.5*math.sin(t*1.3+i)))
 def edif(c,x,y,w,h,k=0.,co=(92,102,140),luz=1.,s=1):
     """Edificio que se inclina k (cizalla)."""
     c.save();c.translate(x,y);c.skew(-k,0);caja(c,-w/2,-h,w,h,4,co,tuple(v*.45 for v in co));r=np.random.default_rng(s);nx=max(2,int(w/34));ny=int(h/44)
@@ -44,7 +52,7 @@ def placas(m,t,q):
         for s,co in((-1,(120,96,74)),(1,(104,84,70))):caja(c,960+s*(490+d)-485,440,970,130,18,co,tuple(v*.55 for v in co));caja(c,960+s*(490+d)-485,424,970,26,12,(88,150,90))
         casa(c,430-d,428,1.0);arbol(c,1500+d,428,1.1);arbol(c,640-d,428,.8);texto(c,"placa",470-d,520,40,BL,1,"Bold");texto(c,"placa",1450+d,520,40,BL,1,"Bold");texto(c,"roca sólida, pero blanda y caliente",960,1010,48,BL,ap(t,q(3,.2),t4),"Bold");return
     if t<t5:
-        m.cielo(0,0,.6,0);c=m.lienzo(0);velo(c,1,(16,24,48));k=sm(t,q(4,.35),q(4,.95));forma(c,[(500,1080),(520,520),(620,380),(800,340),(980,380),(1080,520),(1100,1080)],(238,190,156),(190,132,104));L=lerp(0,70,k);caja(c,610,330-L,380,360+L,150,(255,236,228),(240,190,176));c.drawArc(skia.Rect.MakeLTRB(640,560,960,720),200,140,False,pin((255,255,255),.7,8))
+        m.cielo(0,0,.6,0);c=m.lienzo(0);liso(c,t);k=sm(t,q(4,.35),q(4,.95));forma(c,[(500,1080),(520,520),(620,380),(800,340),(980,380),(1080,520),(1100,1080)],(238,190,156),(190,132,104));L=lerp(0,70,k);caja(c,610,330-L,380,360+L,150,(255,236,228),(240,190,176));c.drawArc(skia.Rect.MakeLTRB(640,560,960,720),200,140,False,pin((255,255,255),.7,8))
         linea(c,1160,330-L,1160,330,AM,1,6);linea(c,1130,330-L,1190,330-L,AM,1,6);linea(c,1130,330,1190,330,AM,1,6);texto(c,"unos centímetros",1480,300,56,AM,sm(t,q(4,.2),q(4,.4)),"ExtraBold");texto(c,"por año",1480,360,44,BL,sm(t,q(4,.2),q(4,.4)),"Bold");return
     m.cielo(0,0,.6,0);c=m.lienzo(0);p=pin(BL);p.setShader(lin(0,0,0,H,(14,60,110),(8,34,72)));c.drawRect(skia.Rect.MakeWH(W,H),p);r=np.random.default_rng(2)
     for i in range(40):x,y=r.random()*W,r.random()*H;onda(c,x,x+90,y,4,45,t*2+i,(120,190,230),.25,3)
@@ -113,7 +121,7 @@ def bloque(c,s,des,dob,y0=360,y1=860):
     xs=[960+s*i*24 for i in range(0,41)];f=lambda x:-s*(des+dob*(1-math.exp(-abs(x-960)/260)));co=(126,104,78) if s<0 else (108,90,72);P=[(x,y0+f(x)) for x in xs]+[(x,y1+f(x)) for x in xs[::-1]];forma(c,P,co,tuple(v*.6 for v in co))
     for k in range(1,6):y=y0+(y1-y0)*k/6;poli(c,[(x,y+f(x)) for x in xs],(236,216,170) if k==3 else (70,54,44),.95 if k==3 else .6,14 if k==3 else 4)
 def traba(m,t,q):
-    t3=q(3)-.35;t5=q(5)-.35;m.cielo(0,0,.6,0);c=m.lienzo(0);velo(c,1,(16,24,48))
+    t3=q(3)-.35;t5=q(5)-.35;m.cielo(0,0,.6,0);c=m.lienzo(0);liso(c,t)
     if t3<=t<t5:
         s=q(4,.8);k=sm(t,q(3,.35),s)*(1 if t<s else 0);e=t-s;v=0 if e<0 else 90*math.exp(-e*2.5)*math.sin(e*38);h=330*k;P=[(420+1080*i/40,640-h*math.sin(pi*i/40)-v*math.sin(pi*i/40)) for i in range(41)] if e<0 or True else []
         if e>0:
@@ -167,7 +175,7 @@ def ondas(m,t,q):
 def magnitud(m,t,q):
     t3=q(3)-.35;t5=q(5)-.35
     if t<t3:
-        m.cielo(0,0,.6,0);c=m.lienzo(0);velo(c,1,(16,24,48));capitulo(c,4,"Un número que engaña",t);z=sm(t,q(2)-.2,q(2,.5));e=lerp(1,.105,z);r6=46;r7=r6*32**(1/2)*1.0;r8=r6*1000**.5
+        m.cielo(0,0,.6,0);c=m.lienzo(0);liso(c,t);capitulo(c,4,"Un número que engaña",t);z=sm(t,q(2)-.2,q(2,.5));e=lerp(1,.105,z);r6=46;r7=r6*32**(1/2)*1.0;r8=r6*1000**.5
         for x,R,n,co,a in((420,r6,"6",CI,1),(1050,r7,"7",AM,sm(t,q(1,.0),q(1,.5))),(1180,r8,"8",CO,z)):
             X=lerp(x,{"6":150,"7":300,"8":1180}[n],z);R=R*lerp(1,.32,z)*(a if n!="6" else 1);circ(c,X,540,R,co,.92*min(1,a*2),glow=24);texto(c,n,X,540+(R*.16 if n=="8" else max(R,20)+80 if n=="6" or z>.5 else 40),90 if n!="8" else 190,BL if n!="7" or z>.5 else (40,24,8),min(1,a*2),"ExtraBold")
         texto(c,"¿un poquito más?",960,180,60,BL,ap(t,q(0,.4),q(1,.2)),"Bold");texto(c,"32 veces más energía",960,1000,72,AM,ap(t,q(1,.45),q(2)),"ExtraBold");texto(c,"unas 1.000 veces más",430,1000,60,CO,sm(t,q(2,.5),q(2,.7)),"ExtraBold");return
@@ -181,7 +189,7 @@ def magnitud(m,t,q):
 def predecir(m,t,q):
     t2=q(2)-.35;t3=q(3)-.35;t4=q(4)-.35;t6=q(6)-.35;t7=q(7)-.35
     if t<t2:
-        m.cielo(0,0,.6,0);c=m.lienzo(0);velo(c,1,(16,24,48));capitulo(c,6,"¿Se puede predecir?",t);k=sm(t,q(0,.8),q(0,.95))
+        m.cielo(0,0,.6,0);c=m.lienzo(0);liso(c,t);capitulo(c,6,"¿Se puede predecir?",t);k=sm(t,q(0,.8),q(0,.95))
         for i,(n,s) in enumerate((("¿DÍA?","??"),("¿HORA?","--:--"),("¿LUGAR?","¿?"))):x=230+i*500;panel(c,x,320,460,380,1,op=1,borde=CO if k>.5 else BL);caja(c,x,320,460,92,24,CO);texto(c,n,x+230,385,48,BL,1,"ExtraBold");texto(c,s,x+230,600,120,GR,1,"ExtraBold");[linea(c,x+60,470+0,x+60+340*k,470+200*k,CO,k,16),linea(c,x+400,470,x+400-340*k,470+200*k,CO,k,16)] if k>0 else None
         subir(c,"No.",960,220,t,q(0,.85),q(1),z=120,p="ExtraBold",co=CO);subir(c,"si alguien lo asegura, desconfía",960,850,t,q(1,.65),t2,z=56,p="Bold",co=AM);return
     if t<t3:
