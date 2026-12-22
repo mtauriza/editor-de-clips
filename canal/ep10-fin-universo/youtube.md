@@ -22,7 +22,7 @@ CAPÍTULOS
 SOBRE ESTE VIDEO
 Animaciones originales, hechas para explicar: los tamaños y las distancias no siempre están a escala.
 Narración con voz sintética. Música original.
-Texturas de la Tierra y la Luna: NASA.
+Texturas: la Tierra, de la NASA; la Luna, del proyecto three.js.
 
 #FinDelUniverso #EnergíaOscura #BigBang
 ```
@@ -34,7 +34,7 @@ fin del universo, energía oscura, Big Bang, expansión del universo, muerte té
 - Categoría: Educación · Idioma: español · No es contenido creado para niños
 - Miniatura: `miniatura.jpg` · Subtítulos: `subtitulos_es.srt`
 - Pantalla final: últimos 12 segundos, con un video a la izquierda, otro a la derecha y el botón de suscripción en el centro
-- Comentario fijado: ¿con cuál de los tres finales te quedas?
+- Comentario fijado: ¿Con cuál de los tres finales te quedas?
 
 ## Shorts
 
