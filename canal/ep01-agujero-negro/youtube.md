@@ -24,7 +24,7 @@ CAPÍTULOS
 SOBRE ESTE VIDEO
 Animaciones originales, hechas para explicar: los tamaños y las distancias no siempre están a escala.
 Narración con voz sintética. Música original.
-Texturas de la Tierra y la Luna: NASA.
+Texturas: la Tierra, de la NASA; la Luna, del proyecto three.js.
 
 #AgujerosNegros #Astronomía #Física
 ```

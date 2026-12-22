@@ -66,7 +66,7 @@ def helado(m,t,q):
     elif t<t4:
         k=sm(t,t3,q(3,.7));m.cielo(0,0,.6,0);galaxia(m,960,520,440,.5,-.3,1+t*.02,1-.72*k,lerp_c((.8,.9,1.),(1.,.4,.22),k));m.esfera(1530,300,90,1,T=t*.4,alfa=sm(t,q(3,.5),q(3,.65)),luz=.55);c=m.lienzo(.5);w=lambda u:col(tuple(lerp(255,v,u) for v in(255,92,54)),1);p=pin(BL);p.setShader(skia.GradientShader.MakeRadial(skia.Point(1530,300),200,[w(1),w(1),w(0)],[0,.6,1]));p.setBlendMode(skia.BlendMode.kMultiply);c.drawCircle(1530,300,200,p);texto(c,"enana roja",1530,470,40,RO,sm(t,q(3,.55),q(3,.7)),"Bold")
     elif t<t5:
-        m.cielo(0,0,.6,0);c0=1;r=np.random.default_rng(4);k=(t-q(4))/(q.f[4]-q.i[4]);c=m.lienzo(.5)
+        m.cielo(0,0,.6,0);c0=1;r=np.random.default_rng(4);k=(t-q(4))/(q.f[4]-q.i[4]);c=m.lienzo(.5);p=pin(BL);p.setShader(skia.GradientShader.MakeRadial(skia.Point(960,540),1150,[col((30,24,44),1),col((7,6,16),1)]));c.drawRect(skia.Rect.MakeWH(W,H),p)
         for i in range(60):f=.05+.75*r.random();z=1-sm(k,f-.08,f);circ(c,120+1680*r.random(),130+760*r.random(),3+6*r.random(),(255,110,70),z*.9,glow=14)
         z=1-sm(k,.86,.97);circ(c,960,520,13,(255,120,80),z,glow=50);circ(c,960,520,60+20*math.sin(t*2),BL,ap(t,q(4,.45),q(4,.9))*.7,3);texto(c,"la última",960,640,44,BL,ap(t,q(4,.45),q(4,.92)),"Bold")
     elif t<t6:
@@ -74,9 +74,19 @@ def helado(m,t,q):
         for i in range(60):u=(t*.25+r.random())%1;z=r.random()*6.28;d=R+u*420;circ(c,960+d*math.cos(z),520+d*math.sin(z),3.4,(255,220,180),sm(t,q(5,.35),q(5,.55))*(1-u)*(e>0),glow=6)
         b=t-(q.f[5]-.05);circ(c,960,520,20+260*max(0,b),BL,max(0,1-b*1.6)*(b>0),glow=90);texto(c,"Stephen Hawking",960,860,48,AM,ap(t,q(5,.35),q(5,.65)),"Bold")
     else:
-        m.cielo(0,0,.6,0);c=m.lienzo(0);r=np.random.default_rng(3)
-        for i in range(14):x,y=200+1500*r.random(),200+650*r.random();circ(c,x+50*math.sin(t*.12+i),y,2.6,(150,170,220),.25+.25*math.sin(t*.7+i*2),glow=8)
-        subir(c,"frío, oscuro, en silencio",960,540,t,q(6,.5),q.d-.2,z=60,p="Medium",co=(150,170,210))
+        # luz débil y perdida en un espacio que se sigue estirando; después, la fogata que se apaga
+        u=t-t6;t7=q(7)-.3;m.cielo(0,0,.6,0);c=m.lienzo(0);p=pin(BL);p.setShader(skia.GradientShader.MakeRadial(skia.Point(960,540),1150,[col((22,30,62),1),col((5,7,18),1)]));c.drawRect(skia.Rect.MakeWH(W,H),p);b=sm(t,t7,t7+1.2)
+        malla(c,1+.10*u,.10*(1-b),co=(110,140,210));r=np.random.default_rng(3)
+        for i in range(34):
+            z=r.random()*6.28;d=(90+560*r.random())*(1+.07*u);x,y=960+1.5*d*math.cos(z),540+d*.8*math.sin(z);a=(.45+.35*math.sin(t*1.1+i*2))*(1-.75*b);circ(c,x,y,3.5+3*r.random(),(170,195,255),a,glow=16)
+            for k in range(1,5):circ(c,x-k*9*math.cos(z),y-k*6*math.sin(z),2.4,(130,160,230),a*(.45-.09*k))
+        subir(c,"frío, oscuro, en silencio",960,150,t,q(6,.5),t7+.2,z=60,p="Medium",co=(175,195,235))
+        if b>0:
+            v=1-.93*sm(t,q(7,.25),q(7,1));hx,hy=960,760;h=pin((255,130,50),.42*b*(.15+.85*v)*(1+.08*math.sin(t*11)),blur=130);c.drawCircle(hx,hy-120,130+130*v,h)
+            for k in range(80):f=(t*(.6+.5*r.random())+r.random())%1;c0=hx+(r.random()-.5)*250*(1-f*.72)*(.45+.55*v)+10*math.sin(t*5+k)*f;circ(c,c0,hy+6-f*430*(.12+.88*v),(42*(1-f)+4)*(.3+.7*v),(255,int(205-135*f),int(95*(1-f))),b*.5*(1-f)*min(1,v*1.8),glow=16)
+            for e,(y0,co) in enumerate(((0,(120,80,56)),(16,(150,100,68)))):c.save();c.translate(hx,hy+26);c.rotate(-13 if e else 13);caja(c,-190,-24,380,46,22,co,(70,46,36),b);[circ(c,-150+k*50,-2,11,(255,110,40),b*(.25+.45*v+.2*math.sin(t*3+k)),glow=14) for k in range(7)];c.restore()
+            for k in range(8):f=(t*.16+r.random())%1;circ(c,hx+40*math.sin(k*2+f*5)+(k-4)*8,hy-40-f*430,26+60*f,(150,160,190),b*.13*(1-f)*(1-v),0,0)
+            for k in range(16):f=(t*(.25+.2*r.random())+r.random())%1;circ(c,hx+(r.random()-.5)*260+30*math.sin(t*2+k),hy-f*480,3,(255,170,80),b*(1-f)*(.2+.8*v),glow=6)
     for i,(a,s) in enumerate(H_):b=H_[i+1][0]-.2 if i<4 else t6;texto(c,s,960,1010,46,GR,ap(t,a,b),"Bold")
 def lerp_c(a,b,k):return tuple(lerp(x,y,k) for x,y in zip(a,b))
 def desgarro(m,t,q):
@@ -115,12 +125,12 @@ def rebote(m,t,q):
     t1=q(1)-.35;t4=q(4)-.35;t5=q(5)-.35
     if t<t1:m.cielo(30,10,.6,.5);c=m.lienzo(.5);capitulo(c,5,"Final tres: el gran colapso",t);tres(c,t,[.35,.35,1],-1);return
     if t<t4:
-        u=sm(t,q(2,.0),q(2,.45));k=sm(t,q(2,.6),q(3,.95));e=lerp(.8,1.15,u)*(1-.985*k**1.5);m.cielo(30,10,.6,.4+1.4*k*(1-sm(k,.85,1)));campo(m,e,t,tam=1-.7*k,luz=1+.5*k,tin=lerp_c((.9,.9,1.),(.6,.8,1.4),k) if k>.02 else None);c=m.lienzo(.5+.9*k,1+.5*k);malla(c,max(.12,e),.2*(1-k),co=MO);[flecha(c,960+x*760*e,520+y*430*e,960+x*650*e,520+y*368*e,MO,ap(t,q(1,.55),q(3,.3)),8) for x,y,*_ in _G[:16]];circ(c,960,520,10+170*sm(k,.75,1),(255,245,230),sm(k,.6,1),glow=200*k+1)
+        u=sm(t,q(2,.0),q(2,.45));k=sm(t,q(2,.6),q(3,.95));e=lerp(.8,1.15,u)*(1-.985*k**1.5);m.cielo(30,10,.6,.4+1.4*k*(1-sm(k,.85,1)));campo(m,e,t,tam=1-.7*k,luz=1+.5*k,tin=lerp_c((.9,.9,1.),(.6,.8,1.4),k) if k>.02 else None);c=m.lienzo(.5+.9*k,1+.5*k);malla(c,max(.12,e),.2*(1-k),co=MO);[flecha(c,960+x*760*e,520+y*430*e,960+x*650*e,520+y*368*e,MO,ap(t,q(1,.55),q(3,.3)),8) for x,y,*_ in _G[:16]];circ(c,960,520,(10+170*sm(k,.75,1))*(1+.05*math.sin(t*5)),(255,245,230),sm(k,.6,1),glow=200*k+1)
         subir(c,"la gravedad gana la pulseada",960,1010,t,q(1,.6),q(2),z=54,p="Bold",co=MO);subir(c,"se detiene… y vuelve",960,1010,t,q(2,.35),q(3),z=54,p="Bold",co=MO);return
     if t<t5:
         s=q(4,.62);u=t-s;m.cielo(30,10,.6,.4*sm(u,.5,2.5));
         if u>0:campo(m,.03+1.05*(1-math.exp(-u*.9)),t)
-        c=m.lienzo(.6);b=1+.12*math.sin(t*9)*sm(t,q(4,.3),s);circ(c,960,520,(180*b if u<0 else 180+2200*u),(255,245,230),1 if u<0 else max(0,1-u*1.1),glow=(200 if u<0 else 60));subir(c,"¿rebote?",960,900,t,q(4,.45),s,z=80,p="ExtraBold",co=AM);subir(c,"¿otro universo?",960,1000,t,s+.4,t5,z=64,p="ExtraBold",co=AM);return
+        c=m.lienzo(.6);b=1+.05*math.sin(t*5)+.09*math.sin(t*9)*sm(t,q(4,.3),s);circ(c,960,520,(180*b if u<0 else 180+2200*u),(255,245,230),1 if u<0 else max(0,1-u*1.1),glow=(200 if u<0 else 60));subir(c,"¿rebote?",960,900,t,q(4,.45),s,z=80,p="ExtraBold",co=AM);subir(c,"¿otro universo?",960,1000,t,s+.4,t5,z=64,p="ExtraBold",co=AM);return
     m.cielo(30+t,10,.6,.4);campo(m,1.08,t);c=m.lienzo(.5);velo(c,.4);subir(c,"una idea hermosa",960,500,t,q(5,.0),q.d-.2,z=80,p="ExtraBold",co=AM);subir(c,"sin confirmar",960,590,t,q(5,.45),q.d-.2,z=54,p="Bold")
 def hoy(m,t,q):
     t1=q(1)-.35;t2=q(2)-.35;t3=q(3)-.35
