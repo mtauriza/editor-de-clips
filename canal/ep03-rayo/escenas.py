@@ -54,7 +54,7 @@ def suelo_cargas(c,t,k,x=960,a=1.):
         X=(i-12.5)*74+960;f=math.exp(-((X-x)/520)**2)
         signo(c,X,905+18*math.sin(i*2.1),1,19,a*k*(.25+.75*f));d=k*260*np.sign(X-x+.1);signo(c,X+d+20,970+14*math.sin(i*1.3),-1,17,a*(1-.55*k)*min(1,1.3-k*.6))
 def tension(m,t,q):
-    e=sm(t,q(4,.05),q(5,.0));f=.25*(.5+.5*math.sin(t*3.1)*math.sin(t*7.7))*e;paisaje(m,t,tormenta=1,monte=.35,hor=.20,fla=f,rx=(.89,.7));c=m.lienzo(.4);capitulo(c,2,"El aire resiste, hasta que no",t);corte(c,t,1,1,960,.72)
+    e=sm(t,q(4,.05),q(5,.0));f=.25*(.5+.5*math.sin(t*3.1)*math.sin(t*7.7))*e;paisaje(m,t,tormenta=1,monte=.35,hor=.20,fla=f,rx=(.89,.7));c=m.lienzo(.4);caja(c,76,914,760,122,18,(8,16,36),None,.8*ap(t,.4,4.6,.7));capitulo(c,2,"El aire resiste, hasta que no",t);corte(c,t,1,1,960,.72)
     k=sm(t,q(0,.35),q(1,.5));suelo_cargas(c,t,k);b=ap(t,q(2,.05),q(3,.1))
     for i in range(6):
         x=700+i*105;u=(t*.7+i*.13)%1;flecha(c,x,590+u*50,x,650+u*50,CI,b*math.sin(pi*u),8);flecha(c,x,840-u*50,x,780-u*50,CO,b*math.sin(pi*u),8)
