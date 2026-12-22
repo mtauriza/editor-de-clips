@@ -24,7 +24,7 @@ CAPÍTULOS
 SOBRE ESTE VIDEO
 Animaciones originales, hechas para explicar: los tamaños y las distancias no siempre están a escala.
 Narración con voz sintética. Música original.
-Texturas de la Tierra y la Luna: NASA.
+Texturas: la Tierra, de la NASA; la Luna, del proyecto three.js.
 
 #Terremotos #Sismos #PlacasTectónicas
 ```
@@ -36,7 +36,7 @@ terremotos, sismos, placas tectónicas, qué hacer en un terremoto, magnitud, Va
 - Categoría: Educación · Idioma: español · No es contenido creado para niños
 - Miniatura: `miniatura.jpg` · Subtítulos: `subtitulos_es.srt`
 - Pantalla final: últimos 12 segundos, con un video a la izquierda, otro a la derecha y el botón de suscripción en el centro
-- Comentario fijado: ¿alguna vez sentiste un temblor? ¿Dónde estabas?
+- Comentario fijado: ¿Alguna vez sentiste un temblor? ¿Dónde estabas?
 
 ## Shorts
 

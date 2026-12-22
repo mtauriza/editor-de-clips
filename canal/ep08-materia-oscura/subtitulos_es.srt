@@ -1,0 +1,474 @@
+1
+00:00:01,400 --> 00:00:07,396
+Todo lo que ves: estrellas, planetas,
+océanos, tú. Todo eso junto es apenas una
+
+2
+00:00:07,396 --> 00:00:09,446
+pequeña parte del universo.
+
+3
+00:00:10,396 --> 00:00:16,138
+Hay algo más ahí afuera. No brilla.
+No hace sombra. No se puede tocar.
+
+4
+00:00:17,088 --> 00:00:21,771
+Ahora mismo, probablemente te está
+atravesando. Y no sientes nada.
+
+5
+00:00:22,721 --> 00:00:27,876
+Los científicos saben que está ahí,
+saben cuánto pesa, pero no saben qué es.
+
+6
+00:00:28,826 --> 00:00:32,708
+La llaman materia oscura.
+Y esta es la historia
+
+7
+00:00:32,708 --> 00:00:36,837
+de cómo descubrimos algo
+que nadie ha visto jamás.
+
+8
+00:00:46,600 --> 00:00:52,700
+Empecemos por algo conocido: el sistema
+solar. Los planetas cercanos al Sol van
+
+9
+00:00:52,700 --> 00:00:55,170
+rápido, y los lejanos van lento.
+
+10
+00:00:56,120 --> 00:00:59,772
+Tiene sentido. Lejos
+del Sol, la gravedad es
+
+11
+00:00:59,772 --> 00:01:04,585
+más débil. Si Neptuno fuera
+muy rápido, saldría disparado.
+
+12
+00:01:05,535 --> 00:01:10,660
+En una galaxia debería pasar lo mismo. Las
+estrellas del borde tendrían que girar
+
+13
+00:01:10,660 --> 00:01:12,685
+más despacio que las del centro.
+
+14
+00:01:13,635 --> 00:01:19,117
+En los años setenta, la astrónoma Vera
+Rubin se puso a medirlo con muchísima
+
+15
+00:01:19,117 --> 00:01:21,353
+paciencia, galaxia por galaxia.
+
+16
+00:01:22,303 --> 00:01:25,617
+Y encontró algo que no
+cerraba. Las estrellas del
+
+17
+00:01:25,617 --> 00:01:28,796
+borde iban casi tan rápido
+como las de adentro.
+
+18
+00:01:29,746 --> 00:01:35,596
+A esa velocidad, tendrían que escaparse.
+Las galaxias deberían deshacerse, como un
+
+19
+00:01:35,596 --> 00:01:38,378
+charco de agua sobre un plato que gira.
+
+20
+00:01:39,328 --> 00:01:45,552
+Pero no se deshacen. Algo las sostiene.
+Algo que pesa muchísimo, y que no se ve.
+
+21
+00:01:46,502 --> 00:01:51,990
+Era como mirar un carrusel con diez niños,
+y que la balanza dijera que hay sesenta.
+
+22
+00:01:54,833 --> 00:02:00,606
+La sospecha, en realidad, era más vieja.
+En mil novecientos treinta y tres, un
+
+23
+00:02:00,606 --> 00:02:05,566
+astrónomo llamado Fritz Zwicky
+observó un grupo enorme de galaxias.
+
+24
+00:02:06,516 --> 00:02:08,629
+Se movían tan rápido que el grupo
+
+25
+00:02:08,629 --> 00:02:12,279
+entero tendría que haberse
+dispersado hacía mucho tiempo.
+
+26
+00:02:13,229 --> 00:02:16,880
+Zwicky propuso que había
+una materia invisible que
+
+27
+00:02:16,880 --> 00:02:20,165
+las mantenía unidas.
+Casi nadie le hizo caso.
+
+28
+00:02:21,115 --> 00:02:23,830
+Tuvieron que pasar
+cuarenta años para que las
+
+29
+00:02:23,830 --> 00:02:26,966
+pruebas fueran tantas que
+ya no se pudieran ignorar.
+
+30
+00:02:27,916 --> 00:02:30,341
+A veces, en la ciencia, tener razón
+
+31
+00:02:30,341 --> 00:02:33,943
+demasiado pronto se parece
+mucho a estar equivocado.
+
+32
+00:02:34,893 --> 00:02:38,114
+Por suerte, las buenas
+ideas saben esperar.
+
+33
+00:02:40,966 --> 00:02:46,100
+¿Y cómo se estudia algo que no se ve?
+Por lo que le hace a lo que sí se ve.
+
+34
+00:02:47,050 --> 00:02:50,626
+Es como el viento. Nunca
+viste el viento. Pero
+
+35
+00:02:50,626 --> 00:02:54,047
+ves moverse las hojas,
+y sabes que está ahí.
+
+36
+00:02:54,997 --> 00:03:01,779
+La gravedad desvía la luz. Si hay mucha masa
+entre una galaxia lejana y nosotros, su
+
+37
+00:03:01,779 --> 00:03:03,958
+imagen nos llega deformada.
+
+38
+00:03:04,908 --> 00:03:08,852
+Haz la prueba: mira una
+vela a través del fondo de
+
+39
+00:03:08,852 --> 00:03:12,796
+una copa de vidrio. La
+llama se estira y se curva.
+
+40
+00:03:13,746 --> 00:03:19,753
+En el espacio pasa igual. Vemos galaxias
+convertidas en arcos. Y midiendo esos
+
+41
+00:03:19,753 --> 00:03:23,758
+arcos, podemos calcular
+cuánta masa hay en el medio.
+
+42
+00:03:24,708 --> 00:03:28,523
+El resultado es siempre el
+mismo: hay mucha más masa
+
+43
+00:03:28,523 --> 00:03:31,824
+de la que se ve. Unas
+cinco o seis veces más.
+
+44
+00:03:32,774 --> 00:03:38,432
+Con esa técnica ya hicimos mapas de la
+materia oscura. Es como descubrir la silueta
+
+45
+00:03:38,432 --> 00:03:41,568
+de alguien invisible,
+echándole harina encima.
+
+46
+00:03:43,933 --> 00:03:50,273
+Si te fascina que se pueda pesar lo invisible,
+dale me gusta, comparte este video y
+
+47
+00:03:50,273 --> 00:03:54,169
+suscríbete. Ahora viene la
+prueba más espectacular.
+
+48
+00:03:57,033 --> 00:04:00,898
+Hace muchísimo tiempo, dos
+grupos enormes de galaxias
+
+49
+00:04:00,898 --> 00:04:04,325
+chocaron de frente. Lo
+llamamos el cúmulo bala.
+
+50
+00:04:05,275 --> 00:04:08,502
+El gas de los dos se
+estrelló, se calentó y se
+
+51
+00:04:08,502 --> 00:04:12,219
+quedó frenado en el medio.
+Aquí lo ves en color rosa.
+
+52
+00:04:13,169 --> 00:04:19,407
+Ese gas es la mayor parte de la materia
+normal. Así que lo lógico sería que casi
+
+53
+00:04:19,407 --> 00:04:21,824
+toda la gravedad estuviera ahí.
+
+54
+00:04:22,774 --> 00:04:26,280
+Pero no. Cuando midieron
+la masa, estaba a los
+
+55
+00:04:26,280 --> 00:04:30,321
+costados. Había pasado de
+largo, sin chocar con nada.
+
+56
+00:04:31,271 --> 00:04:34,358
+Como dos fantasmas que
+se cruzan en un pasillo.
+
+57
+00:04:35,308 --> 00:04:41,763
+Esa es la firma de la materia oscura:
+tiene gravedad, pero casi no choca. Ni con
+
+58
+00:04:41,763 --> 00:04:44,022
+nosotros, ni con ella misma.
+
+59
+00:04:44,972 --> 00:04:49,378
+Por eso puede atravesarte de
+lado a lado, y ni te enteras.
+
+60
+00:04:52,233 --> 00:04:55,812
+Entonces, ¿qué es? Sabemos
+mejor lo que no es.
+
+61
+00:04:56,762 --> 00:05:01,136
+No son estrellas apagadas, ni
+planetas perdidos, ni nubes
+
+62
+00:05:01,136 --> 00:05:04,820
+de gas. Los buscamos, y
+no alcanzan ni de cerca.
+
+63
+00:05:05,770 --> 00:05:09,863
+Lo más probable es que sea
+una partícula que todavía
+
+64
+00:05:09,863 --> 00:05:13,878
+no conocemos. Algo que no
+emite luz, ni la refleja.
+
+65
+00:05:14,828 --> 00:05:20,339
+Para cazarla, los científicos construyeron
+detectores bajo montañas, a más de un
+
+66
+00:05:20,339 --> 00:05:24,402
+kilómetro de profundidad, lejos
+de cualquier interferencia.
+
+67
+00:05:25,352 --> 00:05:29,200
+Esperan que, alguna vez,
+una de esas partículas
+
+68
+00:05:29,200 --> 00:05:32,803
+golpee un átomo y deje
+un destello diminuto.
+
+69
+00:05:33,753 --> 00:05:37,738
+Llevan décadas esperando.
+Y hasta ahora, silencio.
+
+70
+00:05:38,688 --> 00:05:43,828
+Algunos investigadores se preguntan si
+el problema no será otro: quizás no
+
+71
+00:05:43,828 --> 00:05:46,745
+entendemos bien la gravedad. Pero esa idea
+
+72
+00:05:46,745 --> 00:05:49,801
+todavía no logra explicar
+todas las pruebas.
+
+73
+00:05:50,751 --> 00:05:53,737
+Y eso es lo más lindo de la ciencia:
+
+74
+00:05:53,737 --> 00:05:57,968
+cuando algo no encaja, no
+se esconde. Se investiga.
+
+75
+00:06:00,833 --> 00:06:03,683
+Y sea lo que sea, le debemos la vida.
+
+76
+00:06:04,633 --> 00:06:10,391
+Después del nacimiento del universo, la
+materia oscura fue la primera en juntarse.
+
+77
+00:06:10,391 --> 00:06:13,339
+Formó una red gigantesca de hilos y nudos.
+
+78
+00:06:14,289 --> 00:06:19,852
+La materia normal cayó dentro de esos
+nudos, como el rocío que se junta en una
+
+79
+00:06:19,852 --> 00:06:22,562
+telaraña. Y ahí nacieron las galaxias.
+
+80
+00:06:23,512 --> 00:06:27,898
+Sin ese esqueleto invisible,
+probablemente no existiría
+
+81
+00:06:27,898 --> 00:06:30,450
+la Vía Láctea. Ni el Sol. Ni tú.
+
+82
+00:06:31,400 --> 00:06:36,904
+Hoy calculamos que el universo está hecho
+de un cinco por ciento de materia normal,
+
+83
+00:06:36,904 --> 00:06:42,408
+un veintisiete por ciento de materia oscura,
+y un sesenta y ocho por ciento de algo
+
+84
+00:06:42,408 --> 00:06:44,995
+todavía más extraño: la energía oscura.
+
+85
+00:06:45,945 --> 00:06:51,354
+O sea que todo lo que la humanidad
+estudió en su historia, cada libro, cada
+
+86
+00:06:51,354 --> 00:06:54,671
+laboratorio, se ocupó de
+ese cinco por ciento.
+
+87
+00:06:55,621 --> 00:06:58,878
+Del resto, apenas empezamos
+a hacer las preguntas.
+
+88
+00:07:01,733 --> 00:07:03,203
+Hagamos un repaso.
+
+89
+00:07:04,153 --> 00:07:06,802
+Uno. Las galaxias giran tan rápido
+
+90
+00:07:06,802 --> 00:07:10,931
+que deberían deshacerse.
+Algo invisible las sostiene.
+
+91
+00:07:11,881 --> 00:07:17,129
+Dos. Podemos medir esa masa por cómo
+deforma la luz que viene de atrás.
+
+92
+00:07:18,079 --> 00:07:21,168
+Y tres. Todavía no sabemos
+de qué está hecha.
+
+93
+00:07:21,168 --> 00:07:24,942
+Es una de las grandes preguntas
+abiertas de la ciencia.
+
+94
+00:07:25,892 --> 00:07:30,742
+Quizás la respuesta la encuentre alguien
+que hoy está en la escuela. Quizás alguien
+
+95
+00:07:30,742 --> 00:07:32,319
+que está viendo este video.
+
+96
+00:07:33,269 --> 00:07:37,450
+Si te gustó, dale me gusta,
+compártelo y suscríbete.
+
+97
+00:07:37,450 --> 00:07:41,632
+Y cuéntanos: ¿qué crees tú
+que es la materia oscura?
+
+98
+00:07:42,582 --> 00:07:49,204
+En el próximo episodio volvemos al agua:
+¿por qué flota un barco de acero y se hunde
+
+99
+00:07:49,204 --> 00:07:53,540
+una moneda? Hasta entonces.
+Y recuerda: ahora lo sabes.

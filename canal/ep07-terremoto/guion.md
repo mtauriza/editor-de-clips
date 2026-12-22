@@ -106,5 +106,5 @@ Duración: 8:15
 - `7:14` Dos. En los bordes se traban, la roca se dobla, y cuando se suelta, eso es un terremoto.
 - `7:22` Y tres. No se pueden predecir, pero sí podemos prepararnos. Y eso salva vidas.
 - `7:29` Esa misma fuerza que a veces nos asusta levantó las montañas y dio forma a los continentes. Vivimos en un planeta que todavía está en construcción.
-- `7:40` Si te gustó, dale me gusta, compártelo y suscríbete. Y cuéntanos: ¿alguna vez sentiste un temblor? ¿Dónde estabas?
+- `7:39` Si te gustó, dale me gusta, compártelo y suscríbete. Y cuéntanos: ¿alguna vez sentiste un temblor? ¿Dónde estabas?
 - `7:50` En el próximo episodio, algo que está en todas partes y nadie ha visto: la materia oscura. Hasta entonces. Y recuerda: ahora lo sabes.
