@@ -1,0 +1,37 @@
+"""Línea de tiempo + render. Uso: render.py EPISODIO tiempos | cuadros OUT.png esc:t ... | video OUT.mp4 desde hasta"""
+import sys,os,json,subprocess
+A=os.path.dirname(os.path.abspath(__file__));EP=os.path.abspath(sys.argv[1]);sys.path[:0]=[A,EP]
+FPS=30;os.environ.setdefault("LP_NUM_THREADS","1");B=EP+"/build"
+def tiempos():
+    import soundfile as sf
+    from guion import ESCENAS
+    T=[];g=0.
+    for s,_,_,L in ESCENAS:
+        x=1.6 if s=="gancho" else 1.1;i,f=[],[]
+        for n in range(len(L)):
+            d=sf.info(f"{B}/voz/{s}_{n}.wav").duration;i.append(x);f.append(x+d);x+=d+.6
+        x+={"gancho":4.2,"cierre":7.}.get(s,1.0);x=round(x*FPS)/FPS;T.append(dict(id=s,t0=g,dur=x,ini=i,fin=f));g+=x
+    return T
+def cuadro(m,E,T,n):
+    from dibujo import velo,sm
+    t=n/FPS
+    for s in T:
+        if t<s["t0"]+s["dur"]-1e-6:break
+    u=t-s["t0"];getattr(E,s["id"])(m,u,E.Q(s["ini"],s["fin"],s["dur"]))
+    velo(m.sf.getCanvas(),max(1-sm(u,0,.55),sm(u,s["dur"]-(1.6 if s["id"]=="cierre" else .5),s["dur"]-.02)),(0,0,0));m.sf.flushAndSubmit()
+if __name__=="__main__":
+    T=tiempos();N=round((T[-1]["t0"]+T[-1]["dur"])*FPS);json.dump(T,open(B+"/tiempos.json","w"))
+    if sys.argv[2]=="tiempos":print(N,"cuadros",N/FPS/60,"min",[(s["id"],round(s["dur"],1)) for s in T]);sys.exit()
+    from motor import Motor;import escenas as E;m=Motor(B)
+    if sys.argv[2]=="cuadros":
+        from PIL import Image
+        K=sys.argv[4:];w,h=800,450;o=Image.new("RGB",(3*w,(len(K)+2)//3*h));D={s["id"]:s for s in T}
+        for j,k in enumerate(K):
+            i,p=k.split(":");s=D[i];a=p.split(",");x=s["ini"][int(a[0])]+(s["fin"][int(a[0])]-s["ini"][int(a[0])])*float(a[1])
+            cuadro(m,E,T,round((s["t0"]+x)*FPS));o.paste(Image.fromarray(m.buf[...,:3]).resize((w,h),1),(j%3*w,j//3*h))
+        o.save(sys.argv[3])
+    else:
+        a,b=int(sys.argv[4]),min(N,int(sys.argv[5]))
+        p=subprocess.Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","rgba","-s","1920x1080","-r",str(FPS),"-i","-","-c:v","libx264","-preset","fast","-crf","17","-threads","1","-pix_fmt","yuv420p","-g","60",sys.argv[3]],stdin=subprocess.PIPE)
+        for n in range(a,b):cuadro(m,E,T,n);p.stdin.write(m.buf.tobytes())
+        p.stdin.close();sys.exit(p.wait())
