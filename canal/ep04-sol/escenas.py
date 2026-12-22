@@ -178,6 +178,8 @@ def final(m,t,q):
         al=1-sm(R,x-cx-60,x-cx+10) if i<2 else 1
         if al>0 and f<.5:m.esfera(x,540,r_,0 if i==2 else 2,rot=t*.03+.3,T=t,L=(-1,.2,.4),A=A or(1,1,1),B=B or(1,1,1),alfa=al)
     c=m.lienzo(.5)
+    if g*(1-f)>.01:  # la gigante roja se enfría por fuera: se tiñe de rojo
+        w=lambda u:col(tuple(lerp(255,v,u*g*(1-f)) for v in(255,112,64)),1);p=pin(BL);p.setShader(skia.GradientShader.MakeRadial(skia.Point(cx,540),R*1.5,[w(1),w(1),w(0)],[0,.68,1]));p.setBlendMode(skia.BlendMode.kMultiply);c.drawCircle(cx,540,R*1.5,p)
     if f<.5:
         for x,r_,_,_,n in PX:texto(c,n,x,540+r_+44,28,BL,1-sm(R,x-cx-90,x-cx-20),"Bold")
         subir(c,"el centro se encoge, lo de afuera se infla",1300,180,t,q(2,.4),q(3),z=42,p="Bold");subir(c,"Gigante roja",1450,180,t,q(3,.1),q(4),z=80,p="ExtraBold",co=CO);texto(c,"¿?",1210,470,60,AM,ap(t,q(3,.7),q(4)),"ExtraBold")
