@@ -8,7 +8,7 @@ B=EP+"/build";V=f"{B}/{os.path.basename(EP)}.mp4";O=EP+"/shorts";os.makedirs(O,e
 T={x["id"]:x for x in json.load(open(B+"/tiempos.json"))};D={e[0]:e[3] for e in G.ESCENAS}
 def renglones(s,z,mx,p="ExtraBold"):
     f=fuente(z,p);o=[""]
-    for w in s.split():
+    for w in s.replace(" %","\u00a0%").split(" "):
         if f.measureText((o[-1]+" "+w).strip())>mx:o.append("")
         o[-1]=(o[-1]+" "+w).strip()
     return o
