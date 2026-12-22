@@ -102,7 +102,7 @@ Duración: 8:09
 **En pantalla:** Resumen en tres ideas y tarjeta final.
 
 - `7:01` Hagamos un repaso.
-- `7:03` Uno. El Sol no explota porque la gravedad y la presión están en equilibrio, y se corrigen solas.
+- `7:04` Uno. El Sol no explota porque la gravedad y la presión están en equilibrio, y se corrigen solas.
 - `7:11` Dos. Su energía nace al fusionar hidrógeno, muy despacio, en el centro.
 - `7:18` Y tres. La luz que ves salió hace ocho minutos, pero su energía empezó el viaje hace miles de años.
 - `7:26` Cada planta, cada animal, cada desayuno de tu vida existe gracias a esa pelea que nadie gana. Ojalá siga empatada mucho tiempo.
