@@ -11,13 +11,17 @@ Sabemos que está ahí, sabemos cuánto pesa, pero nadie la ha visto jamás. La 
 
 CAPÍTULOS
 0:00 Lo que falta
-0:45 Galaxias que giran mal
-1:53 Una sospecha antigua
-2:39 Ver lo invisible
-3:56 El choque de dos gigantes
-4:51 ¿Y de qué está hecha?
-5:59 El esqueleto del universo
-7:00 Lo que nos llevamos
+0:31 Galaxias que giran mal
+1:14 Una sospecha antigua
+1:44 Cómo se pesa una galaxia
+2:30 Ver lo invisible
+3:17 El choque de dos gigantes
+3:52 La galaxia que la perdió
+4:35 ¿Hay materia oscura en tu casa?
+5:23 ¿Y de qué está hecha?
+6:05 Ya nos pasó antes
+6:50 El esqueleto del universo
+7:30 Lo que nos llevamos
 
 SOBRE ESTE VIDEO
 Animaciones originales, hechas para explicar: los tamaños y las distancias no siempre están a escala.
