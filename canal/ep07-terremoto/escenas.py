@@ -1,4 +1,5 @@
 from comunes import *
+from piezas import *
 capitulo=capitulo_placa
 import guion as G
 def liso(c,t):
@@ -227,3 +228,65 @@ def mini(m):
     paisaje(m,5,ocaso=1,nubes=.6,monte=.6,sol=(.5,.5),hor=.2);c=m.lienzo(.4,.8);r=np.random.default_rng(5)
     for i,(x,w,h,k) in enumerate(((1130,150,420,-.12),(1310,170,600,.10),(1520,190,760,-.13),(1730,170,520,.12))):edif(c,x,900,w,h,k,(110,120,165),1.3,i)
     c.drawRect(skia.Rect.MakeLTRB(-20,895,W+20,H+20),pin((70,48,42)));P=[(1000,890),(1080,930),(1180,905),(1290,960),(1400,915),(1530,985),(1660,930),(1800,1000),(1930,950)];poli(c,P,(255,90,40),1,34,40);poli(c,P,(20,6,6),1,16);return c
+# --- ampliación
+def dentro(m,t,q):
+    A,R=fases(t,q);t2=q(2)-.3
+    m.cielo(120+t*.4,8,.6,.7);c=m.lienzo(.5);x,y,R_=960,1240 if t<t2 else 560,900 if t<t2 else 430
+    if t<t2:
+        tierra_corte(c,x,y,R_,1,-90,90);circ(c,x,y,R_+8,(110,190,255),.5,16,20);k=R(0,.45,0,.95);linea(c,960,340,960,342+8*k+1,BL,1,6);z=A(0,.35);circ(c,960,344,46,CI,z,5,10);panel(c,1190,120,560,470,z);linea(c,1005,330,1190,240,CI,z,4)
+        c.save();c.clipRect(skia.Rect.MakeLTRB(1194,124,1746,586));caja(c,1190,250,560,400,0,(150,112,80),(96,64,50),z);[linea(c,1190,250+i*60,1750,256+i*60,(70,48,40),z*.6,3) for i in range(1,6)];linea(c,1470,250,1470,250+240*k,(12,12,18),z,16);[linea(c,1470+s*60,250,1470,140,GR,z,7) for s in(-1,1)];linea(c,1450,190,1490,190,GR,z,5);c.restore();texto(c,f"{12*k:.0f} km",1610,500,60,AM,z,"ExtraBold");flecha(c,960,520,960,1010,AM,A(1,.05),9);dato(c,"6.371 km","hasta el centro",430,330,A(1,.1),100)
+        rot(c,"ni la cáscara de la manzana",430,560,A(1,.55),46,CI)
+    else:
+        for f,A_,B_ in ((1.,(120,150,96),(120,96,70)),(.985,(214,92,52),(170,54,34)),(.55,(255,170,60),(240,120,40)),(.2,(255,246,200),(255,214,120))):
+            r=R_*f;p=pin(A_);p.setShader(skia.GradientShader.MakeRadial(skia.Point(x,y),r,[col(B_),col(A_)]));c.drawCircle(x,y,r,p)
+        a=A(2,.2,5,.1);reventar(c,x,y-R_,t,q(2,.25),CO,150);circ(c,x,y-R_,16,CO,a,glow=20)
+        for i,z in enumerate((-70,-50,-32,-14,14,32,50,70)):
+            e=math.radians(-90+z*2.1);xe,ye=x+R_*math.cos(e),y+R_*math.sin(e);xe,ye=(x+R_*math.sin(math.radians(z*2.2)),y-R_*math.cos(math.radians(z*2.2)));xm,ym=(x+xe)/2+(x-(x+xe)/2)*.45*(1 if abs(z)>20 else 0),(y-R_+ye)/2+(y-(y-R_+ye)/2)*.45;P=[((1-u)**2*x+2*u*(1-u)*xm+u*u*xe,(1-u)**2*(y-R_)+2*u*(1-u)*ym+u*u*ye) for u in np.linspace(0,1,30)];poli(c,P,CI,.35*a,4);flujo(c,P,t+i*.07,3,.32,BL,a,7,6)
+        flujo(c,[(x,y-R_),(x,y+R_)],t,3,.32,BL,a,7,6);rot(c,"una ecografía de la Tierra",960,90,A(3,.5,4),54,CI);b=A(4,.05)
+        circ(c,x,y,R_*.2,BL,b,5,14);texto(c,"hierro",x,y+14,36,(120,60,10),b,"ExtraBold",sombra=False);texto(c,"metal líquido",x,y+R_*.40,40,(80,30,8),A(4,.6),"ExtraBold",sombra=False)
+        e=A(5,.0)
+        if e>0:
+            for i in range(8):
+                g=i*PI/4;P=[(x+r_*math.cos(g+d),y+r_*math.sin(g+d)) for r_,d in((250,0),(400,0),(405,.32),(330,.40),(250,.36))];flujo(c,P,t+i*.11,4,.25,(255,236,170),e,8,7)
+            rot(c,"el calor es el motor de todo",960,90,e,54,AM)
+def _torre(c,x,y,w,h,fl,co,n=9,a=1.):
+    """Edificio que se dobla: fl = desplazamiento de la punta."""
+    P=lambda u,s:(x+s*w/2+fl*u**1.7,y-h*u)
+    for i in range(n):
+        u,v=i/n,(i+1)/n;forma(c,[P(u,-1),P(u,1),P(v,1),P(v,-1)],co,tuple(k*.72 for k in co),a)
+        for j in range(3):
+            z=-.6+.6*j;xx=x+z*w/2+fl*((u+v)/2)**1.7;yy=y-h*(u+v)/2;caja(c,xx-w*.07,yy-h/n*.3,w*.14,h/n*.55,3,(255,222,140),None,a)
+    return P(1,0)
+def edificio(m,t,q):
+    A,R=fases(t,q);t1=q(1)-.3;t2=q(2)-.3;t5=q(5)-.3
+    s=lambda f,a:a*math.sin(t*f)
+    if t<t1:
+        paisaje(m,t,dia=.5,ocaso=.5,nubes=.4,monte=.7);k=R(0,.3,0,.8);d=s(17,10*k);c=m.lienzo(.4);c.translate(d,0);caja(c,-50,930,2020,170,0,(96,86,84),(54,46,48));_torre(c,680,930,240,560,s(6,36*k),(120,150,190));c.save();c.translate(1240,930);c.rotate(-24*R(0,.55,0,.8));_torre(c,0,0,240,520,0,(190,130,110));c.restore();[circ(c,1100+i*36,930-20*abs(math.sin(i))-30*R(0,.6,0,.9),40,(170,160,150),.6*R(0,.55,0,.8),glow=10) for i in range(10)]
+    elif t<t2:
+        paisaje(m,t,dia=1,nubes=.5,monte=.7);c=m.lienzo(.4);caja(c,-10,930,1940,170,0,(110,150,100),(60,96,64));u=t-t1;am=.16+.85*sm(u,.5,t2-t1-1);z=am*math.sin(u*2.6);[linea(c,960+i*280,250,960+i*280+j*90,930,(170,90,70),1,20) for i in(-1,1) for j in(-1,1)];linea(c,660,250,1260,250,(170,90,70),1,22);X,Y=960+520*math.sin(z),250+520*math.cos(z)
+        for i in(-34,34):linea(c,960+i,250,X+i,Y,GR,1,5)
+        c.save();c.translate(X,Y);c.rotate(-math.degrees(z)*.7);caja(c,-60,0,120,16,6,(180,110,60));persona(c,0,40,1.0,CI);c.restore();persona(c,1510,960,1.5,AM,brazo=.5+.3*math.sin(u*2.6));rot(c,"empujar en el momento justo",960,150,A(1,.35),56,AM)
+    elif t<t5:
+        k=R(2,.35,3,.1);d=s(5.2,20*k);paisaje(m,t,dia=.35,ocaso=.4,nubes=.5,monte=.6);c=m.lienzo(.4);c.save();c.translate(d,0);caja(c,-50,930,2020,170,0,(96,86,84),(54,46,48));_torre(c,400,930,220,190,s(5.2,5*k),(150,160,180),3);_torre(c,960,930,240,420,s(5.2,130*k)*(1+.2*math.sin(t*.7)),(230,120,100) if k>.3 else (150,160,180),8);_torre(c,1520,930,250,740,s(1.6,22*k),(150,160,180),14);c.restore();rot(c,"resonancia",960,150,A(2,.6,3,.05),76,AM,"ExtraBold");dato(c,"6 a 15 pisos","los más castigados, México 1985",960,170,A(3,.45,4),76,CO);[rot(c,"resistió",x,840 if x<900 else 160,A(4,w),48,VE) for x,w in((400,.05),(1520,.25))]
+    else:
+        g=t<q(6)-.3
+        if g:
+            d=s(8,34);c=fondo(m,t);c.save();c.translate(d,0);caja(c,-60,900,2040,190,0,(110,92,80),(60,48,46));[caja(c,600+i*220,850,90,54,10,(24,24,30),(50,50,60)) for i in range(4)];c.restore();[forma(c,[(600+i*220+d,900),(690+i*220+d,900),(690+i*220+d*.12,824),(600+i*220+d*.12,824)],(40,40,50),(20,20,26)) or linea(c,600+i*220+d*.56,862,690+i*220+d*.56,862,AM,1,5) for i in range(4)];caja(c,560,794,830,34,8,(190,200,220),(130,140,160));_torre(c,975+d*.12,794,640,540,d*.08,(130,160,200),8);rot(c,"zapatillas de goma",975,1000,A(5,.5),60,AM);flecha(c,250,980,250+d*3,980,CO,1,10)
+        else:
+            f=s(1.5,60);paisaje(m,t,dia=.2,ocaso=.5,nubes=.5,monte=.4);c=m.lienzo(.4);caja(c,-10,960,1940,130,0,(80,74,84),(44,40,50));P=lambda u,s_:(960+s_*(230-60*u)+f*u**1.7,960-820*u);p=ruta([P(u,-1) for u in np.linspace(0,1,16)]+[P(u,1) for u in np.linspace(1,0,16)]);p.close();relleno(c,p,(100,140,180),(50,70,110),.95,140,960);[linea(c,*P(u,-1),*P(u,1),(170,210,240),.45,3) for u in np.linspace(.06,1,17)];z=ruta([P(u,-.75) for u in(.60,.94)]+[P(u,.75) for u in(.94,.60)]);z.close();relleno(c,z,(22,30,52),None,1);X,Y=P(.94,0);bx,by=X-f*.95,P(.66,0)[1]
+            [linea(c,X+i*50,Y,bx+i*34,by-60,GR,1,5) for i in(-1,1)];bola(c,bx,by,66,(250,190,80),1,12);[flecha(c,1400 if f>0 else 520,330,1400+f*2.2 if f>0 else 520+f*2.2,330,CI,abs(f)/60*A(7,.05),9)];dato(c,"660 toneladas","una bola de acero colgada",370,560,A(6,.4,7,.2),76,AM);rot(c,"la torre va, la bola tira para el otro lado",960,1040,A(7,.1),46,CI)
+def _sismo(c,x,y,w,t,f,co=AM,a=1.):
+    panel(c,x,y-110,w,220,a);poli(c,[(x+30+(w-60)*u,y+f(u)*86) for u in np.linspace(0,1,260)],co,a,4,8)
+def luna7(m,t,q):
+    A,R=fases(t,q);t2=q(2)-.3;t3=q(3)-.3
+    if t<t2:
+        m.cielo(140+t*.5,6,.6,.7);m.esfera(1560,240,80,0,rot=t*.05,T=t,L=(-.6,.4,.5));k=A(1,.0);d=9*math.sin(t*37)*k;c=m.lienzo(.5);c.save();c.translate(d,0);p=ruta([(-30,720),(480,650,960,710),(1440,770,1950,690),(1950,1090),(-30,1090)]);relleno(c,p,(204,204,210),(92,92,102),1,680,1080);astronauta(c,520,770,1.5);caja(c,1050,770,150,80,14,(230,190,90),(150,110,50));linea(c,1125,770,1125,680,GR,1,5);circ(c,1125,672,10,CO,.5+.5*math.sin(t*6),glow=14);c.restore();r=np.random.default_rng(3);N=r.normal(size=260);b=A(0,.65)
+        _sismo(c,560,300,1100,t,lambda u:float(N[int(u*259)])*.5*(math.exp(-u*1.2) if u>.08 else .05)*(1 if u<R(1,0,1,.9)+.06 else .02),CI,b);rot(c,"más de 10 minutos vibrando",1110,480,A(1,.3),48,AM);circ(c,1125,810,60+160*((t*.8)%1),AM,k*(1-(t*.8)%1),6)
+    elif t<t3:
+        m.cielo(40+t*.4,8,.6,.6);c=m.lienzo(.4);p=pin(BL);p.setShader(lin(0,0,0,760,(150,96,70),(226,160,110)));c.drawRect(skia.Rect.MakeWH(W,H),p);circ(c,1450,330,34,(240,246,255),1,glow=40);relleno(c,ruta([(0,690),(400,560,700,680),(1200,760,1920,640),(1920,1090),(0,1090)]),(190,96,60),(96,44,34),1,600,1080);[c.drawOval(skia.Rect.MakeXYWH(100+i*170+40*math.sin(i*3),800+(i*67)%210,90,26),pin((120,56,40),.7)) for i in range(11)]
+        X=720;[linea(c,X+s*70,800,X+s*160,890,GR,1,9) for s in(-1,1)];caja(c,X-120,740,240,70,20,(230,232,240),(140,144,160));[(circ(c,X+s*250,760,104,(60,80,130)),circ(c,X+s*250,760,104,(150,180,240),1,5),[linea(c,X+s*250,760,X+s*250+100*math.cos(z),760+100*math.sin(z),(150,180,240),.6,3) for z in np.linspace(0,2*PI,11)]) for s in(-1,1)];poli(c,[(X+90,745),(X+200,650),(X+300,840)],GR,1,8);bola(c,X+300,866,40,(220,224,236));circ(c,X+300,880,40+240*((t*.6)%1),CI,1-(t*.6)%1,6);dato(c,f"{int(1319*R(2,.3,2,.7)):,}".replace(",","."),"martemotos en cuatro años",1400,560,A(2,.25),110,AM)
+    else:
+        k=.5+.5*abs(math.sin(t*5));c=fondo(m,t,(30,60,60),(6,18,20));g=A(3,.45)
+        for f in range(6):
+            for i in range(31):bola(c,(i*66-20+33*(f%2)),330+f*74-26*abs(math.sin(t*5+i*.35+f)),21,((90,150,255),(255,255,255),(255,220,90))[(i*7+f*3)%3],1)
+        forma(c,[(0,790),(1920,790),(1920,1090),(0,1090)],(70,160,80),(34,96,50));[linea(c,x,790,x-120,1080,BL,.6,5) for x in(560,960,1360)];r=np.random.default_rng(2);N=r.normal(size=260);_sismo(c,410,930,1100,t,lambda u:float(N[int(u*259+t*30)%260])*.42*max(0,math.sin(t*5-u*30))**2*(1 if t<q(4)-.2 else .25),AM,g);rot(c,"¡GOL!",960,220,A(3,.55,4),110,AM,"ExtraBold");rot(c,"apenas un cosquilleo",960,220,A(4,.05),66,VE)

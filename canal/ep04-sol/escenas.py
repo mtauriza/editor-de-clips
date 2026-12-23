@@ -1,4 +1,5 @@
 from comunes import *
+from piezas import *
 import guion as G
 def sol(m,x,y,R,t,**k):m.esfera(x,y,R,1,T=t,rot=t*.003,**k)
 def corte_sol(c,x,y,R,t,a=1.):
@@ -194,3 +195,75 @@ def mini(m):
     m.cielo(210,6,.6,.8);sol(m,1420,540,440,3,luz=1.15);c=m.lienzo(.8,1.05)
     for i in range(12):z=i*2*pi/12;flecha(c,1420+620*math.cos(z),540+620*math.sin(z),1420+490*math.cos(z),540+490*math.sin(z),CI,1,22,20)
     return c
+# --- ampliación
+def _solc(c,x,y,R,t,k=1.):
+    for f,A,B in ((1.,(255,150,50),(255,196,90)),(.71,(255,176,70),(255,214,120)),(.25,(255,240,190),(255,255,240))):
+        r=R*f;p=pin(A);p.setShader(skia.GradientShader.MakeRadial(skia.Point(x,y),r,[col(B),col(A)]));c.drawCircle(x,y,r,p)
+def capas(m,t,q):
+    A,R=fases(t,q);t3=q(3)-.3;t5=q(5)-.3
+    if t<t3:
+        z=1+1.1*R(1,0,1,.3)-1.1*R(2,0,2,.3);m.cielo(30+t*.4,6,.6,.6);c=m.lienzo(.6);c.save();c.translate(960,540);c.scale(z,z);circ(c,0,0,430,(255,140,40),.7,glow=80);_solc(c,0,0,430,t);r=np.random.default_rng(3)
+        for i in range(90):a_=r.random()*6.28;d=108*math.sqrt(r.random());circ(c,d*math.cos(a_+t*.4)+3*math.sin(t*19+i),d*math.sin(a_+t*.4)+3*math.cos(t*17+i),3,(255,140,60),.9)
+        b=A(2,.1)
+        for i in range(10):
+            a_=i*.628+.2;P=[(120*math.cos(a_),120*math.sin(a_))];g=np.random.default_rng(i)
+            for j in range(9):P.append(((120+j*21)*math.cos(a_)+g.normal()*13,(120+j*21)*math.sin(a_)+g.normal()*13))
+            flujo(c,P,t+i*.13,3,.16,BL,b,5,4,8)
+        c.restore();texto(c,"núcleo",960,555,40 if z<1.3 else 58,(120,50,10),A(0,.4,2),"ExtraBold",sombra=False)
+        a=A(1,.35,2);caja(c,1480,430,120,120,14,(255,236,190),(230,150,70),a);dato(c,"150 gramos","en un cubo de 1 centímetro",1530,720,a,72)
+        rot(c,"la energía pasa de mano en mano",960,1010,b*(t<t3),52,AM)
+    elif t<t5:
+        c=fondo(m,t,(200,90,30),(90,26,10),30,(255,220,140));p=pin(BL);p.setShader(lin(0,220,0,1080,(255,190,90),(230,90,30)));c.drawRect(skia.Rect.MakeLTRB(0,230,W,H),p);r=np.random.default_rng(6)
+        for i in range(6):
+            x=160+i*320
+            for s in(-1,1):
+                P=[(x+s*34,980),(x+s*40,640),(x+s*46,330),(x+s*90,270),(x+s*140,360),(x+s*146,660),(x+s*130,930),(x+s*60,1000)];flujo(c,P[:4],t+i*.1+s*.05,7,.3,(255,246,200),1,11,9,12);flujo(c,P[3:],t+i*.1+s*.05,7,.3,(170,40,20),1,11,9,0)
+            c.drawPath(ruta([(x-150,250),(x-80,190+8*math.sin(t*2+i),x+80,190+8*math.sin(t*2+i),x+150,250)]),pin((255,226,150),.9,12))
+        rot(c,"sube caliente",470,560,A(3,.35,4),46,(255,240,180));rot(c,"baja frío",1130,700,A(3,.5,4),46,CI);a=A(4,.1);linea(c,650,120,950,120,BL,a,5);[linea(c,x,100,x,140,BL,a,5) for x in(650,950)];rot(c,"1.000 km cada burbuja",800,80,a,50,AM)
+    else:
+        m.cielo(60+t*.4,6,.6,.7);m.esfera(960,1500,900,1,T=t);c=m.lienzo(.7);h=R(5,.5,5,.9);r=np.random.default_rng(2)
+        for i in range(46):
+            u=(t*.12+r.random())%1;z=-PI/2+(r.random()-.5)*1.7;poli(c,[(960+(905+k)*math.cos(z+.02*math.sin(k*.02+t)),1500+(905+k)*math.sin(z+.02*math.sin(k*.02+t))) for k in range(int(30+420*u),int(130+470*u),14)],(255,214,170),h*(1-u)*.7,5,10)
+        dato(c,"5.500 °C","superficie",960,900,A(5,.05,6,.0),92,AM);dato(c,"más de 1.000.000 °C","atmósfera",960,230,A(5,.55,6),92,CO)
+        a=A(6,.05);caja(c,90,150,760,410,26,NE,None,.72*a);fogata(c,240,480,.62,t,1,a);k=R(6,.1,6,.6);persona(c,390+330*k,520,.95,CI,a);termometro(c,790,440,230,.2+.75*k,a);rot(c,"¿más lejos, más calor?",470,630,a,44,CO)
+def energia(m,t,q):
+    A,R=fases(t,q);t2=q(2)-.3;t3=q(3)-.3;t4=q(4)-.3;t5=q(5)-.3
+    if t<t2:
+        m.cielo(30+t*.4,6,.6,.6);m.esfera(420,560,330,1,T=t);c=m.lienzo(.6);reloj(c,960,560,130,t*1.0*60 if False else min(1,max(0,(t-q(1))/2.))*15,AM,A(0,.3));dato(c,"1 segundo","de Sol",960,860,A(1,.0,2),72,AM);k=R(1,.25,1,.95);ciudad_(c,800,t,A(1,.2),1,5,1190,1790,.8);dato(c,f"{int(500000*k):,} años".replace(",","."),"de energía para toda la humanidad",1490,300,A(1,.3,2),84,CI)
+    elif t<t3:
+        m.cielo(90+t*.4,6,.6,.8);m.esfera(520,540,190,1,T=t);m.esfera(1480,540,26,0,rot=t*.2,T=t,L=(-1,.1,.2));c=m.lienzo(.6)
+        for i in range(30):z=i*2*PI/30;flujo(c,[(520+210*math.cos(z),540+210*math.sin(z)),(520+1500*math.cos(z),540+1500*math.sin(z))],t+i*.21,5,.13,AM,.75,5,5,5)
+        circ(c,1480,540,58,CI,A(2,.45),4,10);rot(c,"nos toca una miga",1480,690,A(2,.5),56,CI);rot(c,"menos de 1 en 2.000 millones",1330,920,A(2,.65),46,BL)
+    elif t<t4:
+        paisaje(m,t,dia=1,nubes=.7,mar=1,sol=(1.3,.82));c=m.lienzo(.4)
+        for i in range(5):y=250+i*70;poli(c,[(((t*170+i*330)%2500)-400+j*16,y+16*math.sin(j*.35+i)) for j in range(22)],BL,.6*A(3,.25),5,6)
+        for i in range(9):x=180+i*190;flujo(c,[(x,860),(x+20*math.sin(i),380)],t+i*.17,4,.28,CI,A(3,.4),7,5)
+        forma(c,[(-10,1090),(-10,850),(280,880),(560,1000),(640,1090)],(70,140,80),(30,80,50));[arbol(c,70+i*105,930+i*22,1.25,1,mece=4*math.sin(t*1.7+i)) for i in range(5)];rot(c,"viento",1500,210,A(3,.28),46);rot(c,"lluvia",1180,640,A(3,.42),46,CI);rot(c,"vida",420,760,A(3,.65),46,VE)
+    elif t<t5:
+        c=fondo(m,t,(30,60,90),(8,14,30));k=R(4,.35,4,.85);p=pin(BL);p.setShader(lin(0,180,0,560,(60,150,200),(20,70,120)));c.drawRect(skia.Rect.MakeLTRB(120,180,900,560),p);[caja(c,120,560+i*110,780,110,0,((150,116,84),(116,88,70),(84,64,58),(40,34,40))[i]) for i in range(4)];r=np.random.default_rng(5)
+        for i in range(8):flujo(c,[(180+i*95,90),(180+i*95,330)],t+i*.2,3,.5,AM,1,6,5)
+        for i in range(60):x=140+740*r.random();u=(t*.07+r.random())%1;y=220+u*(320+430*k);circ(c,x+8*math.sin(t+i),y,5+3*r.random(),VE if y<560 else (60,50,50),.95)
+        caja(c,1200,420,300,440,26,(220,70,60),(140,36,40));caja(c,1236,460,228,120,12,(24,34,60));texto(c,"LUZ",1350,542,64,AM,1,"ExtraBold",sombra=False);poli(c,[(1500,560),(1590,600),(1600,800),(1560,860)],(40,44,60),1,16);flecha(c,930,820,1170,760,AM,A(4,.4),12);rot(c,"luz atrapada hace millones de años",510,120,A(4,.5),44,VE);rot(c,"gasolina = Sol guardado",1350,350,A(4,.1),48,AM)
+    else:
+        m.cielo(30+t*.4,6,.6,.7);m.esfera(960,480,290,1,T=t);c=m.lienzo(.6);a=A(5,.3);barra(c,460,890,1000,44,1-.004,AM,a);linea(c,1457,870,1457,955,CO,a,5);rot(c,"lo que gastó en 4.600 millones de años",1240,1030,A(5,.5),44,CO);rot(c,"casi todo sigue ahí",700,860,a,44,AM)
+def hermanas(m,t,q):
+    A,R=fases(t,q);t3=q(3)-.3;t5=q(5)-.3
+    if t<t3:
+        m.cielo(140+t*.5,-8,.6,.9);g=R(0,.3,1,.2);m.esfera(1240,470,330*g+2,1,T=t,luz=1.25);m.esfera(430,560,72,1,T=t);c=m.lienzo(.8);circ(c,1240,470,330*g,(90,150,255),.5*g);circ(c,1240,470,334*g,(150,190,255),.5*g,8,60);rot(c,"el Sol",430,720,A(0,.3),48,AM);rot(c,"20 veces más pesada",1240,900,A(1,.05,2),52,(170,200,255))
+        a=A(1,.55);caja(c,130,850,700,170,22,NE,None,.75*a);texto(c,"Sol: 10.000 millones de años",160,915,34,AM,a,"Bold","l");texto(c,"Gigante: 10 millones",160,980,34,(170,200,255),a,"Bold","l");caja(c,1240,0,0,0,0,BL)
+        b=A(2,.1)
+        if b>0:caja(c,900,960,680,90,20,NE,None,.8*b);texto(c,"combustible",930,1016,34,BL,b,"Bold","l");barra(c,1160,990,390,34,1-R(2,.2,2,1.),CO,b)
+    elif t<t5:
+        s=q(3,.72);u=t-s;m.cielo(140+t*.5,-8,.6,.9);e=1-.45*sm(t,q(3,.35),s) if u<0 else 0
+        if u<0:m.esfera(960,520,330*e,1,T=t*2,luz=1.3)
+        galaxia(m,330,880,170,.35,.4,t*.05,A(4,.2));c=m.lienzo(.9)
+        if u>=0:
+            r=np.random.default_rng(9);k=1-math.exp(-u*.7);circ(c,960,520,60+90*math.exp(-u),BL,1,glow=90)
+            for i in range(230):z=r.random()*6.28;d=(120+620*r.random()**.6)*k;circ(c,960+d*math.cos(z)*1.15,520+d*math.sin(z)*.9,(3+16*r.random()**3)*(1+.5*k),((255,150,90),(120,190,255),(255,110,140),(255,230,180))[i%4],.75*max(.25,1-u*.06),glow=9)
+            circ(c,960,520,780*k,(150,200,255),.5*max(0,1-u*.2),10,30);velo(c,max(0,1-u*2.2),(255,255,255))
+        rot(c,"el centro se desploma",960,1010,A(3,.4,3,.75),56,CO);rot(c,"brilla como una galaxia entera",960,1010,A(4,.35),60,AM)
+    else:
+        m.cielo(140+t*.5,-8,.6,.8);c=m.lienzo(.6);persona(c,960,1010,3.6,(60,90,150));r=np.random.default_rng(4);k=R(5,.1,5,.9)
+        for i in range(110):z=r.random()*6.28;d=1300*r.random()+300;u=sm(k,r.random()*.6,r.random()*.35+.65);x0,y0=960+d*math.cos(z),500+d*math.sin(z);x1,y1=960+(r.random()-.5)*170,560+r.random()*420;circ(c,lerp(x0,x1,u),lerp(y0,y1,u),4+4*r.random(),(AM,CI,CO)[i%3],.9,glow=9)
+        for s,sub,x,y,co,w in(("O","oxígeno: tu aire",430,330,CI,.1),("Ca","calcio: tus huesos",430,640,BL,.45),("Fe","hierro: tu sangre",1490,480,CO,.65)):ficha(c,x,y,370,240,s,sub,A(5,w,6,.9),co,lambda c,co=co:atomo(c,0,-14,66,t,1,2,co))
+        rot(c,"eres polvo de estrellas",960,170,A(6,.5),80,AM,"ExtraBold")

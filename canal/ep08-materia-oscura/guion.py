@@ -27,6 +27,16 @@ ESCENAS=[
 "A veces, en la ciencia, tener razón demasiado pronto se parece mucho a estar equivocado.",
 "Por suerte, las buenas ideas saben esperar.",
 ]),
+("pesar","Cómo se pesa una galaxia","Lanzamiento de martillo: cuanto más rápido gira, más fuerte hay que tirar; balanza con galaxia; auto y pasajero.",[
+"Un momento. ¿Cómo que pesaron una galaxia? ¿Con qué balanza?",
+"Con una muy ingeniosa: la velocidad. Ata una piedra a una cuerda, y hazla girar sobre tu cabeza.",
+"Cuanto más rápido gira, más fuerte tienes que sostener la cuerda. Si aflojas, la piedra se escapa. Tu mano está midiendo una fuerza, aunque no te des cuenta.",
+"Con las estrellas ocurre lo mismo, pero la cuerda es la gravedad. Y la gravedad depende de cuánta masa haya en el centro.",
+"Entonces basta con medir a qué velocidad giran, para saber cuánto pesa todo lo que las sujeta.",
+"¿Y cómo se mide la velocidad de una estrella? Por su color. Si se acerca, su luz se vuelve apenas más azul. Si se aleja, apenas más roja.",
+"Es lo mismo que le pasa a la sirena de una ambulancia: aguda cuando viene hacia ti, y grave cuando se va.",
+"Cuando hicieron las cuentas con las galaxias, el número no daba. Faltaba casi todo. Lo que brillaba era apenas la punta del iceberg.",
+]),
 ("lente","Ver lo invisible","Copa de vino que deforma una vela; galaxias de fondo estiradas en arcos alrededor de un cúmulo.",[
 "¿Y cómo se estudia algo que no se ve? Por lo que le hace a lo que sí se ve.",
 "Es como el viento. Nunca viste el viento. Pero ves moverse las hojas, y sabes que está ahí.",
@@ -48,6 +58,15 @@ ESCENAS=[
 "Esa es la firma de la materia oscura: tiene gravedad, pero casi no choca. Ni con nosotros, ni con ella misma.",
 "Por eso puede atravesarte de lado a lado, y ni te enteras.",
 ]),
+("aqui","¿Hay materia oscura en tu casa?","Habitación atravesada por partículas invisibles; comparación con una hormiga o grano de arena; halo de la Vía Láctea.",[
+"Quizás te imaginas la materia oscura como algo lejano. Pero está aquí, en la habitación donde me estás escuchando.",
+"Nuestra galaxia entera flota dentro de una nube gigantesca de materia oscura. Y el Sol nos arrastra a través de ella, a más de doscientos kilómetros por segundo.",
+"Es como ir en moto con la visera levantada. Ese viento te cruza todo el tiempo, y no lo notas.",
+"¿Por qué no lo notas? Porque es increíblemente ligero. Toda la materia oscura que hay en este momento dentro del planeta entero pesaría alrededor de un kilo. Sí, un kilo, como un paquete de arroz.",
+"En tu casa, en este instante, habría muchísimo menos que la masa de una sola bacteria.",
+"Entonces, ¿cómo puede dominar el universo? Porque está en todas partes. También en los enormes vacíos entre las estrellas, donde no hay nada más.",
+"Poquito, multiplicado por una inmensidad, da muchísimo. Es como la arena: un grano no pesa nada, pero prueba a cargar un desierto.",
+]),
 ("que","¿Y de qué está hecha?","Lista de sospechosos; detector bajo una montaña; pregunta abierta sobre la gravedad.",[
 "Entonces, ¿qué es? Sabemos mejor lo que no es.",
 "No son estrellas apagadas, ni planetas perdidos, ni nubes de gas. Los buscamos, y no alcanzan ni de cerca.",
@@ -57,6 +76,15 @@ ESCENAS=[
 "Llevan décadas esperando. Y hasta ahora, silencio.",
 "Algunos investigadores se preguntan si el problema no será otro: quizás no entendemos bien la gravedad. Pero esa idea todavía no logra explicar todas las pruebas.",
 "Y eso es lo más lindo de la ciencia: cuando algo no encaja, no se esconde. Se investiga.",
+]),
+("neutrino","Ya nos pasó antes","Pauli propone una partícula fantasma; billones atraviesan el pulgar; detector con agua; tardaron 26 años.",[
+"¿Y si nunca la encontramos? Hay una historia que da esperanza.",
+"En mil novecientos treinta, a los físicos les faltaba energía en una cuenta. Uno de ellos, Wolfgang Pauli, inventó una partícula para arreglarla.",
+"Era invisible, casi no pesaba, y atravesaba todo. El propio Pauli sospechaba que nadie la detectaría jamás.",
+"Pues la detectaron. Tardaron veintiséis años, pero la encontraron. Se llama neutrino.",
+"Y resulta que es de lo más común. Cada segundo, unos sesenta mil millones de neutrinos del Sol atraviesan la uña de tu pulgar. ¡Ahora mismo!",
+"¿Podría ser esa la materia oscura? No. Son demasiado livianos y demasiado rápidos para formar galaxias.",
+"Pero nos dejaron una lección: que algo sea casi imposible de atrapar, no significa que no exista. Significa que hay que inventar una red mejor. Y mientras ves este video, hay miles de personas tejiéndola.",
 ]),
 ("red","El esqueleto del universo","Red cósmica de filamentos; barra de porcentajes 5, 27 y 68; ser humano.",[
 "Y sea lo que sea, le debemos la vida.",

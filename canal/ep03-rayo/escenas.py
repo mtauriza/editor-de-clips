@@ -1,4 +1,5 @@
 from comunes import *
+from piezas import *
 import guion as G
 def fl(t,t0):  # destello con parpadeo
     d=t-t0;return 0. if d<0 else math.exp(-d*3.2)*(.72+.28*math.sin(d*42))
@@ -167,3 +168,65 @@ def cierre(m,t,q):
     f=max(fl(t,q(0,.5)),fl(t,q(2,.3)),fl(t,q(4,.6)));paisaje(m,t,tormenta=1,fla=f*.8,rx=(1.3,.62),mar=1);c=m.lienzo(.45);[rayo(c,1400,300,1370,850,6,s,min(1,1.3*fl(t,z))) for z,s in((q(0,.5),7),(q(2,.3),33),(q(4,.6),19))];agujas_lluvia(c,t,.3);cierre_comun(c,t,q,G.IDEAS,G.PROX)
 def mini(m):
     paisaje(m,3,tormenta=1,fla=.75,rx=(1.2,.62),mar=1);c=m.lienzo(.5,.95);rayo(c,1350,180,1300,860,13,7);flecha(c,1690,820,1690,260,AM,1,34,24);return c
+# --- ampliación
+import mundo
+def _nubarron(c,x,y,e,a=1.,luz=0.):mundo.nube(c,x,y,e,a,tuple(lerp(u,v,luz) for u,v in zip((92,100,128),(226,226,255))),tuple(lerp(u,v,luz) for u,v in zip((34,40,60),(130,120,200))))
+def _fl(t,per,des=0.):u=(t+des)%per;return max(0,math.exp(-u*7),.8*math.exp(-abs(u-.22)*14))
+def formas(m,t,q):
+    A,R=fases(t,q);t3=q(3)-.3;t4=q(4)-.3
+    if t<t3:
+        k1=_fl(t,2.1,.4);k2=_fl(t,2.6,.2)*R(2,0,2,.15);paisaje(m,t,tormenta=.9,monte=.8,fla=.35*k1+.3*k2);c=m.lienzo(.5)
+        _nubarron(c,520,330,2.1,1,k1*(t>q(1)-.2));_nubarron(c,1400,330,2.1,1,.5*k2)
+        g=A(0,.35,1,.02);rayo(c,560,460,640,930,6,3+int(t/1.3),g*_fl(t,1.3));rot(c,"a tierra: la minoría",960,1010,g,52,AM)
+        rot(c,"dentro de la nube: la mayoría",960,1010,A(1,.1,2),52,CI)
+        if t>q(1):rayo(c,330,330,760,300,4,11+int(t/2.1),k1*A(1,.0),ramas=True)
+        rayo(c,800,340,1150,320,6,31+int(t/2.6),k2);rot(c,"de nube a nube",960,1010,A(2,.1,3),52,CI)
+    elif t<t4:
+        c=fondo(m,t);panel(c,250,170,1420,720,1,op=.5);k=R(3,.3,3,.75);x0,x1=430,1490
+        for i in range(9):linea(c,250+i*177,170,250+i*177,890,(70,100,160),.35,2)
+        for i in range(5):linea(c,250,170+i*180,1670,170+i*180,(70,100,160),.35,2)
+        for x,s in((x0,"París"),(x1,"Berlín")):circ(c,x,560,16,AM,A(3,.5),glow=10);texto(c,s,x,630,48,BL,A(3,.55),"Bold")
+        rayo(c,x0,540,x1,540,7,5,.75+.25*math.sin(t*23),k);dato(c,f"{int(829*k)} km","un solo rayo, récord mundial",960,360,A(3,.15),130)
+    else:
+        k=R(4,.35,4,.55);f=_fl(t,1.8,.3)*(t>q(4,.4));paisaje(m,t,dia=.75,nubes=.15,monte=.9,sol=(1.3,.8));c=m.lienzo(.4);velo(c,.25*(t>0),(20,30,70));_nubarron(c,330,330,1.9,1,.4*f);_nubarron(c,420,190,1.5,1,.5*f);agujas_lluvia(c,t,.25,120);
+        persona(c,1500,960,1.5,CI,mira=-1);P=[(560,170),(900,130),(1180,240),(1330,520),(1360,900)];Q_=[]
+        for i,(a,b) in enumerate(zip(P,P[1:])):Q_+=rayo_pts(*a,*b,40+i+int(t/1.8)*7,.08)
+        n=max(2,int(len(Q_)*k));poli(c,Q_[:n],(130,110,255),.6*max(f,.25*k),22,24);poli(c,Q_[:n],BL,max(f,.25*k),6);rot(c,"a muchos kilómetros de la tormenta",1130,150,A(4,.55,5),50,AM);rot(c,"si oyes el trueno, estás a su alcance",960,200,A(5,.2),60,CO,"ExtraBold")
+def catatumbo(m,t,q):
+    A,R=fases(t,q);t2=q(2)-.3;t4=q(4)-.3
+    if t<t2 or t>=t4:
+        f=_fl(t,1.5)+.8*_fl(t,2.3,.9);paisaje(m,t,tormenta=.6,mar=1,monte=.9,fla=.3*min(1,f));c=m.lienzo(.5)
+        for i,(x,y,e) in enumerate(((420,250,1.7),(980,200,2.1),(1530,260,1.8))):_nubarron(c,x,y,e,1,.7*_fl(t,1.5+.4*i,.3*i))
+        for i,(x,p,d) in enumerate(((470,1.5,0),(980,2.3,.9),(1500,1.9,.4))):rayo(c,x,330,x+90*math.sin(i*3+int(t/p)),815,5,int((t+d)/p)*3+i,_fl(t,p,d))
+        barco(c,700+t*6,900+4*math.sin(t*1.3),.42,1,1.5*math.sin(t)) if t>=t4 else None
+        rot(c,"lago de Maracaibo, Venezuela",960,1010,A(0,.5,1),56,AM);dato(c,"140 noches","por año, y hasta 10 horas seguidas",960,600,A(1,.3,2),120,AM);rot(c,"una fábrica de tormentas con horario",960,1010,A(4,.1,5),52,CI);rot(c,"el faro de Maracaibo",960,1010,A(5,.55),70,AM,"ExtraBold")
+    else:
+        n=R(3,.42,3,.55);c=fondo(m,t,tuple(lerp(u,v,n) for u,v in zip((110,150,200),(22,30,66))),tuple(lerp(u,v,n) for u,v in zip((50,90,150),(6,10,26))));circ(c,1500,170+500*n,70,(255,226,150),1-n,glow=40)
+        for s in(-1,1):forma(c,[(960+s*1000,1080),(960+s*1000,300),(960+s*820,240),(960+s*690,420),(960+s*560,380),(960+s*420,700),(960+s*330,860),(960+s*330,1080)],(96,112,120),(44,54,66));forma(c,[(960+s*880,268),(960+s*820,240),(960+s*765,315),(960+s*820,300)],BL)
+        forma(c,[(600,860),(1320,860),(1320,1080),(600,1080)],(60,150,210),(20,70,130));poli(c,[(600+i*18,860+5*math.sin(i*.7+t*3)) for i in range(41)],BL,.8,4);a=A(3,.05)
+        for i in range(7):x=680+i*95;flujo(c,[(x,850),(x+20*math.sin(i),lerp(600,330,n))],t+i*.17,4,.3,CI,a,6,5)
+        for s in(-1,1):flujo(c,[(960+s*820,330),(960+s*560,480),(960+s*330,790),(960+s*120,830)],t,7,.35,AZ,A(3,.5),8,6);
+        _nubarron(c,960,250,2.1,R(3,.7,3,1.),_fl(t,.9)*R(3,.8,3,.9));rot(c,"como el fondo de un tazón",960,560,A(2,.45,3),60,AM);rot(c,"vapor",960,720,A(3,.2,3,.55),46,CI);rot(c,"viento frío",430,600,A(3,.55),46,(170,200,255));rot(c,"viento frío",1490,600,A(3,.55),46,(170,200,255))
+def franklin(m,t,q):
+    A,R=fases(t,q);t3=q(3)-.3;t5=q(5)-.3
+    if t<t3:
+        k=R(1,.05,1,.35);f=_fl(t,1.7);paisaje(m,t,tormenta=.95,monte=.8,fla=.3*f);c=m.lienzo(.5);agujas_lluvia(c,t,.3);_nubarron(c,1330,190,2.3,1,.5*f);cientifico(c,560,985,1.9,t,(120,84,70),(150,140,130),1,.9*k+.05)
+        X,Y=1240+22*math.sin(t*1.4),330+16*math.cos(t*1.9);hx,hy=674,690
+        if k>.02:
+            X,Y=lerp(760,X,k),lerp(700,Y,k);P=[(lerp(hx,X,u),lerp(hy,Y,u)+70*math.sin(PI*u)) for u in np.linspace(0,1,30)];poli(c,P,(230,220,200),1,3);c.save();c.translate(X,Y);c.rotate(20);forma(c,[(0,-90),(62,0),(0,110),(-62,0)],CO,(160,50,60));linea(c,0,-90,0,110,BL,.8,3);linea(c,-62,0,62,0,BL,.8,3);c.restore();x,y=P[5];caja(c,x-5,y+4,10,46,4,AM);circ(c,x,y+8,14,AM,1,6);caja(c,x+2,y+34,18,7,2,AM)
+            for i in range(7):z=i*.9+int(t*12);circ(c,x+34*math.cos(z)*((t*3+i*.2)%1),y+26+34*math.sin(z)*((t*3+i*.2)%1),4,CI,R(1,.6,1,.8),glow=9)
+            flujo(c,P[::-1],t,6,.5,CI,R(1,.6,1,.8),6,5)
+        dato(c,"1752","Benjamin Franklin",420,220,A(0,.5,1,.3),110);rot(c,"¡no lo repitas nunca!",960,140,A(2,.0,2,.5),76,CO,"ExtraBold");rot(c,"el rayo es electricidad",960,140,A(2,.62),70,AM,"ExtraBold")
+    elif t<t5:
+        b=A(4,.35);f=_fl(t,1.9)*(t>q(4,.35));paisaje(m,t,tormenta=.9,monte=.7,fla=.25*f);c=m.lienzo(.5);_nubarron(c,960,170,2.5,1,.5*f);forma(c,[(-10,940),(1930,940),(1930,1090),(-10,1090)],(84,66,52),(46,36,34));casa(c,960,940,3.1);k=R(3,.3,3,.8);linea(c,960,415,960,300,(220,226,240),R(3,.25,3,.4),12);P=[(960,412),(1275,640),(1275,940),(1275,1040)];n=1+3*k;Q_=[P[0]]
+        for i in range(3):
+            u=max(0,min(1,k*3-i));Q_.append((lerp(P[i][0],P[i+1][0],u),lerp(P[i][1],P[i+1][1],u)))
+        poli(c,Q_,(230,160,90),1,9);[linea(c,1275-60+j*22,1040+j*0,1275-60+j*22+10,1062,(230,160,90),k,5) for j in range(6)];rayo(c,900,300,960,300,7,int(t/1.9)+3,f) if False else rayo(c,1000,230,960,300,8,int(t/1.9)+3,f,ramas=False);flujo(c,P,t,8,.8,CI,b,9,7,14);rot(c,"varilla",780,330,A(3,.3,4),46);rot(c,"cable a tierra",1540,820,A(3,.6,4),46,AM);rot(c,"le ofrece un camino mejor",960,130,A(4,.4),64,AM,"ExtraBold")
+    else:
+        g=R(5,.6,6,.7);paisaje(m,t,tormenta=.4*(1-g),dia=.15+.6*g,nubes=.4,monte=.8,rx=(.9,.6));c=m.lienzo(.4);f=_fl(t,1.6)*(1-g);_nubarron(c,520,220,2.,1-g*.5,f);rayo(c,560,330,640,900,6,int(t/1.6),f);agujas_lluvia(c,t,.4*A(5,.35,6,.4),200);r=np.random.default_rng(4)
+        for i in range(16):
+            u=(t*.16+r.random())%1;x=200+1500*r.random();y=300+640*u;a=A(5,.2,6,.5)*min(1,5*u,5*(1-u))
+            for s in(-1,1):bola(c,x+s*(13+20*R(5,.2,5,.4)),y,17,AZ,a)
+        texto(c,"N",0,0)
+        for i in range(19):x=70+i*98;h=(50+190*g)*(.8+.3*math.sin(i*2.3));linea(c,x,1080,x+8*math.sin(t*1.5+i),1050-h,(70,170,90),1,9);[forma(c,[(x,1050-h*w),(x+s*56*g+s*10,1020-h*w),(x+s*20,1056-h*w)],(110,210,110),(50,130,70)) for s,w in((-1,.45),(1,.65),(-1,.85))];circ(c,x+8*math.sin(t*1.5+i),1046-h,14*g,(255,220,110),g)
+        rot(c,"el nitrógeno del aire baja con la lluvia",960,140,A(5,.35,6),54,(150,190,255));rot(c,"crecen gracias a las tormentas",960,140,A(6,.35),64,VE,"ExtraBold")

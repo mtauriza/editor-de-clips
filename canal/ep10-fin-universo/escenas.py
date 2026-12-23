@@ -1,4 +1,5 @@
 from comunes import *
+from piezas import *
 capitulo=capitulo_placa
 import guion as G
 HI,RO,MO=(150,215,255),(255,110,90),(200,150,255)
@@ -151,3 +152,58 @@ def mini(m):
     m.cielo(30,10,.6,.25);r=np.random.default_rng(4);galaxia(m,1420,540,520,.55,-.4,1,1.,(1.,.55,.4));c=m.lienzo(.9,1.1)
     for i in range(120):z=r.random()*6.28;d=300+700*r.random();x,y=1420+d*math.cos(z),540+d*math.sin(z)*.8;linea(c,x,y,x+50*math.cos(z),y+40*math.sin(z),(255,190,130),.8*r.random(),4,8)
     return c
+# --- ampliación
+def _snova(m,c,x,y,s,a=1.,co=(200,220,255)):
+    if a>0:circ(c,x,y,7*s,BL,a,glow=26*s);[linea(c,x-math.cos(z)*46*s,y-math.sin(z)*46*s,x+math.cos(z)*46*s,y+math.sin(z)*46*s,co,.75*a,3*s,10) for z in(0,PI/2)];[linea(c,x-math.cos(z)*24*s,y-math.sin(z)*24*s,x+math.cos(z)*24*s,y+math.sin(z)*24*s,co,.6*a,2.4*s,8) for z in(PI/4,3*PI/4)]
+def _coche(c,x,y,e,luz):
+    [circ(c,x+s*62*e,y,(60+190*luz)*e,(255,236,180),.22+.2*luz,glow=(40+60*luz)*e) for s in(-1,1)];caja(c,x-100*e,y-40*e,200*e,74*e,20*e,(60,70,110),(26,30,54));caja(c,x-70*e,y-94*e,140*e,60*e,20*e,(40,50,84),(26,30,54));[circ(c,x+s*62*e,y,17*e,BL,1,glow=26*e) for s in(-1,1)];[caja(c,x+s*70*e-16*e,y+30*e,32*e,22*e,4*e,(10,10,16)) for s in(-1,1)]
+def velas(m,t,q):
+    A,R=fases(t,q);t1=q(1)-.3;t3=q(3)-.3;t5=q(5)-.3
+    if t<t1:
+        m.cielo(100+t*.4,8,.6,.8);galaxia(m,1560,330,120,.5,.3,t*.1);c=m.lienzo(.5);k=R(0,.5,0,.9);persona(c,300,960,1.4,CI,brazo=.6);P=[(360,860),(1480,390)];X,Y=lerp(P[0][0],P[1][0],.55*k),lerp(P[0][1],P[1][1],.55*k);linea(c,*P[0],X,Y,AM,1,26);[linea(c,lerp(P[0][0],X,u),lerp(P[0][1],Y,u)-12,lerp(P[0][0],X,u)+3,lerp(P[0][1],Y,u)+2,(90,50,10),1,3) for u in np.linspace(0,1,26)];texto(c,"?",1110,470,150,CO,A(0,.75),"ExtraBold")
+    elif t<t3:
+        if t<q(2)-.3:
+            paisaje(m,t,monte=.7,mar=0,estrellas=.8);c=m.lienzo(.6);forma(c,[(900,770),(1020,770),(1700,1090),(220,1090)],(56,58,72),(34,36,48));[linea(c,960,770+u*u*320,960,770+(u+.06)**2*320,BL,.7,3+12*u) for u in((i/6+t*.25)%1 for i in range(6))];k=.5-.5*math.cos((t-t1)*1.0);_coche(c,960+70*k,790+190*k,.16+1.0*k,k);rot(c,"débil: está lejos" if k<.5 else "encandila: está cerca",960,250,min(1,abs(k-.5)*6),62,CI if k<.5 else AM)
+        else:
+            c=espacio(m,t,60);[(relleno(c,ruta([(x-26*e,y+56*e),(x-34*e,y+30*e,x-66*e,y+10*e,x-66*e,y-30*e),(x-66*e,y-110*e,x+66*e,y-110*e,x+66*e,y-30*e),(x+66*e,y+10*e,x+34*e,y+30*e,x+26*e,y+56*e)]),(255,240,180),(255,200,90),A(2,.05+.15*i),y-90*e,y+56*e),caja(c,x-26*e,y+58*e,52*e,34*e,6*e,GR,(100,110,130),A(2,.05+.15*i)),circ(c,x,y-30*e,110*e,(255,220,130),.16*A(2,.05+.15*i),glow=50*e)) for i,(x,y,e) in enumerate(((430,560,2.0),(930,520,1.05),(1240,500,.6),(1440,490,.34)))];rot(c,"misma potencia, distinta distancia",960,850,A(2,.5),58,AM)
+    elif t<t5:
+        m.cielo(100+t*.4,8,.6,.8);G=((430,560,300,1.5),(1010,400,150,.8),(1500,300,70,.42));w=t>=q(4)-.3
+        for i,(x,y,R_,s) in enumerate(G):
+            if w or i==0:galaxia(m,x,y,R_,.5,.3+i,t*.06)
+        c=m.lienzo(.7);g=q(3,.45)
+        for i,(x,y,R_,s) in enumerate(G):
+            if (w or i==0) and t>g:_snova(m,c,x+R_*.45,y-R_*.18,s*(1+.12*math.sin(t*5+i))*min(1,(t-g)*3));reventar(c,x+R_*.45,y-R_*.18,t,g if i==0 else q(4,.05+.15*i),BL,120*s)
+        rot(c,"una bombilla de fábrica",1240,850,A(3,.7,4),62,AM);[rot(c,s,x,y,A(4,.1+.2*i),48,CI) for i,(s,x,y) in enumerate((("cerca",430,840),("lejos",1010,620),("más lejos",1500,450)))]
+    else:
+        c=espacio(m,t,60);k=R(5,.05,5,.6);r=np.random.default_rng(4);panel(c,300,170,1320,720,1);flecha(c,390,810,1560,810,GR,1,4,0);flecha(c,390,810,390,220,GR,1,4,0);texto(c,"distancia",1530,860,34,GR,1,"Bold","r");texto(c,"qué tan débil se ve",410,230,34,GR,1,"Bold","l");poli(c,[(400+1080*u,800-430*u) for u in np.linspace(0,1,20)],GR,.8,5,0,(16,12));f=lambda u:800-430*u-95*u**2.4
+        for i in range(46):
+            u=(i+.5)/46
+            if u<k:circ(c,400+1080*u,f(u)+(r.random()-.5)*36,9,AM,1,glow=9)
+        b=A(5,.6);poli(c,[(400+1080*u,f(u)) for u in np.linspace(0,1,40)],CO,b,6,10);rot(c,"lo esperado",1370,545,A(5,.1),38,GR);rot(c,"lo que vieron",1200,250,b,42,CO);rot(c,"el universo acelera",960,1000,A(6,.6),70,CO,"ExtraBold")
+MS=("ENE","FEB","MAR","ABR","MAY","JUN","JUL","AGO","SEP","OCT","NOV","DIC")
+def calendario(m,t,q):
+    A,R=fases(t,q);t3=q(3)-.3;t5=q(5)-.3
+    if t<t3 or t>=t5:
+        c=espacio(m,t,170);k=R(5,.05,5,.8) if t>=t5 else 0
+        for i,s in enumerate(MS):
+            x,y=210+(i%4)*390,130+(i//4)*285;a=1 if t>=t5 else A(0,.45+.03*i);h=t>=t5 and i<k*12;panel(c,x,y,350,250,a,borde=CO if h else (70,90,130));caja(c,x,y,350,56,16,(150,50,50) if h else (50,70,130),None,a);texto(c,s,x+175,y+42,38,BL,a,"ExtraBold")
+            for d in range(30):circ(c,x+42+(d%10)*30,y+100+(d//10)*46,8,(255,96,60) if h else (90,110,160),a*(.9 if h else .5),glow=6 if h else 0)
+        circ(c,252,230,15+4*math.sin(t*4),AM,A(1,.15),glow=20);rot(c,"Big Bang",330,440 if False else 118,A(1,.2,5),42,AM);b=A(1,.6,3) if t<t3 else 1;circ(c,210+3*390+42+9*30,130+2*285+192,15,CO,b,glow=20);rot(c,"se apaga la última estrella",1560,1000,A(1,.6,5),40,CO);z=A(2,.5)
+        if t<t3 and z>0:
+            velo(c,.72*z);reloj(c,960,470,230,0 if False else 0,CI,0);circ(c,960,440,230,(16,24,50),z);circ(c,960,440,230,CI,z,8,16);[linea(c,960+200*math.sin(i*PI/6),440-200*math.cos(i*PI/6),960+218*math.sin(i*PI/6),440-218*math.cos(i*PI/6),BL,z,5) for i in range(12)];w=1.21*R(2,.55,2,.9);linea(c,960,440,960+180*math.sin(w*2*PI),440-180*math.cos(w*2*PI),BL,z,8);linea(c,960,440,960+115*math.sin(w*PI/6),440-115*math.cos(w*PI/6),AM,z,12);dato(c,"1 de enero, 1:12 a. m.","la fecha de hoy",960,830,z,84,AM)
+        rot(c,"estrellas rojas, brillando despacio",960,1050,A(5,.3,6),44,CO)
+        if t>=q(6)-.3:velo(c,.6*A(6,.0));[circ(c,160+i*200,330+60*math.sin(i*1.1),20,((255,220,120),CI,CO,VE)[i%4],A(6,.45+.03*i),glow=34) for i in range(9)];poli(c,[(60+i*20,300+60*math.sin((i*20-100)/200*1.1)) for i in range(91)],GR,A(6,.2),4);rot(c,"recién encendían las luces",960,600,A(6,.5),80,AM,"ExtraBold")
+    else:
+        k=R(3,.45,4,.9);m.cielo(120+t*.4,8,.6,.8);galaxia(m,lerp(420,820,k),560,330,.5,.2,t*.1);galaxia(m,lerp(1560,1120,k),470,360,.42,2.2,-t*.09,1.,(1.,.8,.6));c=m.lienzo(.6);rot(c,"Vía Láctea",lerp(420,700,k),880,A(3,.3,4),46,CI);rot(c,"Andrómeda",lerp(1560,1240,k),880,A(3,.5,4),46,AM);rot(c,"el Sol se apaga antes del amanecer",960,130,A(3,.0,3,.45),52,AM);rot(c,"casi ninguna estrella chocaría",960,960,A(4,.25),56,VE)
+def vacio(m,t,q):
+    A,R=fases(t,q);t4=q(4)-.3;t6=q(6)-.3
+    def f(u):return 330+330*u*1.0+0-120*math.exp(-((u-.36)/.07)**2)*-1*.9-0*u+(170*math.exp(-((u-.80)/.13)**2))
+    if t<t4:
+        c=fondo(m,t,(50,44,110),(10,10,34),60,VI);P=[(1920*u,f(u)) for u in np.linspace(0,1,120)];relleno(c,ruta(P+[(1920,1090),(0,1090)]),(96,84,170),(34,28,80),1,330,1080);poli(c,P,(190,180,255),1,7,10);e=q(2,.55);u=.37+.012*math.sin(t*2)
+        if t>e and t<q(3)-.3:z=sm(t,e+.3,e+2.);u=lerp(.37,.835,z**1.4)
+        y=f(u)-46;bola(c,1920*u,y,46,AM,1,14);rot(c,"parece que ya llegó",710,300,A(1,.4,2),50,CI);flecha(c,1600,560,1600,730,CO,A(2,.1,3),10);rot(c,"un valle más profundo",1500,520,A(2,.1,3),50,CO);flecha(c,500,f(.37)-50,610,f(.37)-50,VE,A(2,.4,2,.75),12);rot(c,"¿el universo entero?",960,200,A(3,.25),66,VI,"ExtraBold");rot(c,"el final extra",960,200,A(0,.4,1),66,AM)
+        if t>q(3)-.3:c.save();c.clipPath((lambda p:(p.addCircle(1920*u,y,45),p)[1])(skia.Path()),True);circ(c,1920*u,y,46,(20,20,60));r=np.random.default_rng(1);[circ(c,1920*u-44+88*r.random(),y-44+88*r.random(),1.6+1.6*r.random(),BL,.9) for i in range(40)];c.restore();circ(c,1920*u,y,46,VI,1,4,14)
+    elif t<t6:
+        k=R(4,.35,5,.95);m.cielo(120+t*.4,8,.6,.8);r=np.random.default_rng(8);[galaxia(m,x*1920,y*1080,40+80*z,.3+.6*z,z*6,t*.05) for x,y,z in r.random((9,3))];c=m.lienzo(.6);R_=30+1000*k;p=pin(BL);p.setShader(skia.GradientShader.MakeRadial(skia.Point(420,760),R_,[col((90,20,120),.95),col((150,50,190),.9),col((230,150,255),.95)],[0,.8,1]));c.drawCircle(420,760,R_,p) if t>q(4,.3) else None;circ(c,420,760,R_,BL,1 if t>q(4,.3) else 0,5,24);[poli(c,[(420+R_*.9*j/14*math.cos(z+.5*math.sin(t+j*.4)),760+R_*.9*j/14*math.sin(z+.5*math.sin(t+j*.4))) for j in range(15)],(255,170,240),.25,3) for z in np.linspace(0,6.28,13)] if t>q(4,.3) else None;rot(c,"otras reglas adentro",560,820,A(4,.75,5),50,BL);rot(c,"llegaría junto con la luz del aviso",1180,180,A(5,.25),54,CO)
+    else:
+        paisaje(m,t,monte=.7,estrellas=1);c=m.lienzo(.5);persona(c,960,1010,1.4,CI,brazo=0);b=A(6,.3);texto(c,"10",890,470,170,AM,b,"ExtraBold");texto(c,"100",1090,390,86,AM,b,"ExtraBold");rot(c,"años, o incluso más",960,590,b,52);rot(c,"puedes dormir tranquilo",960,200,A(6,.12,6,.3),60,VE)

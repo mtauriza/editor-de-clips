@@ -14,11 +14,15 @@ def partir(s,mx=84):
         a=(o[-2]+" "+o[-1]).split();k=len(a)//2;o[-2:]=[" ".join(a[:k])," ".join(a[k:])]
     return o
 for s,e in zip(T,ESCENAS):  # voz y subtítulos
+    try:W=json.load(open(f"{B}/voz/palabras_{s['id']}.json"))
+    except Exception:W=None
     for n,x in enumerate(e[3]):
         a,sr=sf.read(f"{B}/voz/{s['id']}_{n}.wav",dtype="float32");a=resample_poly(a,SR,sr);i=int((s["t0"]+s["ini"][n])*SR);voz[i:i+len(a)]+=a[:N-i]
-        P=partir(x);t=s["t0"]+s["ini"][n];d=s["fin"][n]-s["ini"][n];L=sum(map(len,P))
+        P=partir(x);t=s["t0"]+s["ini"][n];d=s["fin"][n]-s["ini"][n];L=sum(map(len,P));t_=t;wi=0
         for p in P:
             u=d*len(p)/L;q=p
+            if W and W[n]:
+                k=len(p.split());t=t_+max(0,W[n][wi][1]-.05);wi+=k;u=(t_+W[n][wi][1]-.06 if wi<len(W[n]) else t_+d+.15)-t
             if len(p)>42:
                 k=min((j for j,c in enumerate(p) if c==" "),key=lambda j:abs(j-len(p)/2));q=p[:k]+"\n"+p[k+1:]
             srt.append(f"{len(srt)+1}\n{hms(t)} --> {hms(t+u)}\n{q}\n");t+=u

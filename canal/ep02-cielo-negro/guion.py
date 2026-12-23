@@ -19,6 +19,14 @@ ESCENAS=[
 "Pero eso no resuelve el misterio. Porque de noche el Sol no está, pero todas las demás estrellas sí.",
 "Y son soles. Cada una de ellas. La pregunta correcta es: ¿dónde está toda esa luz?",
 ]),
+("cuantas","¿Cuántas estrellas hay?","Contador de estrellas visibles, ciudad iluminada que las tapa y galaxia con miles de millones.",[
+"Hagamos una cuenta rápida. ¿Cuántas estrellas crees que puedes ver a simple vista, en el lugar más oscuro del planeta?",
+"¿Millones? ¡Ni cerca! Son unas cuatro mil quinientas. Sus nombres cabrían en un cuaderno.",
+"Y desde el centro de una ciudad iluminada, con suerte ves unas pocas decenas. Las demás siguen ahí, tapadas por nuestras propias lámparas.",
+"Pero solo en nuestra galaxia hay más de cien mil millones de estrellas. Si contaras una por segundo, sin dormir ni comer, tardarías más de tres mil años.",
+"Y galaxias hay muchísimas más: cientos de miles de millones, como mínimo. Muchas de ellas, tan grandes como la nuestra.",
+"Así que luz no falta. Hay soles de sobra para llenar cada rincón del cielo. Y la noche, tan tranquila, sigue siendo negra.",
+]),
 ("bosque","Un bosque sin fin","Bosque de árboles en capas hasta tapar el horizonte; los troncos se convierten en estrellas y el cielo se llena.",[
 "Imagina que estás en medio de un bosque pequeño. Entre los árboles puedes ver el campo que hay más allá.",
 "Ahora imagina que el bosque no termina nunca. Mires hacia donde mires, tarde o temprano tu vista choca con un tronco.",
@@ -60,6 +68,16 @@ ESCENAS=[
 "Lo más curioso es quién lo intuyó. En mil ochocientos cuarenta y ocho, el escritor Edgar Allan Poe propuso que la luz de las estrellas más lejanas aún no nos había alcanzado.",
 "Un autor de cuentos de terror se adelantó a los astrónomos.",
 ]),
+("profundo","La foto de la nada","El Hubble apunta a un hueco negro del cielo; aparecen miles de galaxias; línea de tiempo del universo.",[
+"¿Y cómo sabemos que hay un límite? Porque miramos. En mil novecientos noventa y cinco, los astrónomos hicieron algo que parecía una locura.",
+"Apuntaron el telescopio espacial Hubble, una máquina carísima, hacia un pedacito de cielo donde no había nada. Absolutamente nada.",
+"Era un hueco diminuto, como mirar el cielo a través de un grano de arena sostenido con el brazo estirado.",
+"Dejaron la cámara mirando ese punto durante diez días. Y cuando por fin vieron la foto... ¡la nada estaba llena!",
+"Había unas tres mil galaxias en ese puntito negro. Cada una, con miles de millones de soles.",
+"Pero fíjate en lo más importante: entre galaxia y galaxia, seguía habiendo negro. El bosque tiene un borde, y lo estábamos viendo.",
+"Hoy, el telescopio James Webb mira todavía más atrás, cuando el universo era un bebé de unos trescientos millones de años.",
+"Y si pudiéramos retroceder un poco más, llegaríamos a una época en la que no se había encendido ni una sola estrella. Pura oscuridad.",
+]),
 ("brillo","El cielo no es negro del todo","Onda de luz que se estira y pasa a rojo e invisible; antena; mapa moteado del fondo cósmico.",[
 "Y todavía falta una sorpresa. El cielo, en realidad, no es completamente negro.",
 "El universo se expande, y al estirarse estira también la luz que lo atraviesa.",
@@ -69,6 +87,15 @@ ESCENAS=[
 "Pensaron que era una falla. Hasta limpiaron los excrementos de las palomas que anidaban ahí. El zumbido seguía.",
 "Era la luz más antigua que existe. El eco del nacimiento del universo.",
 "Así que el cielo entero sí brilla, en todas direcciones, tal como decía la paradoja. Solo que brilla en un color que no podemos ver. Si tus ojos captaran microondas, la noche nunca sería oscura.",
+]),
+("gracias","La oscuridad que te mantiene vivo","Cielo cegador que derrite la Tierra; la Tierra expulsa calor hacia el cielo negro; nubes como manta.",[
+"Ahora imagina por un momento que la paradoja ganara. Que el cielo entero brillara como la superficie del Sol.",
+"No habría noche, ni sombras, ni dónde esconderse. ¡Todo estaría a más de cinco mil grados!",
+"Los océanos hervirían, las rocas se derretirían, y nosotros jamás habríamos existido.",
+"La oscuridad te mantiene vivo, y lo hace cada noche. La Tierra recibe calor del Sol, y después lo suelta hacia ese cielo negro y helado.",
+"Es como una habitación con una estufa encendida y una ventana abierta. Si cierras la ventana, te asas.",
+"Puedes comprobarlo tú mismo: después de una noche despejada, amanece más frío. Las nubes hacen de manta, y el cielo limpio deja escapar el calor.",
+"O sea que la noche no es solo una pista sobre el origen de todo. Es también la razón por la que estás aquí, preguntándote por ella.",
 ]),
 ("cierre","Lo que nos llevamos","Resumen en tres ideas y tarjeta final.",[
 "Hagamos un repaso.",

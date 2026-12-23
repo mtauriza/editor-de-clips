@@ -1,4 +1,5 @@
 from comunes import *
+from piezas import *
 capitulo=capitulo_placa
 import guion as G
 AR=[((255,70,60),"rojo",1.),((255,150,50),"naranja",.88),((255,225,70),"amarillo",.80),((90,220,110),"verde",.72),((70,140,255),"azul",.62),((165,90,255),"violeta",.54)]
@@ -184,3 +185,70 @@ def cierre(m,t,q):
     paisaje(m,t,ocaso=1,nubes=.6,mar=1,monte=0,hor=.36,sol=(1.4,.42));c=m.lienzo(.4);cierre_comun(c,t,q,G.IDEAS,G.PROX)
 def mini(m):
     paisaje(m,5,dia=1,nubes=.6,mar=1,monte=0,hor=.3,sol=(1.45,.8));c=m.lienzo(.4);persona(c,1450,1050,3.0,AM,brazo=1);return c
+# --- ampliación
+def negro(m,t,q):
+    A,R=fases(t,q);t3=q(3)-.3;t4=q(4)-.3
+    if t<t3:
+        k=.22*R(1,.0,1,.6)+.78*R(2,.05,2,.6);
+        if k<.32:paisaje(m,t,dia=1-k*1.2,nubes=.45*(1-k*3),monte=1.,hor=.36-k*.9,sol=(1.2,.8),estrellas=0)
+        else:m.cielo(60+t*.4,20,.6,.55*sm(k,.6,1));m.esfera(960,4300-900*(k-.3),3400,0,rot=.4+t*.01,T=t,L=(.4,.7,.5));
+        c=m.lienzo(.4)
+        if k>=.32:p=pin(BL);p.setShader(lin(0,0,0,1080,(18,56,150),(110,180,250),1-sm(k,.32,.8)));c.drawRect(skia.Rect.MakeWH(W,H),p)
+        a=A(1,.05,2,.02);forma(c,[(500,1090),(760,760),(860,800),(1010,560),(1180,820),(1300,770),(1560,1090)],(120,132,156),(54,62,84),a);forma(c,[(915,690),(1010,560),(1090,680),(1030,665),(985,705)],BL,None,a);persona(c,1006,568,.62,AM,a,brazo=.5)
+        b=A(2,.02);y=620-50*math.sin(t*.7);
+        if b>0:
+            q_=ruta([(960,y-330),(1120,y-330,1130,y-140,985,y+30),(935,y+30),(790,y-140,800,y-330,960,y-330)]);relleno(c,q_,(255,120,110),(170,40,60),b,y-330,y+30);[linea(c,960+s*22,y+30,960+s*22,y+95,BL,b,3) for s in(-1,1)];caja(c,922,y+92,76,58,10,(180,120,70),(110,70,40),b)
+        X=1700;caja(c,X-14,160,28,760,14,(40,60,110),None,.8);caja(c,X-14,920-740*min(1,k),28,740*min(1,k)+2,14,CI,None,1);texto(c,f"{int(30*min(1,k))} km",X,120,58,BL,1,"ExtraBold");rot(c,"casi sin aire: cielo negro",780,170,A(2,.55),62,CI)
+    elif t<t4:
+        m.cielo(30+t*.5,10,.6,.12);m.esfera(1480,260,95,0,rot=t*.04,T=t,L=(-.6,.4,.5));c=m.lienzo(.5);circ(c,280,190,62,(255,250,230),1,glow=90);p=ruta([(0,820),(480,740,960,800),(1440,860,1920,780),(1920,1080),(0,1080)]);relleno(c,p,(206,206,212),(96,96,104),1,760,1080);r=np.random.default_rng(3)
+        for i in range(26):x,y,s=r.random(3);yy=860+210*y;c.drawOval(skia.Rect.MakeXYWH(x*1900,yy,(40+130*s)*(.5+y),(12+30*s)*(.5+y)),pin((130,130,138),.7))
+        astronauta(c,960,700+8*math.sin(t*1.3),1.9);rot(c,"en la Luna: mediodía con cielo negro",960,1010,A(3,.3),52,AM)
+    else:
+        k=R(5,.05,5,.3);m.cielo(90+t*.4,8,.6,.7);m.esfera(960,540,330,0,rot=.5+t*.05,T=t,L=(-.6,.5,.6),luz=1-k) if k<.99 else None;c=m.lienzo(.5)
+        if k>0:
+            q_=ruta([(960,300),(1090,180,1330,270,1310,540),(1290,800,1090,900,960,850),(830,900,630,800,610,540),(590,270,830,180,960,300)]);relleno(c,q_,(230,60,56),(130,20,40),k,200,900);c.drawPath(q_,pin(CI,k*(.6+.4*math.sin(t*3)),9,16));poli(c,[(960,300),(975,230),(1010,180)],(110,70,44),k,16);relleno(c,ruta([(1000,215),(1080,120,1170,170),(1100,250,1000,215)]),VE,(50,120,70),k,120,250)
+            flecha(c,1590,360,1300,400,CI,A(5,.5),9);rot(c,"el aire: como la cáscara",1560,320,A(5,.5),50,CI)
+        rot(c,"una capa finita, pegada al suelo",960,1000,A(4,.45,5),56,CI)
+def polvo5(m,t,q):
+    A,R=fases(t,q);t2=q(2)-.3;t4=q(4)-.3
+    if t<t2:
+        k=R(1,.1,1,.8);paisaje(m,t,dia=.1,ocaso=.35+.65*k,nubes=.4,mar=1,monte=0,hor=.36,sol=(.9,.41));c=m.lienzo(.4);playa(c,t,940,1);persona(c,460,1030,1.6,(120,80,110));r=np.random.default_rng(4)
+        for i in range(90):x,y,s=r.random(3);circ(c,(x*W+t*(12+20*s))%W,y*680+8*math.sin(t+i),2+3*s,(255,220,170),.55*k,glow=5)
+        [rot(c,s,560+i*400,220,A(1,.3+.15*i),50,AM) for i,s in enumerate(("polvo","humo","sal"))]
+    elif t<t4:
+        k=R(2,.2,2,.8);paisaje(m,t,dia=.25*(1-k),ocaso=.4+.6*k,nubes=.6,mar=1,monte=0,hor=.34,sol=(-.95,.40));c=m.lienzo(.5);velo(c,.22*k,(255,40,10));b=A(2,.05,3,.02)
+        if b>0:
+            r=np.random.default_rng(2)
+            for i in range(120):u=(t*(.10+.08*r.random())+r.random())%1;z=(r.random()-.5);circ(c,1240+z*(60+760*u**1.4)-60*u,720-640*u**.8,(20+95*u),(lambda k_:(int(70+90*k_),int(56+72*k_),int(64+74*k_)))(r.random()),.5*b*(1-u*.8),glow=4)
+            forma(c,[(860,960),(1130,690),(1200,720),(1250,690),(1340,725),(1660,960)],(70,50,60),(26,18,30),b);[flujo(c,[(1210,715),(1210+s*60,820),(1210+s*130,955)],t+s*.3,6,.35,(255,120,40),b,9,8,14) for s in(-1,0,1)];dato(c,"1883","volcán Krakatoa",440,260,b,110)
+        d=A(3,.05);ciudad_(c,1085,t,d,1);r=np.random.default_rng(3)
+        if d>0:
+            x=1920-((t-q(3))*230)%2300;caja(c,x,985,300,84,14,(230,50,44),(140,20,24),d);caja(c,x-76,1002,84,67,12,(230,50,44),(140,20,24),d);caja(c,x-64,1012,40,30,6,(180,220,250),None,d);[circ(c,x+z,1070,24,(20,20,28),d) for z in(-30,90,230)];circ(c,x+20,978,13,(90,150,255) if math.sin(t*12)>0 else CO,d,glow=24);linea(c,x+30,978,x+290,970,BL,d,7);rot(c,"¡pero era solo el atardecer!",960,220,A(3,.6),60,AM)
+    else:
+        k=R(4,.3,4,.7);m.cielo(120+t*.4,6,.6,.8);m.esfera(150,540,130,1,T=t);m.esfera(900,540,150,0,rot=t*.05,T=t,L=(-1,.05,.12));m.esfera(1560,540,72+60*R(5,.0,5,.4),3,L=(-.2,.1,1),luz=1.05-.55*k);c=m.lienzo(.6);forma(c,[(900,392),(1900,470),(1900,610),(900,688)],(0,0,0),None,0);RL=72+60*R(5,.0,5,.4);circ(c,1560,540,RL+1,(255,56,20),.62*k)
+        for s in(-1,1):poli(c,[(300,540+s*110),(900,540+s*160),(1560-RL*.4,540+s*24)],(255,80,50),.7*k,6,14);flujo(c,[(300,540+s*110),(900,540+s*160),(1560-RL*.4,540+s*24)],t,8,.35,(255,150,90),k,6,5)
+        circ(c,900,540,156,(255,70,40),.8*k,5,16);rot(c,"la luz roja se dobla en nuestro aire",960,240,A(4,.6,5,.2),52,CO);rot(c,"todos los atardeceres del mundo",960,240,A(5,.35),66,CO,"ExtraBold")
+def mariposa(c,x,y,e,t,A_,B_,a=1.):
+    if a<=.004:return
+    c.saveLayer(None,pin(BL,a));c.translate(x,y);f=.72+.28*math.sin(t*2.2)
+    for s in(-1,1):
+        c.save();c.scale(s*e*f,e);relleno(c,ruta([(6,-10),(90,-230,300,-250,310,-150),(316,-50,150,10,6,6)]),A_,B_,1,-240,10);relleno(c,ruta([(6,6),(170,20,240,120,160,190),(80,230,20,110,6,20)]),A_,B_,1,6,220);c.drawPath(ruta([(6,-10),(90,-230,300,-250,310,-150),(316,-50,150,10,6,6)]),pin((14,14,24),1,12));c.drawPath(ruta([(6,6),(170,20,240,120,160,190),(80,230,20,110,6,20)]),pin((14,14,24),1,12));[linea(c,10,-6,z,w,(14,14,24),.5,4) for z,w in((250,-200),(290,-120),(220,-40),(180,60),(120,170))];c.restore()
+    caja(c,-9*e,-60*e,18*e,170*e,9*e,(40,34,40));[poli(c,[(s*3*e,-58*e),(s*20*e,-110*e),(s*46*e,-130*e)],(40,34,40),1,4*e) for s in(-1,1)];c.restore()
+def azules(m,t,q):
+    A,R=fases(t,q);t3=q(3)-.3;t4=q(4)-.3;t6=q(6)-.3
+    if t<t3:
+        z=1+.9*R(1,.35,1,.8)-.9*R(2,.0,2,.3);c=fondo(m,t,(30,66,120));c.save();c.translate(960,520);c.scale(1.7*z,1.7*z);ojo(c,0,0,1,1,14*math.sin(t*.8)*(1-R(1,0,1,.2)));c.restore();b=A(1,.45,2,.1);r=np.random.default_rng(3)
+        for i in range(44):
+            g=r.random()*6.28;d=190+150*r.random();x,y=960+d*math.cos(g),520+d*math.sin(g);linea(c,x-26*math.cos(g),y-26*math.sin(g),x+26*math.cos(g),y+26*math.sin(g),(220,236,255),.55*b,4);w=r.random()*6.28;u=(t*.7+r.random())%1;onda_corta(c,x,y,w,20+150*u,(1-u)*b*.8)
+        rot(c,"sin pintura azul: fibras que reparten la luz",960,1000,b,50,CI);rot(c,"un pedacito de cielo en la cara",960,1000,A(2,.3),56,AM)
+    elif t<t4:
+        paisaje(m,t,dia=1,nubes=.3,monte=.7,sol=(1.4,.82));c=m.lienzo(.4);velo(c,.35,(10,40,20));k=R(3,.33,3,.62);mariposa(c,700+30*math.sin(t*.6),500+22*math.sin(t*1.1),1.5,t,(90,200,255),(20,70,200));r=np.random.default_rng(5)
+        a=A(3,.35);[circ(c,1430+190*(r.random()-.5)*(1.6-y),930-150*y*k,5+5*r.random(),(120+int(40*r.random()),84,56),a) for y in r.random(170)];caja(c,1240,935,380,26,12,(210,214,226),None,a);rot(c,"molida: polvo marrón",1430,1030,a,44,(214,160,110));rot(c,"el azul nace de su forma",700,960,A(3,.7),50,CI)
+    elif t<t6:
+        c=fondo(m,t,(20,120,190),(4,16,54),40,BL,100);p=pin(BL);p.setShader(lin(0,0,0,H,(80,190,240),(3,14,48)));c.drawRect(skia.Rect.MakeWH(W,H),p);C_=((255,70,60),(255,170,60),(255,240,110),(90,230,130),(90,170,255));L=(250,360,520,760,1080)
+        for i in range(5):
+            x=300+i*110;y1=L[i];P=pin(BL);P.setShader(lin(0,0,0,y1,C_[i],C_[i],.75));P=pin(C_[i],.8,26);p2=pin(BL,1,30);p2.setShader(skia.GradientShader.MakeLinear([skia.Point(0,0),skia.Point(0,y1)],[col(C_[i],.9),col(C_[i],0)]));c.drawLine(x,0,x,y1,p2)
+        rot(c,"el rojo se pierde primero",520,960,A(4,.4,5,.6),48,CO);[pez(c,(200+i*430-t*40)%2100-80,820+40*math.sin(t+i),.7,t+i) for i in range(4)]
+        k=R(5,.05,5,.6);a=A(5,.0);X=1360;Y=lerp(180,760,k);p=tuple(lerp(u,v,k) for u,v in zip((235,50,46),(34,26,40)));circ(c,X,Y,92,p,a);circ(c,X-52,Y+6,74,p,a);circ(c,X+52,Y+6,74,p,a);poli(c,[(X,Y-80),(X+10,Y-120),(X+30,Y-140)],(90,60,40),a,12);circ(c,X-40,Y-34,16,BL,.35*(1-k)*a);linea(c,1660,180,1660,760,BL,a*.6,4);circ(c,1660,Y,14,AM,a,glow=8);texto(c,f"{int(20*k)} m",1700,Y+16,54,BL,a,"ExtraBold","l")
+    else:
+        paisaje(m,t,dia=1,nubes=.35,mar=1,monte=0,hor=.40,sol=(1.3,.85));c=m.lienzo(.4);playa(c,t,930);persona(c,960,1030,2.1,CI,brazo=R(6,.4,6,.6));[mariposa(c,420+i*1080+60*math.sin(t*.7+i),420+40*math.sin(t*1.3+i),.5,t+i,(90,200,255),(20,70,200),A(6,.3)) for i in range(2)];rot(c,"es luz jugando",960,230,A(6,.75),84,AM,"ExtraBold")

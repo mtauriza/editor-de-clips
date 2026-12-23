@@ -1,4 +1,5 @@
 from comunes import *
+from piezas import *
 capitulo=capitulo_placa
 import guion as G
 _subir=subir
@@ -187,3 +188,87 @@ def cierre(m,t,q):
     paisaje(m,t,ocaso=1,nubes=.5,mar=1,monte=0,hor=.36,sol=(1.45,.42));c=m.lienzo(.4);barco(c,1500,760+5*math.sin(t),1.0,1.,.8*math.sin(t*.8)) if t<q(5)-.3 else None;cierre_comun(c,t,q,G.IDEAS,G.PROX)
 def mini(m):
     agua(m,3,560);c=m.lienzo(.4);barco(c,1270,560,2.0,1.,-2);moneda(c,420,880,2.6,.3);burb(c,420,820,3,12,1,2,260);return c
+# --- ampliación
+def _corona(c,x,y,e,a=1.,co=(255,206,80)):
+    c.save();c.translate(x,y);c.scale(e,e);forma(c,[(-90,40),(-104,-60),(-52,-14),(0,-86),(52,-14),(104,-60),(90,40)],co,tuple(k*.62 for k in co),a);caja(c,-92,30,184,30,8,co,tuple(k*.55 for k in co),a);[circ(c,x_,y_,10,CO if i==1 else CI,a,glow=6) for i,(x_,y_) in enumerate(((-104,-66),(0,-94),(104,-66)))];[circ(c,i*44,45,8,(CO,CI,VE)[i+1],a) for i in(-1,0,1)];c.restore()
+def _lingote(c,x,y,e,a=1.):forma(c,[(x-70*e,y+36*e),(x-48*e,y-36*e),(x+48*e,y-36*e),(x+70*e,y+36*e)],(255,214,90),(190,130,30),a);texto(c,"ORO",x,y+14*e,34*e,(110,70,10),a,"ExtraBold",sombra=False)
+def _ladron(c,x,y,e,a=1.):persona(c,x,y,e,(70,70,90),a);caja(c,x-28*e,y-178*e,56*e,18*e,6*e,(20,20,26),None,a);[circ(c,x+s*11*e,y-169*e,4*e,BL,a) for s in(-1,1)]
+def _balanza(c,x,y,an,L,a=1.):
+    linea(c,x,y,x,y-90,GR,a,10);A_=math.radians(an);P=[(x+s*L*math.cos(A_),y+s*L*math.sin(A_)) for s in(-1,1)];linea(c,*P[0],*P[1],(226,190,110),a,14);circ(c,x,y,18,AM,a);return P
+def corona(m,t,q):
+    A,R=fases(t,q);t2=q(2)-.3;t3=q(3)-.3;t4=q(4)-.3;t6=q(6)-.3;t7=q(7)-.3
+    if t<t2:
+        c=fondo(m,t,(96,56,60),(30,14,28),50,AM);caja(c,-10,880,1940,210,0,(120,70,70),(60,34,44));[caja(c,x,120,70,760,10,(190,170,150),(110,92,90)) for x in(180,1670)];caja(c,430,520,260,400,24,(150,40,60),(80,16,34));caja(c,450,860,220,50,8,AM,(150,100,40));persona(c,560,900,1.9,(150,70,160),brazo=.6*R(1,.0,1,.2));_corona(c,560,552,.62);_corona(c,960,560+12*math.sin(t*1.6),1.5,A(1,.02));circ(c,960,560,210,AM,.12*A(1,.02),glow=60);a=A(1,.45);_ladron(c,1400,900,1.9,a);_lingote(c,1530,820,.8,A(1,.7));rot(c,"¿oro puro... o mezclado con plata?",960,200,A(1,.4),54,AM);rot(c,"un crimen",960,200,A(0,.6,1,.1),72,CO,"ExtraBold")
+    elif t<t3:
+        c=fondo(m,t,(70,56,90),(18,12,34),50,AM);_corona(c,960,500+12*math.sin(t*1.6),2.1);a=A(2,.15);c.save();c.translate(1330,470);c.rotate(-30+20*math.sin(t*5));caja(c,-14,-20,28,240,10,(150,100,60),(90,56,36),a);caja(c,-80,-80,160,80,14,GR,(110,116,136),a);c.restore();k=A(2,.4);linea(c,1180,300,1480,620,CO,k,18,10);linea(c,1480,300,1180,620,CO,k,18,10);rot(c,"sin romperla",960,880,k,64,CO);rot(c,"¿cómo lo harías tú?",960,1000,A(2,.65),52)
+    elif t<t4:
+        c=fondo(m,t,(40,56,96));[panel(c,x,230,620,620,A(3,w)) for x,w in((250,.0),(1050,.45))];_lingote(c,560,480,1.7,A(3,.05));k=A(3,.45);_corona(c,1360,500,1.55,k,(226,216,170));rot(c,"oro: más compacto",560,760,A(3,.12),44,AM);rot(c,"con plata: más grande",1360,760,k,44,GR);rot(c,"mismo peso",960,1000,A(3,.6),56,CI)
+    elif t<t6:
+        w=t>=q(5,.32);k=R(5,.55,5,.8);c=fondo(m,t,(40,56,96));an=9*k+.8*math.sin(t*1.7);P=_balanza(c,960,300,an,480);n=R(5,.3,5,.5);dy=n*0;f=570-150*n
+        for (x,y),s in zip(P,(0,1)):
+            linea(c,x,y,x,y+290,BL,1,4);_lingote(c,x,y+330,1.15) if s else _corona(c,x,y+330,.95,1,(236,220,150))
+        for s in(-1,1):
+            X=960+s*480;y0=lerp(958,520,n);p=pin(BL);p.setShader(lin(0,y0,0,960,(90,190,240),(20,80,150),.62));c.drawRect(skia.Rect.MakeLTRB(X-230,y0,X+230,960),p);poli(c,[(X-230+i*23,y0+5*math.sin(i+t*3)) for i in range(21)],BL,.9,5);c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(X-234,470,X+234,964),20,20),pin(BL,.6,6))
+        b=A(5,.45)
+        flecha(c,P[0][0]-150,880,P[0][0]-150,640,CI,b,14);flecha(c,P[1][0]+150,880,P[1][0]+150,760,CI,b,14);rot(c,"en el aire: parejas",960,150,A(4,.6,5,.3),58,AM);rot(c,"en el agua: ¡se inclina!",960,150,A(5,.62),66,CO,"ExtraBold")
+    elif t<t7:
+        c=fondo(m,t,(40,40,70),(10,10,24),40,AM);_ladron(c,960,930,2.5);[linea(c,x,170,x,980,GR,A(6,.1),16) for x in range(660,1300,90)];rot(c,"caso resuelto",960,150,A(6,.05),84,VE,"ExtraBold")
+    else:
+        c=fondo(m,t,(40,90,120))
+        for i,(x,s,co) in enumerate(((560,"fresco: se hunde",VE),(1360,"viejo: flota",CO))):
+            a=A(7,.4+.2*i);k=sm(t,q(7,.5+.2*i),q(7,.65+.2*i));p=pin(BL);p.setShader(lin(0,380,0,860,(120,206,240),(40,120,190),.7*a));c.drawRect(skia.Rect.MakeLTRB(x-190,380,x+190,860),p);y=lerp(330,800,k) if i==0 else lerp(330,392+7*math.sin(t*2),k);c.save();c.translate(x,y);c.rotate(8 if i==0 else -14);c.drawOval(skia.Rect.MakeLTRB(-50,-66,50,58),pin((244,220,190),a));c.drawOval(skia.Rect.MakeLTRB(-30,-50,2,-4),pin(BL,.5*a));c.restore();c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(x-196,290,x+196,866),24,24),pin(BL,.8*a,8));rot(c,s,x,980,a,54,co)
+def _titanic(c,x,y,e,rot_,k,t,n=0,a=1.):
+    """Barco largo en corte con 16 compartimentos; k = cuántos inundados (0..16)."""
+    c.save();c.translate(x,y);c.rotate(rot_);c.scale(e,e);forma(c,[(-800,-90),(800,-90),(770,110),(-740,110)],(52,56,72),(26,28,40),a);caja(c,-640,-150,1240,64,6,(240,238,230),(170,166,160),a);[caja(c,-600+i*40,-128,18,18,9,(80,120,160),None,a) for i in range(30)];[(forma(c,[(z-34,-150),(z-22,-300),(z+34,-300),(z+34,-150)],(226,150,70),(150,84,40),a),caja(c,z-24,-306,60,36,4,(26,26,34),None,a)) for z in(-420,-160,100,360)];[linea(c,z,-150,z,-400,GR,a,5) for z in(-690,650)]
+    for i in range(16):
+        x0=-730+i*92;caja(c,x0,-70,84,160,4,(18,24,44),None,a);f=max(0,min(1,k-i))
+        if f>0:caja(c,x0,90-160*f,84,160*f,2,(70,170,230),(30,90,170),a)
+        linea(c,x0-4,-56,x0-4,92,GR,a,6)
+    c.restore()
+def titanic(m,t,q):
+    A,R=fases(t,q);t3=q(3)-.3;t4=q(4)-.3;t5=q(5)-.3;t6=q(6)-.3;t7=q(7)-.3
+    if t<t5:
+        k=0
+        if q(2)-.2<t<t3:k=4*R(2,.05,2,.6)
+        elif t>=t3:k=5*R(3,.45,4,.4)
+        agua(m,t,560,7,.35);c=m.lienzo(.4);velo(c,.25,(0,4,30));_titanic(c,960,520+k*5,1.08,-k*.55,k,t);x=lerp(-500,-10,R(3,.0,3,.4)) if t>t3 else -500;iceb_=ruta([(x,560),(x+60,400),(x+130,330),(x+210,420),(x+260,560),(x+300,760),(x+140,960),(x-60,840),(x,560)]);relleno(c,iceb_,(246,252,255),(120,180,220),.96,330,960) if t>t3 else None
+        p=pin(BL);p.setShader(lin(0,560,0,H,(20,100,170),(4,20,60),.35));c.drawRect(skia.Rect.MakeLTRB(0,560,W,H),p)
+        dato(c,"16 compartimentos","separados por paredes de acero",960,850,A(1,.3,2),84,AM);rot(c,"hasta 4 inundados: flota",960,880,A(2,.15,3),58,VE);rot(c,"5 inundados: demasiados",960,900,A(3,.5,4),58,CO);rot(c,"las paredes no llegaban al techo",960,900,A(4,.3),56,CO);rot(c,"RMS Titanic, 1912",960,860,A(0,.15,1),58,AM)
+    elif t<t6:
+        c=fondo(m,t,(40,90,130));k=R(5,.1,5,.95)*6;caja(c,420,60,46,170,12,GR,(110,116,136));caja(c,300,60,166,46,16,GR,(110,116,136));linea(c,443,230,443,470,(130,210,250),.85,26,6);c.save();c.translate(960,560);c.rotate(8);caja(c,-640,-70,1280,210,24,(214,226,244),(130,150,180))
+        for i in range(6):x=-600+i*204;f=max(0,min(1,k-i));caja(c,x,-50,180,164,14,(70,90,130));caja(c,x,114-150*f,180,150*f,12,(110,200,250),(50,130,210)) if f>.02 else None;(poli(c,[(x+170,-44),(x+196,-60),(x+216,-30)],(130,210,250),1,14) if f>=1 and i<5 else None)
+        c.restore();rot(c,"se llena uno... y pasa al siguiente",960,940,A(5,.4),56,CI)
+    elif t<t7:
+        k=R(6,.0,6,.95);agua(m,t,520,8,.25);c=m.lienzo(.4);velo(c,.3,(0,4,30));_titanic(c,960+90*k,500+620*k**1.6,.92,-8-34*k,5+9*k,t);p=pin(BL);p.setShader(lin(0,520,0,H,(20,90,160),(2,14,50),.45));c.drawRect(skia.Rect.MakeLTRB(0,520,W,H),p);dato(c,"2 h 40 min","",1560,250,A(6,.05),100,CO);r=np.random.default_rng(3);[circ(c,700+500*r.random(),1080-((t*(90+80*r.random())+900*r.random())%560),4+8*r.random(),BL,.4*k) for i in range(60)]
+    else:
+        paisaje(m,t,dia=1,nubes=.5,mar=1,monte=0,hor=.42,sol=(1.3,.84));c=m.lienzo(.4);barco(c,960,720+5*math.sin(t),1.7,1,.8*math.sin(t*.9));[(caja(c,590+i*160,700+5*math.sin(t),120,34,16,NA,(190,90,30),A(7,.4)),linea(c,596+i*160,702+5*math.sin(t),704+i*160,702+5*math.sin(t),BL,A(7,.4),5)) for i in range(4)];rot(c,"un lugar en los botes para cada persona",960,250,A(7,.45),54,AM)
+def lava(m,t,q):
+    A,R=fases(t,q);t1=q(1)-.3;t2=q(2)-.3;t5=q(5)-.3;t6=q(6)-.3
+    if t<t2:
+        c=fondo(m,t,(60,66,86),(14,16,28),40,GR);k=t>=t1;co=((210,214,226),(96,100,120)) if k else ((110,200,240),(30,100,180));p=pin(BL);p.setShader(lin(0,520,0,960,*co));c.drawPath(ruta([(420,520+4*math.sin(t*2)),(700,512,960,520+4*math.sin(t*2+1)),(1220,528,1500,520),(1500,960),(420,960)]),p);c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(410,340,1510,970),30,30),pin(BL,.75,10))
+        if k:
+            u=t-t1;y=530+(-400*max(0,1-u*1.4)**2 if u<.72 else 40*math.exp(-(u-.72)*2)*math.sin((u-.72)*9));bola(c,960,y-50,110,(70,72,84));c.save();c.clipRect(skia.Rect.MakeLTRB(420,522,1500,960));c.drawCircle(960,y-50,111,pin((170,174,190),.72));c.restore();rot(c,"mercurio: metal líquido",960,820,A(1,.05),54,(40,44,60) if False else BL);rot(c,"¡la bala de cañón flota!",960,230,A(1,.4),66,AM,"ExtraBold")
+        else:texto(c,"agua",960,780,70,BL,1-A(0,.6),"ExtraBold");texto(c,"¿otro líquido?",960,780,70,BL,A(0,.6),"ExtraBold")
+    elif t<t5:
+        c=fondo(m,t,(90,70,60),(26,18,30),40,AM);caja(c,-10,960,1940,130,0,(130,90,70),(70,46,40));L=((R(2,.40,2,.55),700,940,(240,160,40),(180,96,16),"miel"),(R(2,.58,2,.7),470,700,(120,200,240),(50,140,210),"agua"),(R(2,.72,2,.85),280,470,(250,226,110),(226,190,60),"aceite"))
+        for k,y0,y1,A_,B_,s in L:
+            if k>0:p=pin(BL);p.setShader(lin(0,y0,0,y1,A_,B_,.88));c.drawRect(skia.Rect.MakeLTRB(700,y1-(y1-y0)*k,1220,y1),p);rot(c,s,1420,(y0+y1)/2+18,k,56,A_)
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(690,170,1230,950),34,34),pin(BL,.8,10))
+        for i,(x,yf,w) in enumerate(((820,680,.12),(960,455,.28),(1090,268,.42))):
+            u=max(0,t-q(4,w));y=min(yf,90+520*u*u+60*u) if u>0 else -80;y+=5*math.sin(t*2+i)*(y>=yf)
+            if i==0:c.drawOval(skia.Rect.MakeLTRB(x-32,y-42,x+32,y+42),pin((150,60,150)));circ(c,x-10,y-14,9,BL,.5)
+            elif i==1:caja(c,x-42,y-22,84,44,8,CO,(170,50,50))
+            else:caja(c,x-40,y-34,80,68,14,(214,170,110),(150,106,62))
+            etiqueta_=("uva","tapón","corcho")[i];rot(c,etiqueta_,500,yf+16,sm(t,q(4,w)+.9,q(4,w)+1.3),48)
+        rot(c,"se ordenan solos",960,110,A(3,.2,4),58,AM);rot(c,"cada cosa encuentra su piso",960,110,A(4,.55),58,AM)
+    elif t<t6:
+        k=R(5,.35,5,.6);h=R(5,.6,5,.95);agua(m,t,470+30*k,7+10*k,.9);c=m.lienzo(.4);barco(c,960,470+30*k+460*h,1.3,1,6*h*math.sin(t*2)+12*h);r=np.random.default_rng(5)
+        for i in range(260):v=120+180*r.random();x=300+1320*r.random();y=1080-((t*v+900*r.random())%590);circ(c,x+7*math.sin(t*4+i),y,4+11*r.random(),BL,.5*k)
+        rot(c,"agua con burbujas: sostiene menos",960,200,A(5,.3),60,CI)
+    else:
+        c=fondo(m,t,(40,90,140));an=6*math.sin(t*1.1);P=_balanza(c,960,430,an,420)
+        for (x,y),s in zip(P,(0,1)):
+            linea(c,x,y,x,y+170,BL,1,4);caja(c,x-170,y+330,340,18,9,GR);[linea(c,x,y+170,x+z*160,y+332,BL,.8,3) for z in(-1,1)]
+            if s==0:persona(c,x,y+332,.95,CI)
+            else:relleno(c,ruta([(x,y+180),(x+90,y+280,x,y+328),(x-90,y+280,x,y+180)]),(110,200,250),(40,120,210),1,y+180,y+328)
+        rot(c,"tú",P[0][0],880,1,60,CI);rot(c,"lo que te rodea",P[1][0],880,1,60,AM);rot(c,"flotar es una comparación",960,190,A(6,.45),70,AM,"ExtraBold")

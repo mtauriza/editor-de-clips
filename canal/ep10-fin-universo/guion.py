@@ -28,6 +28,15 @@ ESCENAS=[
 "Es casi el setenta por ciento de todo lo que existe. Y de ella depende el final de la historia.",
 "Quienes lo descubrieron ganaron el premio Nobel de Física en dos mil once.",
 ]),
+("velas","Faros que explotan","Bombillas a distintas distancias; supernova como vela estándar; regla del universo.",[
+"Pero espera: ¿cómo se mide la distancia a una galaxia que está a miles de millones de años luz? No hay cinta métrica para eso.",
+"Con un truco que usas todas las noches. Si ves los faros de un coche muy débiles, sabes que está lejos. Si te encandilan, está cerca.",
+"Funciona porque ya sabes cuánto brilla un faro de verdad. En el cielo hacía falta algo parecido: una luz de potencia conocida.",
+"Y existe. Hay un tipo de estrella, pequeña y muy densa, que al explotar brilla siempre más o menos con la misma fuerza. ¡Como una bombilla de fábrica!",
+"Entonces, si la vemos débil, está lejos. Y si la vemos intensa, está cerca. Comparando el brillo, podemos calcular exactamente cuánto.",
+"Cuando los científicos midieron decenas de esas explosiones, las más lejanas eran más débiles de lo esperado.",
+"Estaban demasiado lejos. El espacio se había estirado más de la cuenta. Así se descubrió que el universo acelera.",
+]),
 ("helado","Final uno: el gran frío","Línea de tiempo; galaxias que desaparecen; estrellas que se apagan; enanas rojas; agujeros negros que se evaporan.",[
 "Primer final, y el más probable según lo que sabemos hoy: el gran frío.",
 "Si la expansión sigue, las galaxias lejanas se irán perdiendo de vista, una tras otra, como barcos en el horizonte.",
@@ -37,6 +46,15 @@ ESCENAS=[
 "Solo quedarán agujeros negros. Y hasta ellos, según calculó Stephen Hawking, se evaporan. Muy, muy lentamente.",
 "Al final, apenas un poco de luz débil, perdida en un espacio inmenso, frío y silencioso.",
 "No hay una explosión, ni un gran estallido. Es más bien como una fogata que se apaga de a poco.",
+]),
+("calendario","Un calendario para no asustarse","El Sol se apaga, Andrómeda se acerca, última estrella; comparación en un año.",[
+"Son números tan grandes que no dicen nada. ¿Quién puede imaginar cien billones de años? Hagamos algo: metamos toda la historia en un solo año.",
+"Imagina que el primero de enero es el Big Bang, y que la última estrella se apaga el treinta y uno de diciembre, a medianoche.",
+"¿En qué fecha estamos hoy? ¿En julio? ¿En marzo? No. ¡Todavía es primero de enero, y ni siquiera es la una y media de la madrugada!",
+"El Sol se apagará ese mismo día, antes de que amanezca. Y a esa hora, nuestra galaxia quizás ya haya chocado con su vecina, Andrómeda.",
+"No te asustes: entre las estrellas hay tanto espacio, que casi ninguna chocaría con otra. Sería como cruzar dos enjambres de abejas, separadas por kilómetros.",
+"Todo lo que sigue, el resto de enero, febrero, y así hasta diciembre, será de estrellas rojas, pequeñitas, brillando despacio.",
+"O sea que no llegamos tarde a la fiesta del universo. Llegamos cuando recién encendían las luces. Lo que nos espera por delante, es casi todo.",
 ]),
 ("cta","Pausa","Botones animados: me gusta, compartir y suscribirse.",[
 "Tranquilo, falta muchísimo. Tienes tiempo de sobra para darle me gusta, compartirlo con un amigo y suscribirte. Vamos con los otros dos finales.",
@@ -59,6 +77,15 @@ ESCENAS=[
 "Es una idea hermosa. Pero por ahora, es solo eso: una idea.",
 "Y la ciencia necesita algo más que belleza: necesita pruebas.",
 ]),
+("vacio","El final sorpresa","Bola en un valle que cae a uno más profundo; burbuja que se expande a la velocidad de la luz.",[
+"Te prometí tres finales, pero hay uno extra. Es el más raro de todos.",
+"Imagina una pelota apoyada en un pequeño hueco, a mitad de una montaña. Está quieta, y parece que ya llegó.",
+"Pero abajo hay un valle mucho más profundo. Si algo la empujara lo suficiente, caería.",
+"Algunos cálculos sugieren que el universo entero podría estar así: cómodo, pero no del todo en el fondo.",
+"Si en algún rincón cayera, se formaría una burbuja que crecería casi a la velocidad de la luz, con otras reglas adentro. Quizás otra química, otra luz, otra forma de existir.",
+"¿Lo veríamos venir? No. Llegaría junto con la luz del aviso.",
+"¿Y es para preocuparse? Para nada. Los cálculos dicen que habría que esperar un tiempo muchísimo más largo que la edad del universo. Muchísimo más. Hay mil cosas por las que perder el sueño, y esta no es una de ellas.",
+]),
 ("hoy","¿Y qué sabemos hoy?","Telescopio mapea millones de galaxias; tres caminos con signos de pregunta; persona mirando el cielo.",[
 "Entonces, ¿cuál va a ser? Lo más honesto es decir que todavía no lo sabemos.",
 "Hace muy poco, un gran proyecto que hizo un mapa de millones de galaxias encontró una pista: tal vez la energía oscura se esté debilitando.",
@@ -73,14 +100,14 @@ ESCENAS=[
 "Uno. El universo se expande, y cada vez más rápido, empujado por algo que llamamos energía oscura.",
 "Dos. Si eso sigue así, el final más probable es el gran frío: un universo oscuro y silencioso.",
 "Y tres. Si la energía oscura cambia, el final también cambia. La historia todavía no está escrita.",
-"Empezamos esta serie con un agujero negro, y llegamos hasta el fin de todo. En el camino pasamos por rayos, mares, terremotos y atardeceres. Todo es parte de la misma historia. Y tú también.",
+"Empezamos este viaje con un agujero negro, y ya llegamos hasta el fin de todo. En el camino pasamos por rayos, mares, terremotos y atardeceres. Todo es parte de la misma historia. Y tú también.",
 "Si te gustó, dale me gusta, compártelo y suscríbete. Y cuéntanos: ¿con cuál de los tres finales te quedas?",
-"El próximo tema lo eliges tú: déjanos tu pregunta en los comentarios. Gracias por acompañarnos. Y recuerda: ahora lo sabes.",
+"En el próximo episodio volvemos a la Tierra, y despegamos: ¿por qué vuela realmente un avión? Casi todos lo explican mal. Hasta entonces. Y recuerda: ahora lo sabes.",
 ]),
 ]
 SFX=[("sorpresa",3,.4,"brillo"),("helado",5,.3,"temblor"),("desgarro",3,.6,"temblor"),("rebote",4,.6,"brillo"),("cierre",0,0,"brillo")]
 IDEAS=[("Se expande y acelera","la empuja la energía oscura"),("El gran frío","es el final más probable"),("Nada está escrito","si ella cambia, cambia el final")]
-PROX=["El próximo tema","lo eliges tú"]
+PROX=["¿Por qué vuela","un avión?"]
 MINI=["ASÍ","TERMINA","TODO"]
 SHORTS=[("sorpresa",2,6,"El universo está acelerando"),("helado",1,6,"Así se apagará el universo"),("hoy",1,5,"¿Hay que reescribir el final?")]
 DESCRIPCION="¿Cómo va a terminar todo? Viajamos billones de años hacia el futuro para conocer los tres finales posibles del universo: el gran frío, el gran desgarro y el gran colapso. Y te contamos la pista reciente que podría obligarnos a reescribir la historia."

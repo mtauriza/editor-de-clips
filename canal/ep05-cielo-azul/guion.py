@@ -39,6 +39,14 @@ ESCENAS=[
 "O sea que el color del cielo no está solo allá arriba. También se fabrica dentro de tu cabeza.",
 "Un ave, que ve luz ultravioleta, seguramente ve un cielo muy distinto al tuyo.",
 ]),
+("negro","Dónde se acaba el azul","Ascenso en globo y cohete: el cielo pasa de celeste a azul profundo y a negro.",[
+"Hagamos otra prueba. Si el azul viene del aire, ¿qué pasa si subimos hasta donde casi no hay aire?",
+"Sube a una montaña alta. El cielo ya se ve más oscuro, de un azul profundo.",
+"Sigue subiendo, en un globo, hasta treinta kilómetros. Debajo de ti quedó casi todo el aire. Y arriba, el cielo es negro, ¡aunque sea pleno mediodía!",
+"Los astronautas que caminaron por la Luna vieron lo mismo: el suelo brillante, el Sol encendido, y un cielo negro como la tinta.",
+"Sin aire no hay nada que reparta la luz. El cielo azul no es un techo: es una capa finita, pegada al suelo.",
+"Si la Tierra fuera una manzana, el aire que la rodea sería casi tan delgado como la cáscara. Y en esa cáscara caben todas las nubes, todas las aves y todas las tormentas.",
+]),
 ("atardecer","Un camino mucho más largo","Corte de la Tierra: el camino de la luz es corto al mediodía y larguísimo al atardecer; los azules se pierden.",[
 "Vamos con el atardecer. El aire es el mismo. Lo que cambia es el camino.",
 "Al mediodía, la luz cae casi en vertical y cruza una capa fina de aire.",
@@ -47,6 +55,14 @@ ESCENAS=[
 "Cuando la luz por fin llega a tus ojos, el azul ya casi no está. Solo quedan los que saben ir en línea recta: el naranja y el rojo.",
 "Y aquí viene una idea hermosa: el azul que le falta a tu atardecer está pintando el cielo de día de otras personas, un poco más al oeste.",
 "Tu atardecer rojo y su cielo azul son dos mitades de la misma luz.",
+]),
+("polvo5","Los mejores atardeceres","Volcán que lanza partículas; atardecer rojo intenso; Luna roja durante un eclipse.",[
+"¿Y por qué algunos atardeceres son inolvidables, y otros pasan sin pena ni gloria?",
+"Depende de lo que flota en el aire. El polvo, el humo y la sal del mar cambian la mezcla.",
+"En mil ochocientos ochenta y tres explotó el volcán Krakatoa, en Indonesia. Lanzó tanta ceniza que los atardeceres se volvieron rojos en todo el planeta, durante meses.",
+"En algunas ciudades llamaron a los bomberos, porque creían que el horizonte se estaba incendiando.",
+"Y ese mismo truco pinta la Luna. En un eclipse total, la Tierra le tapa el Sol, pero un poco de luz roja se dobla a través de nuestro aire y la alcanza.",
+"O sea que cuando ves una Luna roja, estás viendo todos los atardeceres del mundo, proyectados al mismo tiempo sobre ella.",
 ]),
 ("cta","Pausa","Botones animados: me gusta, compartir y suscribirse.",[
 "Si esa idea te gustó tanto como a mí, dale me gusta, compártela con alguien que ame los atardeceres y suscríbete. Ahora, a la cocina.",
@@ -60,6 +76,15 @@ ESCENAS=[
 "¿Y si agregas demasiada leche? Todo se vuelve blanco. Y eso explica las nubes.",
 "Sus gotitas son mucho más grandes que una onda de luz, y desvían todos los colores por igual. Todos juntos dan blanco.",
 "Y cuando una nube es muy gruesa, la luz casi no llega abajo. Por eso se ve gris.",
+]),
+("azules","El azul que no es azul","Mariposa morfo, ojos azules y mar; estructura que dispersa luz sin pigmento.",[
+"Este juego de luces está por todas partes, aunque no lo sepas. Empecemos por los ojos.",
+"En un ojo azul no hay ni una gota de pintura azul. Lo que hay son fibras diminutas que reparten la luz, igual que el aire.",
+"Es decir que quien tiene ojos azules, lleva un pedacito de cielo en la cara.",
+"Con las alas de algunas mariposas pasa algo parecido. Si pudieras molerlas, el polvo sería marrón. El azul nace de su forma, no de un color.",
+"¿Y el mar? Ese es otro truco. El agua se traga la luz roja y deja pasar la azul. En un vaso no lo notas, pero en metros y metros de agua, sí.",
+"Por eso, a veinte metros de profundidad, una manzana roja se vería casi negra.",
+"Así que el azul más famoso del mundo, el del cielo, el del mar y el de unos ojos, casi nunca es un color guardado. Es luz jugando.",
 ]),
 ("marte","Un atardecer azul","Horizonte marciano rojizo con Sol pequeño rodeado de azul.",[
 "Y para terminar, viajemos a un lugar donde todo ocurre al revés: Marte.",

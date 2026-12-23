@@ -48,6 +48,22 @@ ESCENAS=[
 "El sonido recorre un kilómetro cada tres segundos. Si contaste nueve, el rayo cayó a unos tres kilómetros.",
 "Y si cada vez cuentas menos, la tormenta viene hacia ti.",
 ]),
+("formas","Un zoológico de rayos","Rayo dentro de la nube, rayo entre nubes, rayo a tierra y rayo positivo; megarrayo sobre un mapa.",[
+"Cuando piensas en un rayo, imaginas uno que cae al suelo. Pero esos son la minoría.",
+"La mayoría nunca sale de la nube. Salta de una zona a otra, y desde abajo solo ves que el cielo se ilumina por dentro, como una lámpara gigante.",
+"Otros saltan de una nube a la siguiente, y pueden recorrer distancias enormes.",
+"El récord ocurrió en Estados Unidos, en dos mil diecisiete: un solo rayo de más de ochocientos kilómetros. ¡Como ir de París a Berlín en un único destello!",
+"Y también está el más traicionero: el que nace en la parte alta de la nube, y cae a muchos kilómetros de la tormenta, incluso donde el cielo se ve azul.",
+"Por eso, si escuchas un trueno, aunque sea lejano, ya estás al alcance del próximo rayo. No hace falta que llueva sobre tu cabeza: entra bajo techo y espera.",
+]),
+("catatumbo","El lugar donde nunca para","Mapa de Venezuela con el lago de Maracaibo; tormenta sobre el lago; barcos que se guían por la luz.",[
+"Hay un lugar en el mundo donde este espectáculo es casi rutina: el lago de Maracaibo, en Venezuela.",
+"Donde el río Catatumbo entra en el lago, hay tormentas unas ciento cuarenta noches por año. Y muchas de ellas duran hasta diez horas seguidas.",
+"¿Por qué justo ahí? Porque el lago está rodeado de montañas, como el fondo de un tazón.",
+"De día, el Sol calienta el agua y el aire se llena de humedad. De noche baja el viento frío de las montañas, y empuja todo ese vapor hacia arriba.",
+"Es una fábrica de tormentas que se enciende casi con horario. Tan puntual, que la gente de la zona ni se sorprende, y los turistas viajan desde muy lejos para verla.",
+"Durante siglos, los navegantes usaron esos destellos para orientarse en la oscuridad. Lo llamaban el faro de Maracaibo.",
+]),
 ("cta","Pausa","Botones animados: me gusta, compartir y suscribirse.",[
 "Si ya estás contando segundos en cada tormenta, dale me gusta, comparte el truco con alguien y suscríbete. Ahora, los mitos.",
 ]),
@@ -59,6 +75,15 @@ ESCENAS=[
 "Lo que te protege es la carrocería de metal. La corriente viaja por fuera y sigue hacia el suelo, sin pasar por ti.",
 "Mito tres: hay que refugiarse bajo un árbol. Es de lo más peligroso que puedes hacer.",
 "Lo correcto es entrar en un edificio o en un auto cerrado, y esperar media hora después del último trueno.",
+]),
+("franklin","El hombre que domó al rayo","Cometa bajo la tormenta con llave; casa con pararrayos que lleva la corriente al suelo; átomo de nitrógeno que cae con la lluvia.",[
+"¿Y si en lugar de escapar del rayo, le ofreciéramos un camino? Eso pensó Benjamin Franklin, hace más de doscientos setenta años.",
+"Cuentan que remontó una cometa durante una tormenta, con una llave de metal atada al hilo. Y de la llave saltaron chispas.",
+"¡Ni se te ocurra repetirlo! Otros lo intentaron, y uno de ellos murió. Pero la prueba quedó clara: el rayo es electricidad.",
+"De ahí nació un invento genial y sencillo: una varilla de metal en el techo, unida por un cable a la tierra.",
+"El pararrayos no espanta al rayo. Hace lo contrario: lo invita a pasar por el cable, y no por tu casa. Hoy lo llevan los edificios altos, las iglesias y los hospitales de todo el mundo.",
+"Y los rayos también nos hacen un favor. Su calor rompe el nitrógeno del aire, la lluvia lo lleva al suelo, y las plantas lo usan para crecer.",
+"Así que una parte de la vida que ves en el campo, creció gracias a las tormentas.",
 ]),
 ("misterio","Lo que todavía no sabemos","Rayo cósmico que entra a la nube; duendes rojos sobre la tormenta vistos desde el espacio.",[
 "Y ahora, la parte que más me gusta: hay algo que la ciencia aún no termina de explicar.",

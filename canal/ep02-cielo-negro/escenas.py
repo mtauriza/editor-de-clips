@@ -1,4 +1,5 @@
 from comunes import *
+from piezas import *
 import guion as G
 _r=np.random.default_rng(3)
 _E=_r.random((2600,3));_E[:,2]=_r.pareto(1.6,2600)
@@ -161,3 +162,68 @@ def mini(m):
     paisaje(m,5,monte=.7,estrellas=1.2,az=235);c=m.lienzo(.7,1.2);persona(c,1500,1040,2.6,CI,brazo=1);r=np.random.default_rng(3)
     for i in range(26):x,y=1050+r.random()*820,60+r.random()*420;circ(c,x,y,6+10*r.random(),AM,.9,glow=22)
     return c
+# --- ampliación
+_C=np.random.default_rng(21).random((900,3))
+def cuantas(m,t,q):
+    A,R=fases(t,q);t2=q(2)-.3;t3=q(3)-.3;t4=q(4)-.3
+    if t<t3:
+        k=sm(t,t2,q(2,.45));m.cielo(140+t*.5,16,.6,1.-.9*k);c=m.lienzo(.5);n=int(4500*R(0,.5,1,.75))
+        for i in range(420):
+            x,y,z=_C[i];b=(.35+.65*z)*(1-k*(z<.93));circ(c,x*W,y*760,1.6+2.6*z**3,BL,b*(.7+.3*math.sin(t*2+i)),glow=4)
+        if k>0:velo(c,.34*k,(255,170,90))
+        ciudad_(c,1090,t,k,1.);persona(c,960,1010,1.2,CI,1-k,brazo=.9*R(0,.2,0,.5))
+        dato(c,f"{n:,}".replace(",","."),"estrellas a simple vista",960,330,A(1,.1,2),130);rot(c,"en la ciudad: unas pocas decenas",960,250,A(2,.35,3),62,AM)
+    elif t<t4:
+        m.cielo(60,8,.6,.5);galaxia(m,960,470,560,.5,.25,t*.05);c=m.lienzo(.6);u=t-q(3);dato(c,"100.000.000.000","de estrellas en nuestra galaxia, como mínimo",960,240,A(3,.02,3,.55),100)
+        a=A(3,.5,4);reloj(c,960,560,150,u*60,AM,a);dato(c,f"{int(3100*R(3,.6,3,.95)):,} años".replace(",","."),"contando una por segundo",960,850,a,96,CI)
+    else:
+        m.cielo(20+t*.6,6,.6,.8);r=np.random.default_rng(8);K=R(4,.0,4,.8)
+        for i in range(26):
+            x,y,z,g=r.random(4)
+            if i/26<K:galaxia(m,90+x*1740,90+y*760,40+120*z*z,.25+.6*g,g*6,t*.04,.9)
+        c=m.lienzo(.5);rot(c,"cientos de miles de millones de galaxias",960,960,A(4,.25,5),58,CI);rot(c,"¿y toda esa luz?",960,960,A(5,.3),72,AM,"ExtraBold")
+def hubble_(c,x,y,e,ang=0.,a=1.):
+    c.saveLayer(None,pin(BL,a));c.translate(x,y);c.rotate(ang);c.scale(e,e)
+    for s in(-1,1):caja(c,-70,s*150-46,150,92,4,(70,104,180),(34,54,110));[linea(c,-70+30*i,s*150-46,-70+30*i,s*150+46,(150,180,240),.5,2) for i in range(6)];linea(c,0,s*50,0,s*104,GR,1,7)
+    caja(c,-150,-52,190,104,12,(244,246,252),(120,130,156));caja(c,36,-46,130,92,8,(214,220,234),(100,110,138));caja(c,158,-46,12,92,4,(40,50,80));forma(c,[(168,-46),(236,-86),(244,-78),(170,-38)],(200,208,226),(110,120,150));[linea(c,-150+38*i,-52,-150+38*i,52,(150,160,186),.7,3) for i in range(1,5)];c.restore()
+def profundo(m,t,q):
+    A,R=fases(t,q);t2=q(2)-.3;t3=q(3,.48);t6=q(6)-.3
+    if t<t2:
+        m.cielo(80+t*.6,-6,.6,.9);m.esfera(960,1900,1200,0,rot=t*.03,L=(-.6,.7,.4),T=t);c=m.lienzo(.5);a=R(1,.0,1,.35);hubble_(c,760,560+10*math.sin(t*.8),1.6,-24*a);X,Y=1520,210;circ(c,X,Y,120,CI,A(1,.3),4,10,(14,12));circ(c,X,Y,116,(2,3,8),.8*A(1,.35));linea(c,1010,440,X-90,Y+50,CI,.5*A(1,.35),3,6,(16,14))
+        dato(c,"1995","telescopio espacial Hubble",400,230,A(0,.5,1,.5),110);rot(c,"aquí no hay nada",X-40,Y+210,A(1,.55),50)
+    elif t<t3:
+        m.cielo(80+t*.6,20,.6,.8);c=m.lienzo(.5);x,y=1240,330;persona(c,440,1010,2.3,CI,brazo=0);linea(c,492,742,820,548,CI,1,34);linea(c,820,548,x-10,y+14,(226,176,140),1,26);bola(c,x,y,30,(226,176,140));bola(c,x+22,y-30,10,(255,226,160),1,16);z=A(2,.3);circ(c,x+22,y-30,50+10*math.sin(t*3),AM,z,4,8);rot(c,"un grano de arena",x+22,y-130,z,52,AM);dato(c,f"{max(1,int(10*R(3,.0,3,.42)))} días","mirando el mismo punto",1500,760,A(3,.02,3,.46),110,CI)
+    elif t<t6:
+        k=sm(t,t3,t3+2.2);z=1+.10*(t-t3)/8;m.cielo(0,0,.6,.0);r=np.random.default_rng(5)
+        for i in range(46):
+            x,y,s,g,h=r.random(5);b=sm(k,h*.6,h*.6+.4)
+            if b>.02:galaxia(m,960+(x-.5)*1900*z,540+(y-.5)*1060*z,(20+90*s**3)*z,.2+.75*g,g*6,.2,b,((.6,.7,1.),(1.,.6,.3),(1.,.8,.6))[i%3])
+        c=m.lienzo(.5);[circ(c,960+(x-.5)*1900*z,540+(y-.5)*1060*z,1.2+2*s,((255,220,180),(190,210,255),(255,150,120))[i%3],k*.9) for i,(x,y,s) in enumerate(r.random((260,3)))]
+        dato(c,f"{int(3000*sm(t,q(4),q(4,.4))):,}".replace(",","."),"galaxias en un puntito negro",960,480,A(4,.05,5),150);b=A(5,.3)
+        for x,y in((600,330),(1180,600),(1500,250)):circ(c,x,y,66,CI,b,4,8,(10,10))
+        rot(c,"entre ellas, sigue habiendo negro",960,930,b,58,CI)
+    else:
+        c=espacio(m,t,150,k=.5);rot(c,"Mirar lejos es mirar atrás",960,190,A(6,.05),62,CI);linea_tiempo(c,[(.02,"Big Bang",""),(.16,"primeras estrellas","unos 200 millones de años"),(.30,"lo que ve el Webb","300 millones"),(.66,"nace el Sol","9.200 millones"),(.98,"hoy","13.800 millones")],560,1-.70*R(6,.2,6,.8)-.24*R(7,.1,7,.6),A(6,.05),230,1690)
+        b=R(7,.45,7,.8);velo(c,.5*b,(0,0,0));rot(c,"antes, ni una sola estrella",960,900,A(7,.4),62,AM)
+def gracias(m,t,q):
+    A,R=fases(t,q);t3=q(3)-.3;t4=q(4)-.3;t5=q(5)-.3;t6=q(6)-.3
+    if t<t3:
+        k=R(0,.35,0,.95);m.cielo(30,8,.6,1);h=R(1,.3,2,.9);m.esfera(960,560,330,0,rot=t*.05,T=t,L=(-.5,.4,.75),luz=1+.8*k);c=m.lienzo(.5+.4*k);p=pin(BL);p.setShader(skia.GradientShader.MakeRadial(skia.Point(960,560),1150,[col((255,244,214),0),col((255,244,214),0),col((255,244,214),.95*k)],[0,.29,.46]));c.drawRect(skia.Rect.MakeWH(W,H),p);circ(c,960,560,331,(255,90,30),.62*h,glow=40);r=np.random.default_rng(3)
+        for i in range(60):u=(t*(.4+.4*r.random())+r.random())%1;z=r.random()*6.28;circ(c,960+(335+170*u)*math.cos(z),560+(335+170*u)*math.sin(z),5+16*u,(255,255,255),h*(1-u)*.5,glow=8)
+        dato(c,"más de 5.000 °C","en todas partes, siempre",960,560,A(1,.45,2,.4),110,CO);rot(c,"nunca habríamos existido",960,980,A(2,.5),58)
+    elif t<t4:
+        m.cielo(90+t*.4,6,.6,.8);m.esfera(960,560,250,0,rot=.3+t*.05,T=t,L=(-1,.15,.2));m.esfera(120,560,120,1,T=t);c=m.lienzo(.5)
+        for i in range(6):y=400+i*64;flujo(c,[(270,y),(720,lerp(y,560,.3))],t+i*.13,4,.5,AM,.9,6,5)
+        for i in range(7):z=math.radians(-60+20*i);flujo(c,[(960+270*math.cos(z),560+270*math.sin(z)),(960+720*math.cos(z),560+720*math.sin(z))],t+i*.2,4,.35,CO,.9*A(3,.5),6,5)
+        rot(c,"entra calor del Sol",420,250,A(3,.35),48,AM);rot(c,"sale calor hacia el cielo negro",1420,190,A(3,.6),48,CO)
+    elif t<t5:
+        m.cielo(120,14,.6,1);c=m.lienzo(.3);p=pin(BL);p.setShader(lin(0,0,0,H,(120,84,76),(70,46,52)));a=R(4,.6,4,.85);q_=skia.Path();q_.addRect(skia.Rect.MakeWH(W,H));v=skia.Path();v.addRect(skia.Rect.MakeLTRB(1160,180,1680,680));q_=skia.Op(q_,v,skia.PathOp.kDifference_PathOp);c.drawPath(q_,p);velo(c,.38*a,(255,60,20));caja(c,-20,900,1960,220,0,(110,76,60),(66,44,40))
+        c.drawRect(skia.Rect.MakeLTRB(1160,180,1680,680),pin((236,226,210),1,20));[caja(c,1160+(-0 if s<0 else 520-260*a)-(0),180,260*a,500,2,(180,140,110),(130,96,76)) for s in(-1,1)];caja(c,300,640,300,270,20,(70,74,90),(36,38,50));[caja(c,340+i*48,690,28,170,8,(255,int(120+50*math.sin(t*4+i)),50)) for i in range(5)];persona(c,860,960,2.1,CI,brazo=.8*a)
+        for i in range(5):flujo(c,[(620,740-i*20),(900,620-i*60),(1160+90*(1-a),470-i*40)]+([(1420,430-i*50)] if a<.5 else []),t+i*.2,4,.4,CO,.8,6)
+        termometro(c,1800,760,460,lerp(.45,.97,a))
+    elif t<t6:
+        k=R(5,.5,5,.7);paisaje(m,t,monte=.9,nubes=0);c=m.lienzo(.4);casa(c,560,960,1.7);casa(c,1360,960,1.7)
+        for i in range(4):flujo(c,[(480+60*i,760),(480+60*i,120)],t+i*.23,4,.4,CO,.9,6)
+        for i in range(4):flujo(c,[(1270+60*i,770),(1270+60*i,440),(1230+90*i,560)],t+i*.23,4,.3,CO,.9*k,6)
+        [nube(c,1210+i*150,360+14*math.sin(t+i),1.05,k) for i in range(3)];rot(c,"cielo limpio: el calor se va",560,1040,A(5,.1),42,CI);rot(c,"nubes: hacen de manta",1360,1040,A(5,.5),42,AM);termometro(c,900,800,360,.25);termometro(c,1700,800,360,.25+.4*k)
+    else:paisaje(m,t,monte=.8,aurora=.35);c=m.lienzo(.5);persona(c,960,985,1.5,AM,brazo=R(6,.1,6,.3));rot(c,"por eso estás aquí",960,250,A(6,.5),74,AM,"ExtraBold")

@@ -37,6 +37,15 @@ ESCENAS=[
 "El Sol arde muy despacio. Su fuerza no está en la intensidad, sino en que es descomunal.",
 "Y esa lentitud es justamente lo que le permite durar miles de millones de años.",
 ]),
+("capas","Un viaje hacia afuera","Corte del Sol por capas: núcleo, zona radiativa, zona convectiva como olla hirviendo, superficie y corona.",[
+"Ahora hagamos un viaje imposible: desde el corazón del Sol hasta su superficie.",
+"En el núcleo, la materia está tan apretada que un cubo del tamaño de un dado pesaría ciento cincuenta gramos. Es más de diez veces más densa que el plomo.",
+"Un poco más arriba, el gas se calma. La energía avanza despacio, pasando de átomo en átomo, como un balde de agua en una fila de bomberos.",
+"Y en la última capa, todo cambia: el gas hierve. Sube caliente, se enfría y vuelve a bajar, igual que una olla de sopa en el fuego.",
+"Cada burbuja de esa sopa mide unos mil kilómetros de ancho. ¡Un país entero burbujeando!",
+"La superficie tiene unos cinco mil quinientos grados. Pero más afuera pasa algo absurdo: la atmósfera del Sol supera el millón de grados.",
+"Es como si te alejaras de una fogata, y sintieras cada vez más calor. Todavía no sabemos del todo por qué ocurre, y hay sondas volando cerca del Sol para averiguarlo.",
+]),
 ("cta","Pausa","Botones animados: me gusta, compartir y suscribirse.",[
 "Si acabas de descubrir que eres más ardiente que el Sol, dale me gusta, compártelo y suscríbete. Seguimos con un viaje larguísimo.",
 ]),
@@ -48,6 +57,14 @@ ESCENAS=[
 "Piénsalo: la luz que te calienta hoy se originó cuando los humanos todavía cazaban mamuts.",
 "Pero hay unas partículas que no chocan con nada, y salen directo: los neutrinos.",
 "Ahora mismo, unos sesenta mil millones atraviesan la uña de tu pulgar. Cada segundo. Y no sientes nada.",
+]),
+("energia","Un segundo de Sol","Contador de energía; Tierra que recibe una parte mínima; planta, animal y persona encadenados a la luz.",[
+"¿Y cuánta energía es esa? Prepárate, porque los números no entran en la cabeza.",
+"En un solo segundo, el Sol libera más energía que la que toda la humanidad gastaría en medio millón de años.",
+"La mayor parte se pierde en el espacio. A la Tierra le toca una miga: menos de una parte en dos mil millones.",
+"Y esa miga alcanza para todo. Mueve los vientos, levanta el agua de los mares y alimenta cada selva del planeta.",
+"Hasta la gasolina es luz del Sol guardada. Viene de seres diminutos que atraparon esa luz hace millones de años.",
+"¿Y no se está gastando? Sí, pero apenas. En toda su vida, el Sol convirtió en energía mucho menos del uno por ciento de su masa. Es como si, de una torta entera, solo faltaran un par de migas.",
 ]),
 ("humor","Una estrella con mal humor","Manchas y arcos magnéticos; una llamarada lanza una nube hacia la Tierra; auroras; telégrafo con chispas.",[
 "Que esté en equilibrio no significa que esté quieto. El Sol tiene mal humor.",
@@ -67,6 +84,15 @@ ESCENAS=[
 "Ni siquiera entonces explotará. Para terminar en una gran explosión, una supernova, tendría que tener al menos ocho veces más masa.",
 "En cambio, soltará suavemente sus capas al espacio, y dejará en el centro una brasa del tamaño de la Tierra: una enana blanca.",
 "Un final silencioso para una estrella tranquila.",
+]),
+("hermanas","Las que sí explotan","Comparación de tres estrellas y sus vidas; una estrella masiva explota; átomos que llegan a una persona.",[
+"Pero hay estrellas que sí explotan, y conviene conocerlas. Son las gigantes.",
+"Una estrella veinte veces más pesada que el Sol brilla miles de veces más. Y vive poquísimo: unos diez millones de años.",
+"Es como un auto de carreras: tiene un tanque enorme, pero quema el combustible a lo loco.",
+"Cuando ese combustible se acaba, nada sostiene al centro. Se desploma en menos de un segundo, rebota, y la estrella entera estalla.",
+"Durante unas semanas, esa explosión puede brillar tanto como una galaxia completa. En el año mil cincuenta y cuatro, una de ellas se vio desde la Tierra en pleno día.",
+"Y ahí se fabrica buena parte del oxígeno que respiras. El calcio de tus huesos y el hierro de tu sangre también salieron de estrellas que murieron.",
+"Así que agradece que el Sol sea tranquilo. Pero agradece también que otras no lo fueran: sin ellas, no estarías aquí.",
 ]),
 ("cierre","Lo que nos llevamos","Resumen en tres ideas y tarjeta final.",[
 "Hagamos un repaso.",
