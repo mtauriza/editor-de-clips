@@ -11,15 +11,16 @@ Un viaje paso a paso hacia un agujero negro, sin fórmulas: por qué no son aspi
 
 CAPÍTULOS
 0:00 El viaje sin regreso
-0:44 Qué es un agujero negro
-2:07 El mito de la aspiradora
-2:52 Anatomía de un monstruo
-3:48 Te conviertes en espagueti
-4:50 El tamaño lo cambia todo
-6:04 El tiempo se rompe
-7:19 Cruzar la frontera
-8:18 Adentro
-9:20 Lo que nos llevamos
+0:31 Qué es un agujero negro
+1:28 El mito de la aspiradora
+2:01 Anatomía de un monstruo
+2:41 Te conviertes en espagueti
+3:26 El tamaño lo cambia todo
+4:17 El tiempo se rompe
+5:10 Cruzar la frontera
+5:51 Adentro
+6:32 La foto imposible
+7:19 Lo que nos llevamos
 
 SOBRE ESTE VIDEO
 Animaciones originales, hechas para explicar: los tamaños y las distancias no siempre están a escala.
