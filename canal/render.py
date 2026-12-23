@@ -17,8 +17,9 @@ def cuadro(m,E,T,n):
     t=n/FPS
     for s in T:
         if t<s["t0"]+s["dur"]-1e-6:break
-    import dibujo;P=[x["id"] for x in T if x["id"] not in("gancho","intro","cta","cierre")];dibujo.PARTE[0]=P.index(s["id"])+1 if s["id"] in P else None  # numera las partes por orden
+    import dibujo;P=[x["id"] for x in T if x["id"] not in("gancho","intro","cta","cierre")];dibujo.PARTE[0]=P.index(s["id"])+1 if s["id"] in P else None;dibujo.PARTE[1]=False  # numera las partes por orden
     u=t-s["t0"];(getattr(E,s["id"],None) or getattr(__import__("comunes"),s["id"]))(m,u,E.Q(s["ini"],s["fin"],s["dur"]))
+    if dibujo.PARTE[0] and not dibujo.PARTE[1] and u<4.8:K=m.sf.getCanvas();K.resetMatrix();__import__("comunes").capitulo_placa(K,1,[x[1] for x in __import__("guion").ESCENAS if x[0]==s["id"]][0],u)  # la escena no dibujó su rótulo
     if s["id"] not in("intro","cta","cierre"):  # acercamiento suave que alterna en cada frase: ritmo de montaje
         n=max(0,sum(u>=x-.12 for x in s["ini"])-1);a=s["ini"][n]-.12;b=s["ini"][n+1]-.12 if n+1<len(s["ini"]) else s["dur"];k=sm(u,a,max(b,a+1.5));z=1+.04*(k if n%2==0 else 1-k)
         if z>1.0005:

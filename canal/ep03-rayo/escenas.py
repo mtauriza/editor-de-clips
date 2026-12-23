@@ -177,7 +177,7 @@ def formas(m,t,q):
     if t<t3:
         k1=_fl(t,2.1,.4);k2=_fl(t,2.6,.2)*R(2,0,2,.15);paisaje(m,t,tormenta=.9,monte=.8,fla=.35*k1+.3*k2);c=m.lienzo(.5)
         _nubarron(c,520,330,2.1,1,k1*(t>q(1)-.2));_nubarron(c,1400,330,2.1,1,.5*k2)
-        g=A(0,.35,1,.02);rayo(c,560,460,640,930,6,3+int(t/1.3),g*_fl(t,1.3));rot(c,"a tierra: la minoría",960,1010,g,52,AM)
+        g=A(0,.35,1,.02);rayo(c,560,460,640,930,6,3+int(t/1.3),g*_fl(t,1.3));rot(c,"a tierra: la minoría",960,600,g,52,AM)
         rot(c,"dentro de la nube: la mayoría",960,1010,A(1,.1,2),52,CI)
         if t>q(1):rayo(c,330,330,760,300,4,11+int(t/2.1),k1*A(1,.0),ramas=True)
         rayo(c,800,340,1150,320,6,31+int(t/2.6),k2);rot(c,"de nube a nube",960,1010,A(2,.1,3),52,CI)
@@ -199,7 +199,7 @@ def catatumbo(m,t,q):
         for i,(x,y,e) in enumerate(((420,250,1.7),(980,200,2.1),(1530,260,1.8))):_nubarron(c,x,y,e,1,.7*_fl(t,1.5+.4*i,.3*i))
         for i,(x,p,d) in enumerate(((470,1.5,0),(980,2.3,.9),(1500,1.9,.4))):rayo(c,x,330,x+90*math.sin(i*3+int(t/p)),815,5,int((t+d)/p)*3+i,_fl(t,p,d))
         barco(c,700+t*6,900+4*math.sin(t*1.3),.42,1,1.5*math.sin(t)) if t>=t4 else None
-        rot(c,"lago de Maracaibo, Venezuela",960,1010,A(0,.5,1),56,AM);dato(c,"140 noches","por año, y hasta 10 horas seguidas",960,600,A(1,.3,2),120,AM);rot(c,"una fábrica de tormentas con horario",960,1010,A(4,.1,5),52,CI);rot(c,"el faro de Maracaibo",960,1010,A(5,.55),70,AM,"ExtraBold")
+        rot(c,"lago de Maracaibo, Venezuela",960,600,A(0,.5,1),56,AM);dato(c,"140 noches","por año, y hasta 10 horas seguidas",960,600,A(1,.3,2),120,AM);rot(c,"una fábrica de tormentas con horario",960,1010,A(4,.1,5),52,CI);rot(c,"el faro de Maracaibo",960,1010,A(5,.55),70,AM,"ExtraBold")
     else:
         n=R(3,.42,3,.55);c=fondo(m,t,tuple(lerp(u,v,n) for u,v in zip((110,150,200),(22,30,66))),tuple(lerp(u,v,n) for u,v in zip((50,90,150),(6,10,26))));circ(c,1500,170+500*n,70,(255,226,150),1-n,glow=40)
         for s in(-1,1):forma(c,[(960+s*1000,1080),(960+s*1000,300),(960+s*820,240),(960+s*690,420),(960+s*560,380),(960+s*420,700),(960+s*330,860),(960+s*330,1080)],(96,112,120),(44,54,66));forma(c,[(960+s*880,268),(960+s*820,240),(960+s*765,315),(960+s*820,300)],BL)

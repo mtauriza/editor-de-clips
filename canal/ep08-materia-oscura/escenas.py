@@ -193,7 +193,7 @@ def aqui(m,t,q):
     if t<t1 or 0<=(t-q(4)+.3)<(t5-q(4)+.3):
         m.cielo(0,0,.6,0);c=m.lienzo(.4);_sala(c,t);persona(c,470,860,1.7,CI);r=np.random.default_rng(4);k=A(0,.4) if t<t1 else 1
         for i in range(70):y=r.random()*1080;x=(r.random()*2300+t*(700+300*r.random()))%2300-200;linea(c,x-90,y-20,x,y,VI,.55*k,3,6)
-        rot(c,"está aquí, ahora mismo",1050,980,A(0,.55,1) if t<t1 else 0,56,VI)
+        rot(c,"está aquí, ahora mismo",1150,980,A(0,.55,1) if t<t1 else 0,56,VI)
         a=A(4,.2,5)
         if a>0:panel(c,1000,560,760,330,a,op=.9);[circ(c,1210+90*math.cos(z)*1.4,725+50*math.sin(z),30,(110,220,140),a) for z in np.linspace(0,6.28,24)];caja(c,1090,665,240,120,60,(130,230,150),(60,150,90),a);[poli(c,[(1330+j*9,725+s*24+10*math.sin(t*7+j*.8+s)) for j in range(12)],(110,220,140),a,5) for s in(-1,1)];texto(c,"una bacteria",1210,840,36,BL,a,"Bold");texto(c,">",1460,750,90,AM,a,"ExtraBold");circ(c,1610,725,7,VI,a,glow=22);texto(c,"la de tu casa",1610,840,36,VI,a,"Bold")
     elif t<t3 or t>=t5:

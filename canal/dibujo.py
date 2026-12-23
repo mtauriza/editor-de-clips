@@ -55,9 +55,9 @@ def etiqueta(c,s,px,py,tx,ty,t,t0,t1=1e9,co=CI,z=36,sub=None):
 def panel(c,x,y,w,h,a=1.,co=(9,14,28),op=.78,borde=(70,90,130)):
     if a<=.004:return
     r=skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x,y,w,h),26,26);c.drawRRect(r,pin(co,a*op));c.drawRRect(r,pin(borde,a*.55,2))
-PARTE=[None]
+PARTE=[None,False]
 def capitulo(c,n,s,t):
-    n=PARTE[0] or n
+    n=PARTE[0] or n;PARTE[1]=True
     a=ap(t,.4,4.6,.7)
     if a<=.004:return
     k=sm(t,.4,1.2);c.drawRect(skia.Rect.MakeXYWH(96,934,6,78*k),pin(AM,a));texto(c,"PARTE %d"%n,126,958,24,AM,a,"Bold","l");texto(c,s,126,1008,46,BL,a,"Bold","l")
