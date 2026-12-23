@@ -13,7 +13,7 @@ Y al final, vas a descubrir que esto no es del todo fantasía. Porque la Tierra 
 ("sentir","¿Por qué no lo sentimos?","Avión con café quieto; pelota hacia arriba en el tren; velocidades por latitud.",F("""
 Empecemos por lo más raro. Si vamos tan rápido, ¿por qué no sentimos nada?
 Piensa en un avión. Va a novecientos kilómetros por hora, y tu café está quieto en la mesita. Puedes caminar al baño. Puedes tirar una moneda hacia arriba, y te cae en la mano.
-Porque todo se mueve junto. El avión, el café, el aire, y tú.
+Porque todo se mueve junto. El avión, el café, el aire, y tú. Para la moneda, el avión es un cuarto quieto.
 El cuerpo no siente la velocidad. Siente los cambios. El despegue. La turbulencia. El frenazo.
 Y la Tierra lleva miles de millones de años sin un solo frenazo.
 En el ecuador vas a mil seiscientos setenta kilómetros por hora. En Madrid o en Buenos Aires, a unos mil trescientos. Y parado justo en el polo, simplemente das una vuelta sobre ti mismo, en un día entero.
@@ -30,7 +30,7 @@ Tranquilo. No hay nada en el universo que pueda frenarla así.
 ("dia","Un día de un año","Sol casi quieto; medio planeta tostado y medio congelado; caminante siguiendo el atardecer.",F("""
 Ahora hagámoslo con cariño. Que frene muy despacio, sin que nadie se despeine.
 Lo primero que cambia es el día. Sin giro, el Sol tardaría un año en dar la vuelta al cielo. Seis meses de luz. Seis meses de noche.
-Imagina un mediodía que dura semanas. El suelo ardiendo, los campos secos. Y del otro lado, un frío peor que el de la Antártida.
+Imagina un mediodía que dura semanas. El suelo ardiendo, los campos secos. Y del otro lado, un frío peor que el de la Antártida. Ninguna planta que conozcas aguantaría las dos cosas.
 ¿Dónde vivirías? En la franja del medio. La del atardecer. Ni muy caliente, ni muy fría.
 Solo que esa franja se mueve. Tendrías que mudarte todo el tiempo. En el ecuador, unos cien kilómetros por día.
 La humanidad entera, persiguiendo una puesta de sol que no termina.
@@ -56,7 +56,7 @@ Lo siento. Era una linda historia.
 ("rapido","¿Y si girara más rápido?","Persona en balanza en polo y ecuador; Tierra acelerando; personas flotando; cohete desde el ecuador.",F("""
 ¿Y si fuera al revés? ¿Si girara cada vez más rápido?
 El giro intenta lanzarte hacia afuera, como en un carrusel. Hoy es muy poquito. Pero se nota: si pesas cien kilos en el polo, en el ecuador la balanza marca medio kilo menos. La dieta más cara del mundo.
-Por eso, los cohetes se lanzan lo más cerca posible del ecuador. El planeta les regala el primer empujón.
+Por eso, los cohetes se lanzan lo más cerca posible del ecuador. El planeta les regala el primer empujón. Es como saltar desde un tren que ya va en tu dirección. Se ahorra combustible, y con ese ahorro se puede llevar más carga.
 Pero si la Tierra girara diecisiete veces más rápido, el día duraría una hora y veinticuatro minutos. Y en el ecuador, no pesarías nada. Darías un saltito, y te quedarías flotando.
 Un poco más rápido todavía, y el planeta empezaría a perder el mar.
 """)),
@@ -72,7 +72,7 @@ Colgó una bola de veintiocho kilos, de un cable altísimo, dentro de un edifici
 Un péndulo va y viene siempre en la misma línea. Nadie lo empuja hacia un costado.
 Pero, a medida que pasaban los minutos, la línea iba girando. Derribaba una ficha. Y otra. Y otra.
 El péndulo no se había movido. Se había movido el piso. París. El planeta entero.
-La gente estaba ahí, de pie, mirando girar la Tierra.
+La gente estaba ahí, de pie, mirando girar la Tierra. Hoy hay péndulos así en museos de todo el mundo. Si encuentras uno, quédate media hora. Vale la pena.
 """)),
 ("origen","¿Por qué gira?","Nube de gas que se encoge; patinadora que cierra los brazos; choque que formó la Luna.",F("""
 Y ya que gira, ¿quién le dio el primer empujón?

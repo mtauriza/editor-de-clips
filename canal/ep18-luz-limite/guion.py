@@ -16,7 +16,7 @@ Un avión de pasajeros tardaría casi dos semanas en hacer lo mismo.
 De aquí a la Luna, la luz tarda un poco más de un segundo. A los astronautas les llevó tres días.
 Desde el Sol, ocho minutos. O sea que, si el Sol se apagara ahora, tendrías ocho minutos para terminar el café sin enterarte.
 Y hasta la estrella más cercana, más de cuatro años.
-Parece velocísima. Pero para el tamaño del universo, la luz es una tortuga.
+Parece velocísima. Pero para el tamaño del universo, la luz es una tortuga. Cuando miras una estrella, no la ves como es hoy. La ves como era cuando salió su luz.
 """)),
 ("medir","Un eclipse que llegó tarde","Júpiter y su luna Ío; la Tierra cerca y lejos; reloj con minutos de atraso.",F("""
 ¿Y cómo se mide algo tan rápido? Durante siglos se creyó que la luz era instantánea.
@@ -39,7 +39,7 @@ Lo que cede es el tiempo. Y lo puedes entender con un reloj muy simple: un rayo 
 Ponlo dentro de una nave que pasa frente a ti a toda velocidad. ¿Qué ves? El rayo ya no sube y baja derecho. Hace un zigzag.
 Y un zigzag es un camino más largo. Pero la luz no puede ir más rápido para compensar. Entonces, cada tic tarda más.
 Visto desde afuera, el reloj de la nave va más lento. Y no solo el reloj. Todo. El corazón del piloto, sus pensamientos, su barba.
-Él no nota nada raro. Para él, su reloj funciona perfecto.
+Él no nota nada raro. Para él, su reloj funciona perfecto. Si te mirara a ti por la ventana, diría que el lento eres tú.
 No es una ilusión, ni una falla del reloj. Es el tiempo mismo, que pasa distinto.
 """)),
 ("prueba","¿Y esto es verdad?","Relojes atómicos en aviones; muones que llegan al suelo; satélites de navegación.",F("""
@@ -65,7 +65,7 @@ Si el tiempo se te está pasando distinto con este video, dale me gusta, compár
 Imagina que tienes una nave con un motor increíble, y combustible de sobra. Aceleras.
 La mitad de la velocidad de la luz. Bien. El noventa por ciento. ¡Vamos! El noventa y nueve.
 Y ahí empieza lo raro. Le das el doble de energía, y casi no ganas nada. El noventa y nueve coma nueve. Le das diez veces más, y ganas unas migajas.
-Es como empujar un auto que se vuelve más pesado cuanto más rápido va. Cada empujón rinde menos que el anterior.
+Es como empujar un auto que se vuelve más pesado cuanto más rápido va. Cada empujón rinde menos que el anterior. Al principio corres. Después caminas. Al final, apenas lo mueves.
 Para llegar al cien por cien haría falta energía infinita. No mucha. Infinita. Toda la del universo no alcanza.
 No es que nos falte un motor mejor. Es que la meta se aleja cada vez que te acercas.
 """)),
@@ -90,7 +90,7 @@ Un momento. Dije que nada le gana a la luz. Hay una letra chica: nada le gana a 
 Dentro del agua, la luz se frena. Va a tres cuartos de su velocidad. Y ahí, sí se la puede pasar.
 Eso ocurre en las piscinas donde se guardan los reactores nucleares. Salen electrones tan rápidos, que en el agua le ganan a la luz.
 ¿Y qué pasa entonces? Lo mismo que con un avión que rompe la barrera del sonido. Hay un estallido. Pero en vez de ruido, es de luz.
-Un resplandor azul, precioso, y fantasmal. Existe de verdad. Es el estampido de algo que corrió más rápido que la luz, sin romper la ley.
+Un resplandor azul, precioso, y fantasmal. Existe de verdad. Es el estampido de algo que corrió más rápido que la luz, sin romper la ley. Los técnicos que lo ven por primera vez, dicen que no se olvida.
 """)),
 ("trampas","¿Y si hacemos trampa?","Sombra de un dedo en la Luna; galaxias que se alejan; burbuja que dobla el espacio.",F("""
 ¿Hay alguna trampa? Mira esta. Apunta un láser a la Luna, y mueve la muñeca. El puntito rojo puede cruzar la Luna más rápido que la luz.

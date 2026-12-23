@@ -15,7 +15,7 @@ La historia que nos contaron es así. El ala es curva por arriba y plana por aba
 El aire que pasa por arriba tiene que recorrer más camino. Entonces corre más, para reencontrarse al final con el aire de abajo.
 Y ahí está la trampa. ¿Por qué tendrían que reencontrarse? ¿Acaso el aire hizo una cita?
 En los túneles de viento se ve clarísimo: el aire de arriba llega mucho antes. No espera a nadie. Es como si dos amigos se separan en una esquina, y uno llega al cine mucho antes que el otro. Nadie los obliga a entrar juntos.
-Además, hay aviones acrobáticos con alas iguales por arriba y por abajo. Y un avión de papel tiene alas completamente planas.
+Además, hay aviones acrobáticos con alas iguales por arriba y por abajo. Y un avión de papel tiene alas completamente planas. Si la curva fuera el secreto, ese papel doblado debería caer como una piedra.
 Todos vuelan. Así que la forma ayuda, y mucho. Pero no es el secreto. El secreto es mucho más sencillo.
 """)),
 ("mano","Tu mano por la ventanilla","Mano fuera de la ventanilla del auto: al inclinarla, sube.",F("""
@@ -31,7 +31,7 @@ En mil novecientos cuarenta y cuatro, un piloto de pruebas llamado Wolfgang Lang
 Y escribió un libro que todavía hoy se recomienda a quienes aprenden a volar. Se llama Stick and Rudder, algo así como palanca y timón.
 Su idea central se resume en una frase: el ala mantiene al avión en el aire, empujando el aire hacia abajo.
 Nada más. Isaac Newton lo habría firmado: para cada acción, hay una reacción igual y en sentido contrario.
-Es lo que hace un helicóptero. Si te pones debajo, sientes el chorro de viento que te aplasta. Ese viento es lo que lo sostiene.
+Es lo que hace un helicóptero. Si te pones debajo, sientes el chorro de viento que te aplasta. Ese viento es lo que lo sostiene. Y si lo apagan, el viento desaparece, y el helicóptero baja.
 El avión hace lo mismo, solo que va dejando ese viento atrás, repartido por el camino. Por eso no lo vemos.
 Un avión grande empuja hacia abajo varias toneladas de aire en cada segundo de vuelo. El aire parece liviano, pero hay muchísimo.
 """)),
@@ -53,14 +53,14 @@ Cuando el avión va rápido, pasa muchísimo aire por el ala. Con inclinarla dos
 Cuando va despacio, pasa menos aire. Entonces hay que inclinarla más, para empujar con más ganas.
 Por eso, al aterrizar, los aviones llegan con la nariz levantada. No es por elegancia: van lentos, y necesitan más ángulo.
 Y por eso las alas se transforman. Mira por la ventanilla antes de aterrizar: se estiran, se curvan, y crecen hacia atrás.
-Son como un ave que abre las plumas justo antes de posarse en la rama. La naturaleza lo inventó mucho antes.
+Son como un ave que abre las plumas justo antes de posarse en la rama. La naturaleza lo inventó mucho antes. Y el ingeniero, mirando pájaros, tomó nota.
 Lo mismo explica el vuelo cabeza abajo. El piloto inclina el avión hasta que el ala vuelve a empujar aire hacia el suelo. Y funciona.
 """)),
 ("giro","Un avión no dobla como un auto","Avión visto de atrás que se inclina; la fuerza del ala tira de costado; plato de sopa.",F("""
 ¿Y cómo dobla un avión? Uno pensaría que con el timón de cola, como el volante de un auto. Pues no.
 Para girar, el avión se acuesta de lado. Y entonces el ala, que antes tiraba solo hacia arriba, también tira un poco hacia el costado.
 Es ese tirón el que curva el camino. El avión no dobla: el ala lo arrastra hacia un lado.
-Piensa en un ciclista que toma una curva. No gira el manubrio de golpe: se inclina.
+Piensa en un ciclista que toma una curva. No gira el manubrio de golpe: se inclina. Si se quedara derecho, seguiría de largo. El avión hace exactamente lo mismo, solo que en el aire.
 Y hay algo mágico. Si el giro está bien hecho, el café no se derrama, aunque el avión esté inclinado. Tu cuerpo no nota nada, a menos que mires por la ventanilla.
 El timón de cola está para acompañar, para que la nariz no se quede atrás. Es un ayudante, no el jefe.
 """)),
@@ -84,7 +84,7 @@ En dos mil uno, un vuelo se quedó sin combustible sobre el océano Atlántico. 
 ("turbulencia","Los baches del cielo","Avión sobre un aire ondulado como un barco; ala flexible que se dobla en un ensayo.",F("""
 ¿Y la turbulencia? Se siente horrible, pero piensa en un barco sobre las olas.
 El aire también tiene corrientes, unas suben y otras bajan. El avión las atraviesa, y tú lo notas en el estómago.
-La sensación es de caer cientos de metros. En realidad, casi siempre son unos pocos.
+La sensación es de caer cientos de metros. En realidad, casi siempre son unos pocos. El cuerpo exagera, porque no tiene ninguna referencia para medir.
 Y si ves que el ala se mueve, ¡mejor! Está hecha para doblarse, como la rama de un árbol.
 En las pruebas, antes de dejar volar un modelo nuevo, las doblan varios metros hacia arriba, con mucha más fuerza de la que encontrarán en cualquier tormenta.
 Así que ponte el cinturón, y disfruta del paseo. El ala sabe lo que hace. Y quienes van adelante, también.

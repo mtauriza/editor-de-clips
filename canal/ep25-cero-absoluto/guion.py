@@ -26,7 +26,7 @@ No es que no tengamos una nevera lo bastante buena. Es que no puedes quitarle na
 """)),
 ("globo_","Cómo lo encontraron sin llegar","Globo que se achica en frío; gráfica que apunta a -273; Kelvin.",F("""
 ¿Y cómo supieron el número, si nadie llegó?
-Haz esto en tu casa. Infla un globo, y mételo en el congelador. Al rato, está más chico. No perdió aire. El aire se enfrió, empuja menos, y ocupa menos lugar.
+Haz esto en tu casa. Infla un globo, y mételo en el congelador. Al rato, está más chico. No perdió aire. El aire se enfrió, empuja menos, y ocupa menos lugar. Sácalo, déjalo en la mesa, y vuelve a crecer solo.
 Los científicos midieron eso con muchísimo cuidado. Cada grado menos, el gas se encoge un poquito. Siempre lo mismo.
 Entonces hicieron un dibujo, con una línea recta, y la siguieron con la regla. ¿Dónde llegaría el gas a ocupar cero? Con todos los gases, la línea apuntaba al mismo lugar. Menos doscientos setenta y tres.
 Encontraron el fondo del pozo sin bajar. Solo mirando hacia dónde iba la cuerda.
@@ -60,7 +60,7 @@ Eso sí: en casa, no. Quema igual que el fuego.
 Bajemos más. A doscientos sesenta y nueve bajo cero, se vuelve líquido hasta el helio. Lo logró un holandés, en mil novecientos ocho.
 Tres años después metió ahí un hilo de mercurio, y le pasó electricidad. Y la resistencia desapareció. No bajó. Desapareció.
 Imagina un pasillo lleno de gente. Caminar por ahí cuesta, te chocas con todos. Eso es la electricidad en un cable. Por eso el cargador se calienta. Y de repente, como en un baile ensayado, todos se apartan a la vez. Pasas sin tocar a nadie.
-Una corriente en un anillo así, puede girar durante años sin una pila.
+Una corriente en un anillo así, puede girar durante años sin una pila. Nadie la empuja. Simplemente, no hay nada que la detenga.
 Si alguna vez te hicieron una resonancia, estuviste adentro de uno de esos imanes. A pocos grados del fondo.
 """)),
 ("fluido","El líquido que trepa","Helio superfluido trepando el vaso, girando sin parar, pasando por poros.",F("""
@@ -73,7 +73,7 @@ No es un truco. Está filmado. Se llama superfluido.
 ("laser","Enfriar con luz","Láseres frenando un átomo; pelotas de ping pong contra bola de boliche; cuchara soplando café.",F("""
 ¿Y cómo se enfría algo todavía más? Con láser. Sí, con luz.
 Imagina una bola de boliche que viene rodando. Le tiras pelotitas de ping pong, de frente. Una no hace nada. Miles, la frenan.
-Con los átomos es igual. Cada poquito de luz les da un golpecito, justo en contra. Y frenar un átomo, ya lo sabes, es enfriarlo.
+Con los átomos es igual. Cada poquito de luz les da un golpecito, justo en contra. Y frenar un átomo, ya lo sabes, es enfriarlo. Miles y miles de golpecitos después, un átomo que iba más rápido que un avión, va casi a paso de hombre.
 Después se hace lo mismo que tú con el café. Soplas, y se va lo más caliente. Dejan escapar los átomos más rápidos, y lo que queda está más frío.
 Así llegamos a menos de una milmillonésima de grado del fondo.
 """)),

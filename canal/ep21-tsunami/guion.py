@@ -13,7 +13,7 @@ Porque esto, literalmente, salva vidas.
 ("olas","Qué es una ola","Patito de goma que sube y baja; energía que viaja, agua que se queda; ola en un estadio.",F("""
 Empecemos por una ola normal. ¿Qué es lo que avanza, cuando la ves venir?
 Casi todos dirían que el agua. Pero pon un patito de goma en el mar. La ola pasa, y el patito sube, baja, y se queda más o menos donde estaba.
-El agua no viaja. Viaja la energía.
+El agua no viaja. Viaja la energía. El agua solo la deja pasar, como una fila de personas que se pasa un balde de mano en mano.
 Es como la ola que hace la gente en el estadio. Nadie corre alrededor de la cancha. Cada uno se para y se sienta. Pero la ola da la vuelta entera.
 A las olas de todos los días las hace el viento, rozando la superficie. Y por eso son superficiales. A cien metros de profundidad, un buzo ni se entera de que arriba hay tormenta.
 Un tsunami es otra cosa.
@@ -28,7 +28,7 @@ También puede hacerlo un volcán, o una montaña que se desploma al mar. Pero s
 """)),
 ("avion_","Rápido como un avión","Mar abierto; ola de medio metro bajo un barco; avión a la misma velocidad; mapa del Pacífico.",F("""
 Y ahora viene lo más extraño. En alta mar, un tsunami casi no se ve.
-Puede medir medio metro de alto. Si pasas por encima en un barco, ni te despiertas de la siesta.
+Puede medir medio metro de alto. Si pasas por encima en un barco, ni te despiertas de la siesta. De hecho, el lugar más seguro para un barco, cuando hay alerta, es mar adentro.
 Pero entre una cresta y la siguiente, hay cien o doscientos kilómetros. Y viaja a setecientos kilómetros por hora. La velocidad de un avión de pasajeros.
 ¿Por qué tan rápido? Porque la velocidad depende de la profundidad. Cuanto más hondo el mar, más corre.
 Con cuatro kilómetros de agua debajo, cruza el Pacífico entero en menos de un día. Puede nacer frente a Chile, y a la mañana siguiente, estar tocando la puerta en Japón.
@@ -49,7 +49,7 @@ Si crees que esto debería saberlo todo el mundo, compártelo con alguien que vi
 En las películas, el tsunami es una ola curva y gigante, perfecta para un surfista. Y casi nunca es así.
 Una ola normal llega, rompe, y se va, en unos diez segundos. Un tsunami llega, y sigue llegando. Durante diez minutos. O media hora.
 No es una pared con aire detrás. Es una pared con más mar detrás. Es como si el nivel del océano, simplemente, hubiera subido.
-Y no trae solo agua. Trae autos, árboles, barcos, y techos.
+Y no trae solo agua. Trae autos, árboles, barcos, y techos. Y después se retira, y arrastra todo eso de vuelta hacia el mar. Muchas veces, la salida es tan peligrosa como la llegada.
 Apenas medio metro de agua en movimiento alcanza para tirar a un adulto. Porque un metro cúbico de agua pesa una tonelada. Es como si te embistiera una fila de autos que no termina.
 """)),
 ("retira","Por qué el mar se retira","Valle antes que cresta; playa vacía con peces; reloj de minutos.",F("""
@@ -101,7 +101,7 @@ En japonés hay una enseñanza para esto. Corre cada uno por su cuenta, y todos 
 ("piedras","La voz de los abuelos","Piedra grabada en una ladera de Japón; casas arriba; el agua que se detiene debajo.",F("""
 En la costa de Japón hay piedras antiguas, grabadas a mano. Algunas tienen siglos.
 Una de ellas está en una aldea pequeña, en la ladera de una colina. Y dice: no construyan sus casas por debajo de este punto.
-La gente hizo caso. Construyó arriba.
+La gente hizo caso. Construyó arriba. Durante generaciones, los chicos crecieron sabiendo dónde estaba el límite.
 En dos mil once llegó uno de los peores tsunamis de la historia. El agua subió, y subió. Destruyó todo lo que había en el valle.
 Y se detuvo unos cien metros antes de la piedra.
 La ciencia, a veces, es eso. Alguien que aprendió algo a un precio enorme, y se tomó el trabajo de escribirlo para ti.

@@ -13,13 +13,13 @@ La respuesta cabe en una gota de agua.
 ("receta","La receta","Sol a la espalda, lluvia al frente; manguera; sombra de la cabeza.",F("""
 Empecemos por la receta. Se necesitan tres cosas. Sol, gotas, y tú, en el medio. Siempre en ese orden.
 El Sol tiene que estar detrás de ti. La lluvia, delante. Si ves el arcoíris y el Sol en el mismo lado del cielo, no es un arcoíris. Es otra cosa.
-Haz la prueba con una manguera. Ponte de espaldas al Sol, y tira el agua en gotitas finas. Ahí está. Tuyo.
+Haz la prueba con una manguera. Ponte de espaldas al Sol, y tira el agua en gotitas finas. Ahí está. Tuyo. Muévete un poco hacia los costados, y vas a ver cómo te sigue, igual que una mascota.
 Y ahora busca la sombra de tu cabeza en el suelo. Ese es el centro del arco. Siempre. El arcoíris te lleva a ti como centro.
 """)),
 ("gota","El viaje dentro de la gota","Rayo que entra, rebota al fondo y sale en abanico de colores.",F("""
 Ahora sí, metámonos en una gota. Sigamos un rayito de Sol.
 Llega, y entra. Al entrar, se tuerce un poco. Le pasa a toda la luz cuando cambia de sitio. Mira una cuchara dentro de un vaso de agua. Parece quebrada. No lo está. Es la luz la que dobló la esquina.
-Pero no todos los colores se tuercen igual. El violeta gira más. El rojo, menos. Así que se van abriendo.
+Pero no todos los colores se tuercen igual. El violeta gira más. El rojo, menos. Así que se van abriendo. Es una diferencia chiquita, de un par de grados. Pero alcanza para que cada color tome su propio camino.
 Llegan al fondo de la gota, y rebotan, como en un espejo. Una parte se escapa por atrás, y se pierde. Pero la que rebota es la que nos interesa.
 Y salen por donde vinieron, torciéndose otra vez. Entró luz blanca. Salió un abanico.
 """)),
@@ -35,7 +35,7 @@ Siete siglos después, puedes repetirlo con una pecera redonda.
 Porque las gotas tienen un ángulo favorito. Cuarenta y dos grados.
 La luz sale en muchas direcciones. Pero casi toda se amontona ahí. Como la gente a la salida de un estadio. Hay muchas calles, pero todos terminan en la misma esquina.
 Así que tu ojo recibe color solo de las gotas que están a cuarenta y dos grados de la sombra de tu cabeza. Ni más arriba, ni más abajo.
-¿Y qué forma tienen todos los puntos que están al mismo ángulo de un centro? Un círculo. Toma un compás, y lo compruebas.
+¿Y qué forma tienen todos los puntos que están al mismo ángulo de un centro? Un círculo. Toma un compás, y lo compruebas. Por eso el arcoíris es redondo. No porque las gotas sean redondas, sino porque el ángulo es siempre el mismo.
 """)),
 ("uno","Una gota, un color","Lluvia con gotas que cambian de color al caer; relevos.",F("""
 Y aquí viene un detalle que casi nadie conoce. Cada gota te manda un solo color a la vez.
@@ -49,7 +49,7 @@ Si nunca más vas a ver un arcoíris de la misma manera, dale me gusta, comparte
 ("tuyo","Tu arcoíris es solo tuyo","Dos personas con dos conos distintos; ojos separados; huye al caminar.",F("""
 Ahora se entiende lo del principio.
 Tu arco depende de dónde está tu ojo. Si te mueves un paso, ya son otras gotas las que están en el ángulo justo. Por eso se mueve contigo. Por eso no lo alcanzas.
-La persona de al lado tiene su propio ojo, y sus propias gotas. Parece el mismo, pero es otro.
+La persona de al lado tiene su propio ojo, y sus propias gotas. Parece el mismo, pero es otro. Si le sacas una foto, la cámara también fotografía el suyo, y no el tuyo.
 Y si lo piensas bien, es peor. Tus dos ojos están en lugares distintos. Cada uno ve el suyo.
 Es como tu reflejo en un lago. Si caminas, camina contigo. Si te vas, se va. Nadie lo puede guardar en una caja, ni regalarlo.
 """)),
@@ -65,7 +65,7 @@ A veces, si miras bien, hay dos.
 El de afuera es más débil. Es luz que rebotó dos veces adentro de la gota, en vez de una. En cada rebote se escapa un poco.
 Y fíjate en los colores. Están al revés. En el de adentro, el rojo está afuera. En el otro, el rojo está adentro. Como si el segundo fuera el reflejo del primero.
 Mira también el cielo entre los dos. Es más oscuro. No es una ilusión. Las gotas de esa zona no te mandan casi nada. Lo describió un griego, hace mil ochocientos años.
-La mayoría de la gente pasa la vida entera sin notarlo. Tú, ya no.
+La mayoría de la gente pasa la vida entera sin notarlo. Tú, ya no. Para encontrarlo, busca un poco más arriba del primero, unos diez grados. Es más o menos un puño, con el brazo estirado.
 """)),
 ("invisible","Los colores que no ves","Herschel con termómetro más allá del rojo; infrarrojo, ultravioleta; abeja.",F("""
 Y el arcoíris es más ancho de lo que parece. Sigue, por los dos lados. Pero tú no lo ves.
@@ -77,7 +77,7 @@ Del otro lado, más allá del violeta, está el ultravioleta. Ese te quema en la
 ("faltan","Los colores que faltan","Paleta con rosa, marrón, blanco; cerebro que inventa magenta.",F("""
 Ahora un juego. Busca en el arcoíris el color rosa. O el marrón. No están.
 El arcoíris tiene los colores puros, uno por uno. Pero hay colores que solo existen como mezcla.
-El fucsia, por ejemplo. Es rojo y violeta a la vez. Las dos puntas del arcoíris. No hay ninguna luz que sea fucsia por sí sola. Lo inventa tu cerebro, para cerrar el círculo.
+El fucsia, por ejemplo. Es rojo y violeta a la vez. Las dos puntas del arcoíris. No hay ninguna luz que sea fucsia por sí sola. Lo inventa tu cerebro, para cerrar el círculo. Por eso a los artistas les gusta dibujar los colores en una rueda, aunque la luz no sea redonda.
 Y el marrón es un naranja oscuro, rodeado de algo más claro. Si apagas todo lo demás, se vuelve naranja.
 Más de la mitad de los colores de tu casa, no están en el cielo. Están en tu cabeza.
 """)),

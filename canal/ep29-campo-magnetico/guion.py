@@ -21,7 +21,7 @@ Y aquí va una rareza. El polo norte de un imán busca al polo sur de otro. Ento
 Los primeros en usarla fueron los chinos, hace unos dos mil años. Era una cuchara de piedra imantada, sobre un plato liso. La hacías girar, y el mango siempre terminaba señalando al sur.
 Nadie sabía por qué. Algunos marineros creían que tiraba de ella la estrella polar. Otros, que en el norte había una montaña de hierro.
 Hasta que en el año mil seiscientos, un médico inglés, William Gilbert, talló un imán con forma de bola. Le acercó una aguja, y la aguja se comportó igual que en un barco.
-Y entendió. La brújula no mira al cielo. Mira al suelo.
+Y entendió. La brújula no mira al cielo. Mira al suelo. Cuatro siglos después, seguimos usando esa misma idea.
 """)),
 ("motor","Quién lo enciende","Corte de la Tierra; hierro líquido; pozo de Kola; dinamo de bicicleta.",F("""
 Durante mucho tiempo se pensó que en el centro había un imán de verdad. Un trozo de hierro magnetizado. Pero hay un problema.
@@ -34,7 +34,7 @@ El núcleo hace las dos cosas a la vez. Su magnetismo crea corriente, y la corri
 ("escudo","Lo que hay ahí afuera","Viento solar; magnetosfera; comparación con lluvia y paraguas.",F("""
 ¿Y de qué nos protege? Del Sol.
 El Sol no solo da luz. También sopla. Lanza al espacio un chorro de partículas, a más de un millón de kilómetros por hora. Todo el tiempo. Se llama viento solar.
-Cuando ese viento llega aquí, choca contra el campo magnético, y se desvía. Como la lluvia en un paraguas. O como el agua de un río, al rodear una piedra.
+Cuando ese viento llega aquí, choca contra el campo magnético, y se desvía. Como la lluvia en un paraguas. O como el agua de un río, al rodear una piedra. No hay ningún ruido, ni ningún choque que puedas sentir. Está pasando ahora mismo, mientras me escuchas.
 Del lado del Sol, el escudo queda aplastado. Del otro lado, se estira en una cola larguísima, más allá de la Luna.
 A veces, algunas partículas se cuelan cerca de los polos, y chocan con el aire. Y el cielo se pone verde. Las auroras son eso. Las chispas del escudo, trabajando.
 """)),
@@ -72,7 +72,7 @@ El fondo del mar es una cinta de grabación. Lleva millones de años anotando ca
 ¿Y cuándo fue la última? Hace unos setecientos ochenta mil años. Todavía no existía nuestra especie.
 En promedio, ocurre cada pocos cientos de miles de años. Y por eso vas a leer por ahí que estamos atrasados.
 Pero el núcleo no tiene agenda. Es más bien como esperar un autobús sin horario. A veces pasan dos seguidos. Y una vez, no pasó ninguno durante casi cuarenta millones de años.
-Y tampoco es de un día para otro. No te vas a despertar con la brújula al revés. Tarda, casi siempre, miles de años.
+Y tampoco es de un día para otro. No te vas a despertar con la brújula al revés. Tarda, casi siempre, miles de años. Si empezara hoy, le tocaría a los nietos de los nietos de tus nietos.
 Más de cien generaciones. Nadie que viera el comienzo vería el final.
 """)),
 ("debil","Lo que sí está pasando","Campo 10 % menos en 200 años; mancha del Atlántico Sur; Hubble a dormir.",F("""

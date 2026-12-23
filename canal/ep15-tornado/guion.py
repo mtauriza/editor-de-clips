@@ -15,7 +15,7 @@ Empecemos por lo más simple. ¿Qué es el viento?
 Infla un globo, y suéltalo sin atarlo. El aire sale disparado. Adentro estaba apretado, y afuera, no tanto.
 Eso es el viento: aire que corre desde donde está más apretado, hacia donde está más suelto. Nada más.
 ¿Y quién hace esas diferencias? El Sol. Calienta el suelo, el suelo calienta el aire, y el aire caliente sube, como el humo de una taza de café.
-Al subir, deja un hueco. Y el aire de los costados corre a llenarlo.
+Al subir, deja un hueco. Y el aire de los costados corre a llenarlo. Ese aire que corre es el que te despeina.
 Una brisa en la playa y el huracán más terrible funcionan con la misma receta. Lo único que cambia es cuánto combustible tienen.
 """)),
 ("gira","¿Y por qué gira?","Bañera que se vacía; calesita: pelota que se curva; Tierra que gira desvía el aire en cada hemisferio.",F("""
@@ -32,7 +32,7 @@ El agua se evapora, y sube cargada de energía. ¿Recuerdas cuando sales mojado 
 Con el mar pasa lo mismo. Ese calor viaja escondido en el vapor. Y arriba, cuando se vuelve nube, lo suelta todo de golpe.
 Eso calienta el aire, que sube más rápido, que chupa más vapor del mar, que da más calor. Es una rueda que se alimenta sola.
 Un huracán grande libera, en forma de calor, unas doscientas veces la electricidad que produce el mundo entero.
-Y por eso, cuando toca tierra, empieza a morir. Le cortaron el combustible.
+Y por eso, cuando toca tierra, empieza a morir. Le cortaron el combustible. Es como sacar una olla del fuego: todavía hierve un rato, pero ya se está apagando.
 """)),
 ("ojo","El lugar más tranquilo del infierno","Vista desde arriba con el ojo; persona bajo cielo azul rodeada de una pared de nubes; pared que regresa.",F("""
 Y justo en el medio, está lo más extraño: el ojo. Un círculo de unos treinta o cincuenta kilómetros, casi sin viento.
@@ -51,7 +51,7 @@ Pon un lápiz sobre la mesa, y pásale la mano por encima. El lápiz rueda. Aqu�
 Después llega la corriente que sube hacia la tormenta, lo agarra por el medio, y lo pone de pie.
 Ahora la tormenta entera gira, despacio. Y entonces, algo la aprieta y la estira hacia el suelo.
 ¿Recuerdas a la patinadora que cierra los brazos? Lo mismo. Cuanto más se afina, más rápido gira.
-Y de la base de la nube, baja un dedo. Cuando toca el suelo, tiene nombre: tornado.
+Y de la base de la nube, baja un dedo. Cuando toca el suelo, tiene nombre: tornado. La mayoría dura menos de diez minutos. Algunos, los peores, más de una hora.
 """)),
 ("botella","Un tornado en tu cocina","Dos botellas unidas: agua que se queda trabada, se le da un giro y se forma un remolino con hueco en el centro.",F("""
 ¿Quieres ver uno sin correr peligro? Necesitas dos botellas de plástico y cinta adhesiva.
@@ -71,7 +71,7 @@ Lo más peligroso no es el viento. Es lo que lleva adentro: maderas, vidrios y c
 """)),
 ("callejon","El callejón de los tornados","Mapa de aire frío y seco contra aire cálido y húmedo; Estados Unidos y Sudamérica.",F("""
 ¿Y dónde ocurren? Casi en cualquier lugar. Pero hay dos rincones del mundo que se llevan el premio.
-El primero es el centro de Estados Unidos, con más de mil tornados por año.
+El primero es el centro de Estados Unidos, con más de mil tornados por año. Hay pueblos donde la sirena se prueba todas las semanas, como quien prueba el timbre.
 ¿Por qué ahí? Porque chocan dos aires que no se soportan: uno frío y seco, que baja de las montañas, y otro cálido y húmedo, que llega del golfo.
 Es como poner aceite hirviendo y agua en la misma sartén. Alguien va a salir saltando.
 El segundo lugar te puede sorprender: es Sudamérica. El centro y el norte de Argentina, Uruguay, Paraguay y el sur de Brasil.
@@ -79,7 +79,7 @@ La cordillera hace de pared, y del Amazonas baja un río de aire húmedo. La rec
 """)),
 ("nombres","Por qué tienen nombre de persona","Tarjetas con nombres; tifón, ciclón y huracán en un mapa; nombre retirado.",F("""
 ¿Y por qué los huracanes tienen nombre, y los tornados no? Porque un tornado dura minutos. Un huracán puede vivir semanas, y a veces hay varios al mismo tiempo.
-Es más fácil decir: viene María, que recitar un número con seis cifras.
+Es más fácil decir: viene María, que recitar un número con seis cifras. Y cuando hay que avisar por la radio, un nombre no se confunde.
 Hay listas preparadas, con nombres de mujer y de hombre, por orden alfabético, y se repiten cada seis años.
 Pero si uno hace demasiado daño, su nombre se retira para siempre. Como la camiseta de un gran jugador, solo que por las razones más tristes.
 ¿Y el tifón, y el ciclón? Son exactamente lo mismo que un huracán. Cambia el nombre según el océano.
