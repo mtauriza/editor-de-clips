@@ -11,13 +11,17 @@ Nadie parado en la Tierra vio jamás el otro lado de la Luna. ¿Por qué? Te lo 
 
 CAPÍTULOS
 0:00 Siempre la misma cara
-0:47 Gira, pero con truco
-1:47 La gravedad como freno
-2:51 No hay un lado oscuro
-3:50 El otro lado
-4:50 ¿De dónde salió la Luna?
-5:52 La Luna se está yendo
-6:52 Lo que nos llevamos
+0:32 Gira, pero con truco
+1:08 La gravedad como freno
+1:48 No hay un lado oscuro
+2:25 El otro lado
+3:02 Vivir en el otro lado
+3:47 ¿De dónde salió la Luna?
+4:28 ¿Y si no hubiera Luna?
+5:16 La Luna se está yendo
+5:55 Lo que dejamos allá
+6:38 El truco de la Luna gigante
+7:21 Lo que nos llevamos
 
 SOBRE ESTE VIDEO
 Animaciones originales, hechas para explicar: los tamaños y las distancias no siempre están a escala.
