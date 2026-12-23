@@ -11,13 +11,17 @@ El universo está lleno de estrellas. Entonces, ¿por qué la noche es oscura? L
 
 CAPÍTULOS
 0:00 La pregunta
-0:47 La respuesta fácil no alcanza
-1:37 Un bosque sin fin
-2:39 ¿Y si algo tapa la luz?
-3:37 La luz llega tarde
-4:41 El universo tuvo un comienzo
-5:45 El cielo no es negro del todo
-6:59 Lo que nos llevamos
+0:31 La respuesta fácil no alcanza
+1:04 ¿Cuántas estrellas hay?
+1:43 Un bosque sin fin
+2:23 ¿Y si algo tapa la luz?
+3:00 La luz llega tarde
+3:42 El universo tuvo un comienzo
+4:25 La foto de la nada
+5:14 El cielo no es negro del todo
+6:02 La oscuridad que te mantiene vivo
+6:44 La noche que estamos perdiendo
+7:26 Lo que nos llevamos
 
 SOBRE ESTE VIDEO
 Animaciones originales, hechas para explicar: los tamaños y las distancias no siempre están a escala.
