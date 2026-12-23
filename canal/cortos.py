@@ -11,7 +11,7 @@ def empuje(esc,i0,i1,t0):
     """Acercamiento suave que se reinicia en cada frase: da ritmo de montaje."""
     s=T[esc];o="1"
     for j,n in enumerate(range(i0,i1+1)):
-        a=s["ini"][n]+s["t0"]-t0-.08;b=(s["ini"][n+1] if n<i1 else s["dur"]+9)+s["t0"]-t0-.08;d=max(1,min(b-a,6));o+=f"+gte(t,{a:.3f})*lt(t,{b:.3f})*"+(f"(0.09*min(1,(t-{a:.3f})/{d:.3f}))" if j%2==0 else f"(0.09-0.09*min(1,(t-{a:.3f})/{d:.3f}))")
+        a=s["ini"][n]+s["t0"]-t0-.08;b=(s["ini"][n+1] if n<i1 else s["dur"]+9)+s["t0"]-t0-.08;d=max(1,min(b-a,6));o+=f"+gte(t,{a:.3f})*lt(t,{b:.3f})*"+(f"(0.03*min(1,(t-{a:.3f})/{d:.3f}))" if j%2==0 else f"(0.03-0.03*min(1,(t-{a:.3f})/{d:.3f}))")
     return o
 def renglones(s,z,mx,p="ExtraBold"):
     f=fuente(z,p);o=[""]
