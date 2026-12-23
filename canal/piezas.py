@@ -107,7 +107,7 @@ def ciudad_(c,y,t,a=1.,luz=1.,sem=3,x0=0,x1=W,e=1.):
                 on=r.random()<.45;caja(c,x+(10+i*22)*e,y-h+(14+j*30)*e,11*e,15*e,2,(255,214,130) if on else (44,52,84),None,a*(luz if on else 1))
         x+=w
 def fogata(c,x,y,e,t,v=1.,a=1.):
-    r=np.random.default_rng(1);circ(c,x,y-90*e,(90+120*v)*e,(255,130,50),.35*a*v,glow=60*e)
+    r=np.random.default_rng(1);resplandor(c,x,y-90*e,(180+240*v)*e,(255,130,50),.6*a*v)
     for k in range(70):f=(t*(.6+.5*r.random())+r.random())%1;circ(c,x+(r.random()-.5)*230*e*(1-f*.72)+9*e*math.sin(t*5+k)*f,y-f*380*e*v,(38*(1-f)+4)*e,(255,int(205-135*f),int(95*(1-f))),a*.5*(1-f)*min(1,v*1.8),glow=14*e)
     for s in(-1,1):c.save();c.translate(x,y+16*e);c.rotate(s*14);caja(c,-160*e,-18*e,320*e,36*e,16*e,(112,72,48),(62,38,28),a);c.restore()
 def linea_tiempo(c,items,y,k,a=1.,x0=170,x1=1750,co=CI):
@@ -121,6 +121,7 @@ def cientifico(c,x,y,e,t,co=(240,242,250),pelo=(52,36,34),a=1.,brazo=0.,fem=Fals
     if a<=.004:return
     if fem:caja(c,x-32*e,y-196*e,64*e,84*e,28*e,pelo,None,a)
     persona(c,x,y,e,co,a,brazo)
+    if not fem:q=skia.Path();q.addArc(skia.Rect.MakeLTRB(x-27.5*e,y-195.5*e,x+27.5*e,y-141*e),187,166);q.close();c.drawPath(q,pin(pelo,a))
     if fem:q=skia.Path();q.addArc(skia.Rect.MakeLTRB(x-30*e,y-198*e,x+30*e,y-138*e),180,180);q.close();c.drawPath(q,pin(pelo,a))
     if barba:q=skia.Path();q.addArc(skia.Rect.MakeLTRB(x-24*e,y-176*e,x+24*e,y-134*e),10,160);q.close();c.drawPath(q,pin(pelo,a))
 def foton(c,x,y,L,ang,co=AM,a=1.,amp=14,lam=44,w=6,fase=0.):
@@ -141,3 +142,28 @@ def resplandor(c,x,y,R,co,a=1.):
     """Luz difusa sin borde."""
     if a<=.004:return
     p=pin(BL);p.setShader(skia.GradientShader.MakeRadial(skia.Point(x,y),R,[col(co,a),col(co,a*.35),col(co,0)],[0,.45,1]));c.drawCircle(x,y,R,p)
+_HU={}
+def _ruido(n,k,sem,wx=True):
+    """Ruido fractal suave n×n, periódico en x."""
+    r=np.random.default_rng(sem);S=np.zeros((n,n),"f4");a=1.;y,x=np.mgrid[0:n,0:n]/n
+    for o in range(6):
+        g=r.random((k+1,k),"f4");u,v=x*k,y*k;i,j=u.astype(int),v.astype(int);fu,fv=u-i,v-j;fu=fu*fu*(3-2*fu);fv=fv*fv*(3-2*fv);A=lambda jj,ii:g[np.minimum(jj,k),ii%k];S+=a*((A(j,i)*(1-fu)+A(j,i+1)*fu)*(1-fv)+(A(j+1,i)*(1-fu)+A(j+1,i+1)*fu)*fv);a*=.52;k*=2
+    S-=S.min();return S/S.max()
+def _huracan(s,ojo):
+    k=(s,round(ojo,3))
+    if k not in _HU:
+        n=1000;N=_ruido(1024,6,7);N2=_ruido(1024,14,9);y,x=(np.mgrid[0:n,0:n]-n/2+.5)/(n/2);d=np.hypot(x,y);z=np.arctan2(y,x);lo=np.log(np.maximum(d,.02));g=z+s*2.6*lo
+        T=lambda M,u,v:M[(np.clip(v,0,.999)*1023).astype(int),((u%1)*1023).astype(int)]
+        f=T(N,g/(2*np.pi)*1,(d*.9))*.6+T(N2,g/(2*np.pi)*2,(d*.95))*.4;br=.5+.5*np.cos(3*g+1.2*f*3);nuc=np.clip(1-(d/.52)**2,0,1);D=nuc*1.25+br*np.clip(1.05-d,0,1)*1.1+(f-.5)*1.5-.18
+        D=np.clip(D,0,1)*np.clip((1-d)/.16,0,1);e=np.clip((d-ojo)/(ojo*.35+.01),0,1);e=e*e*(3-2*e);D*=e
+        gy,gx=np.gradient(f*D);L=np.clip(.86+(-gx-gy)*16+.10*(1-e)*-2,.45,1.);L*=.80+.20*np.clip(d*2.2,0,1);al=np.clip(D*1.35,0,1);im=np.zeros((n,n,4),"u1")
+        for q,co in enumerate((246,249,255)):im[...,q]=np.clip(co*L*al,0,255)
+        im[...,3]=al*255;_HU[k]=skia.Image.fromarray(im,colorType=skia.kRGBA_8888_ColorType,copy=True) if False else skia.Image.fromarray(np.ascontiguousarray(im))
+    return _HU[k]
+def espiral(c,x,y,R,t,a=1.,ojo=.07,s=-1,fl=1.,vel=.35):
+    """Huracán visto desde arriba; s=-1 gira en contra del reloj (norte)."""
+    if a<=.004:return
+    im=_huracan(s,ojo);c.save();c.translate(x,y);c.scale(1,fl);c.rotate(math.degrees(t*vel*s));R*=1.16;c.drawImageRect(im,skia.Rect.MakeLTRB(-R,-R,R,R),skia.SamplingOptions(skia.FilterMode.kLinear,skia.MipmapMode.kLinear),pin(BL,a));c.restore()
+def bruma(c,x,y,r,co,a):
+    """Bocanada de nube con borde difuso."""
+    p=pin(co,a);p.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle,r*.35));c.drawCircle(x,y,r,p)
