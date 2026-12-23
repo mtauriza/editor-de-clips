@@ -11,13 +11,17 @@ Dentro de una nube de tormenta hay una batería gigante. En este video seguimos 
 
 CAPÍTULOS
 0:00 La tormenta
-0:44 Una fábrica en el cielo
-1:50 El aire resiste, hasta que no
-2:44 El rayo busca su camino
-3:53 El grito del aire
-5:00 Mitos que conviene olvidar
-5:56 Lo que todavía no sabemos
-6:59 Lo que nos llevamos
+0:31 Una fábrica en el cielo
+1:11 El aire resiste, hasta que no
+1:45 El rayo busca su camino
+2:30 El grito del aire
+3:07 Un zoológico de rayos
+3:47 El lugar donde nunca para
+4:34 Mitos que conviene olvidar
+5:09 El hombre que domó al rayo
+5:54 Lo que deja un rayo
+6:36 Lo que todavía no sabemos
+7:19 Lo que nos llevamos
 
 SOBRE ESTE VIDEO
 Animaciones originales, hechas para explicar: los tamaños y las distancias no siempre están a escala.
