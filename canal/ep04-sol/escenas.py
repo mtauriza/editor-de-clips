@@ -267,3 +267,21 @@ def hermanas(m,t,q):
         for i in range(110):z=r.random()*6.28;d=1300*r.random()+300;u=sm(k,r.random()*.6,r.random()*.35+.65);x0,y0=960+d*math.cos(z),500+d*math.sin(z);x1,y1=960+(r.random()-.5)*170,560+r.random()*420;circ(c,lerp(x0,x1,u),lerp(y0,y1,u),4+4*r.random(),(AM,CI,CO)[i%3],.9,glow=9)
         for s,sub,x,y,co,w in(("O","oxígeno: tu aire",430,330,CI,.1),("Ca","calcio: tus huesos",430,640,BL,.45),("Fe","hierro: tu sangre",1490,480,CO,.65)):ficha(c,x,y,370,240,s,sub,A(5,w,6,.9),co,lambda c,co=co:atomo(c,0,-14,66,t,1,2,co))
         rot(c,"eres polvo de estrellas",960,170,A(6,.5),80,AM,"ExtraBold")
+# --- escena extra
+def campana(m,t,q):
+    A,R=fases(t,q);t4=q(4)-.3;t5=q(5)-.3
+    if t4<=t<t5:
+        c=fondo(m,t,(50,90,70),(14,26,24),50,VE);k=max(0,math.sin(t*5))**6;relleno(c,ruta([(560,560),(560,300,960,300),(1360,300,1360,560),(1360,820,960,820),(560,820,560,560)]),(90,180,90),(24,90,50),1,300,820);[c.drawPath(ruta([(620+i*136,430-60*math.sin(i*.63)),(600+i*136+20,560,620+i*136,690+60*math.sin(i*.63))]),pin((20,80,44),1,18)) for i in range(6)];[circ(c,960,360,80+i*70+60*((t*5/6.28)%1),BL,max(0,.7-.2*i)*(1-((t*5/6.28+.75)%1)),7) for i in range(4)];y=300-140*(1-k);bola(c,960,y-60,56,(226,176,140));caja(c,930,y-300,60,220,30,(226,176,140),(190,130,100));rot(c,"¡toc, toc!",1480,330,1,72,AM);return
+    b=1+.018*math.sin(t*2.6);m.cielo(120+t*.4,8,.6,.6);m.esfera(960,510,330*b,1,T=t,luz=1.1);c=m.lienzo(.6);s=t>=q(3)-.3
+    if not s:
+        [circ(c,960,510,350+240*((t*.4+i/4)%1),AM,.5*(1-((t*.4+i/4)%1)),6,12) for i in range(4)];dato(c,"5 minutos","cada latido",1580,330,A(1,.5,2),84,AM);rot(c,"demasiado grave para tu oído",960,960,A(2,.55),54,CI);rot(c,"el Sol canta",960,960,A(0,.4,1),70,AM,"ExtraBold")
+    else:
+        circ(c,960,510,322,(40,14,8),.72*A(3,.35))
+        for j,(n,co) in enumerate(((5,CI),(7,AM),(4,(255,150,200)))):
+            P=[];d=.6*j+t*.05
+            for i in range(n):
+                z0,z1=d+i*2*PI/n,d+(i+1)*2*PI/n;h=math.cos(PI/n)*(.55+.1*j)
+                for u in np.linspace(0,1,16):r=(1-u)**2+2*u*(1-u)*h+u*u;z=lerp(z0,z1,u);P.append((960+318*r*math.cos(z),510+318*r*math.sin(z)))
+            poli(c,P,co,.55*A(3,.4),4,8);flujo(c,P,t+j*.2,6,.12,BL,A(3,.4),8,6)
+        circ(c,960,510,225,(255,200,120),A(5,.4,6),5,10,(16,12));rot(c,"aquí empieza a hervir",1500,820,A(5,.5,6),48,AM);rot(c,"una ecografía del Sol",960,960,A(3,.55,5),58,CI)
+        e=A(6,.1);circ(c,1130,420,34,(20,8,6),e*(.6+.4*math.sin(t*4)),glow=6);circ(c,1130,420,62,CO,e,5,12,(10,10));rot(c,"mancha del otro lado",1500,330,e,48,CO);rot(c,"escuchamos a través de una estrella",960,960,A(6,.6),56,CI)

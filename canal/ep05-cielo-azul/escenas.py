@@ -252,3 +252,21 @@ def azules(m,t,q):
         k=R(5,.05,5,.6);a=A(5,.0);X=1360;Y=lerp(180,760,k);p=tuple(lerp(u,v,k) for u,v in zip((235,50,46),(34,26,40)));circ(c,X,Y,92,p,a);circ(c,X-52,Y+6,74,p,a);circ(c,X+52,Y+6,74,p,a);poli(c,[(X,Y-80),(X+10,Y-120),(X+30,Y-140)],(90,60,40),a,12);circ(c,X-40,Y-34,16,BL,.35*(1-k)*a);linea(c,1660,180,1660,760,BL,a*.6,4);circ(c,1660,Y,14,AM,a,glow=8);texto(c,f"{int(20*k)} m",1700,Y+16,54,BL,a,"ExtraBold","l")
     else:
         paisaje(m,t,dia=1,nubes=.35,mar=1,monte=0,hor=.40,sol=(1.3,.85));c=m.lienzo(.4);playa(c,t,930);persona(c,960,1030,2.1,CI,brazo=R(6,.4,6,.6));[mariposa(c,420+i*1080+60*math.sin(t*.7+i),420+40*math.sin(t*1.3+i),.5,t+i,(90,200,255),(20,70,200),A(6,.3)) for i in range(2)];rot(c,"es luz jugando",960,230,A(6,.75),84,AM,"ExtraBold")
+# --- escena extra
+def cian(m,t,q):
+    A,R=fases(t,q);t3=q(3)-.3;t5=q(5)-.3
+    def rueda(c,x,y,r,a=1.,sel=-1):
+        n=30
+        for i in range(n):
+            k=i/(n-1);co=tuple(lerp(u,v,k**.8) for u,v in zip((250,252,255),(8,22,80)));z=-90+i*360/n;p=skia.Path();p.moveTo(x+r*.62*math.cos(math.radians(z)),y+r*.62*math.sin(math.radians(z)));p.arcTo(skia.Rect.MakeLTRB(x-r,y-r,x+r,y+r),z,360/n-1.2,False);p.arcTo(skia.Rect.MakeLTRB(x-r*.62,y-r*.62,x+r*.62,y+r*.62),z+360/n-1.2,-(360/n-1.2),False);p.close();c.drawPath(p,pin(co,a))
+        circ(c,x,y,r+8,BL,a,8);circ(c,x,y,r*.6,BL,a,5)
+        if sel>=0:z=math.radians(-90+(sel+.5)*360/n);flecha(c,x,y,x+r*.56*math.cos(z),y+r*.56*math.sin(z),AM,a,10)
+    if t<t3:
+        paisaje(m,t,dia=1,nubes=.1,monte=.8);c=m.lienzo(.4);g=A(1,.35);cientifico(c,520,1010,2.1,t,(120,70,60),(210,206,200),brazo=.7);rueda(c,1120,430,300,g,lerp(3,14,R(2,.1,2,.6))+1.2*math.sin(t*2)*(1-A(2,.6)) if t>=q(2)-.3 else -1);dato(c,"1789","",420,220,A(0,.5,1),96);rot(c,"cianómetro",1120,820,A(1,.7),62,CI);rot(c,"¿cuál coincide?",1120,920,A(2,.3),46,AM)
+    elif t<t5:
+        k=R(3,.1,3,.75);c=fondo(m,t,tuple(lerp(a,b,k) for a,b in zip((130,190,250),(24,60,150))),tuple(lerp(a,b,k) for a,b in zip((90,150,230),(10,26,90))),0);relleno(c,ruta([(0,1000),(300,800),(520,840),(980,300),(1240,560),(1400,500),(1920,900),(1920,1090),(0,1090)]),(150,160,186),(60,66,90),1,300,1080);forma(c,[(850,452),(980,300),(1120,440),(1060,430),(1000,500),(930,430)],BL);P=[(380,830),(600,760),(780,560),(975,306)];x=np.interp(k,[0,.3,.65,1],[p[0] for p in P]);y=np.interp(k,[0,.3,.65,1],[p[1] for p in P]);persona(c,x,y+6,.7,CO,brazo=.8);rueda(c,1560,300,170,1,lerp(8,23,k));dato(c,f"{int(lerp(1000,4800,k)):,} m".replace(",","."),"",360,240,A(3,.05),84,BL)
+        r=np.random.default_rng(2);[circ(c,1920*r.random(),(400+680*r.random()),3,(255,240,200),A(4,.4)*.8) for i in range(180)];rot(c,"depende de lo que flota en el aire",960,980,A(4,.45),54,AM)
+    else:
+        s=t>=q(6)-.3;paisaje(m,t,dia=1,nubes=.25 if not s else .1,monte=.8);c=m.lienzo(.4);z=(1-R(5,.3,5,.7)) if not s else .75*R(6,.05,6,.35);velo(c,.62*z,(224,220,212));agujas_lluvia_(c,t,A(5,.15,5,.5)) ;persona(c,560,1000,1.6,CI);rueda(c,1380,400,220,1,lerp(17,3,z));rot(c,"después de la lluvia" if not s else "humo y humedad",1380,740,1,56,CI if not s else GR)
+def agujas_lluvia_(c,t,a):
+    r=np.random.default_rng(3);[linea(c,x,y,x-8,y+44,(210,230,255),.6*a,3) for x,y in(((1960*r.random()-t*20)%1960,(1100*r.random()+t*1300)%1150-50) for i in range(150))] if a>.01 else None

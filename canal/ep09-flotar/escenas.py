@@ -272,3 +272,24 @@ def lava(m,t,q):
             if s==0:persona(c,x,y+332,.95,CI)
             else:relleno(c,ruta([(x,y+180),(x+90,y+280,x,y+328),(x-90,y+280,x,y+180)]),(110,200,250),(40,120,210),1,y+180,y+328)
         rot(c,"tú",P[0][0],880,1,60,CI);rot(c,"lo que te rodea",P[1][0],880,1,60,AM);rot(c,"flotar es una comparación",960,190,A(6,.45),70,AM,"ExtraBold")
+# --- escena extra
+def ludion(m,t,q):
+    A,R=fases(t,q);t1=q(1)-.3;t6=q(6)-.3
+    def tapa(c,x,y,e,k,a=1.):
+        c.save();c.translate(x,y);c.scale(e,e);caja(c,-26,-100,52,170,22,(150,210,255),(70,130,210),.55*a);h=96-44*k;caja(c,-18,-92,36,h,16,BL,None,.85*a);caja(c,-18,-92+h,36,156-h,10,(40,110,200),None,.6*a);linea(c,30,-90,30,0,(70,130,210),a,9);bola(c,0,76,26,CO,a);c.restore()
+    if q(1)-.3<=t<q(2)-.3:
+        c=fondo(m,t,(60,90,120));ficha(c,440,520,440,460,"tapa","de un bolígrafo",A(1,.05),CI,lambda c:(caja(c,-22,-120,44,190,18,(110,180,250),(50,100,190)),linea(c,28,-104,28,10,(50,100,190),1,9)));ficha(c,960,520,440,460,"plastilina","en la punta",A(1,.25),CO,lambda c:bola(c,0,-20,64,CO));ficha(c,1480,520,440,460,"una burbuja","de aire adentro",A(1,.65),AM,lambda c:tapa(c,0,-20,1.2,0));return
+    if t<t6:
+        cic=lambda z:.5-.5*math.cos(z)
+        if t<q(2,.75):k=0
+        elif t<q(3,.25):k=sm(t,q(2,.78),q(3,.08))
+        elif t<q(4)-.3:k=1-sm(t,q(3,.25),q(3,.45))
+        elif t<q(5)-.3:k=R(4,.05,4,.5)
+        else:k=1-R(5,.05,5,.5)
+        c=fondo(m,t,(50,100,130),(16,34,52),50);x=700 if t>=q(4)-.3 else 960;s=26*k;b=ruta([(x-150,960),(x-156+s*.3,760),(x-156+s*1.6,560,x-150,380),(x-150,300,x-50,230),(x-50,170),(x+50,170),(x+50,230),(x+150,300,x+150,380),(x+156-s*1.6,560,x+156-s*.3,760),(x+150,960)]);b.close();relleno(c,b,(150,220,250),(50,130,200),.55,170,960);c.drawPath(b,pin(BL,.8,7));caja(c,x-60,130,120,50,12,CO);tapa(c,x,lerp(350,850,k**1.4)+5*math.sin(t*2),.95,k)
+        g=A(2,.7)
+        for d in(-1,1):X=x+d*(150-s*.9);[caja(c,X if d>0 else X-150,560+j*46,150,40,20,(232,182,146),(196,140,108),g) for j in range(4 if d<0 else 1)]
+        if t>=q(4)-.3:a=A(4,.05);panel(c,1130,200,560,700,a);tapa(c,1410,540,2.7,k,a);texto(c,"burbuja chica: baja" if k>.5 else "burbuja grande: sube",1410,850,42,CO if k>.5 else VE,a,"ExtraBold")
+        rot(c,"¡baja!",1420,760,A(3,.0,3,.25),84,CO,"ExtraBold");rot(c,"¡sube!",1420,360,A(3,.32,4),84,VE,"ExtraBold");rot(c,"tu propio submarino",1500,500,A(0,.5,1),58,AM)
+        return
+    agua(m,t,240,8,1);c=m.lienzo(.4);y=560+130*math.sin(t*.7);relleno(c,ruta([(560,y),(560,y-90,740,y-94),(1260,y-94),(1400,y-90,1420,y),(1400,y+90,1260,y+94),(740,y+94),(560,y+90,560,y)]),(250,190,70),(170,100,30),1,y-94,y+94);caja(c,900,y-180,170,100,18,(250,190,70),(200,130,40));[circ(c,760+i*140,y,34,(120,200,240)) or circ(c,760+i*140,y,34,BL,1,7) for i in range(4)];tapa(c,1640,y,1.2,.5+.5*math.sin(t*.7));rot(c,"la misma idea",960,970,A(6,.2),64,AM)

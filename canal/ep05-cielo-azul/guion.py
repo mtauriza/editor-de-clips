@@ -47,6 +47,15 @@ ESCENAS=[
 "Sin aire no hay nada que reparta la luz. El cielo azul no es un techo: es una capa finita, pegada al suelo.",
 "Si la Tierra fuera una manzana, el aire que la rodea sería casi tan delgado como la cáscara. Y en esa cáscara caben todas las nubes, todas las aves y todas las tormentas.",
 ]),
+("cian","El medidor de azules","Rueda de tarjetas azules frente al cielo; montañista en el Mont Blanc; contaminación que blanquea.",[
+"¿Y se puede medir lo azul que está el cielo? Alguien lo hizo, hace más de doscientos años.",
+"Se llamaba Horace de Saussure. Pintó tarjetas de papel con todos los tonos, del blanco al azul casi negro, y las puso en una rueda.",
+"Luego la levantaba contra el cielo, y buscaba cuál coincidía. Como cuando eliges la pintura para una pared.",
+"Se la llevó hasta la cima del Mont Blanc, a casi cinco mil metros. Y arriba, el cielo era mucho más oscuro que en el valle.",
+"Todavía no sabía por qué. Pero sospechó algo muy cierto: el color depende de lo que hay flotando en el aire.",
+"Pruébalo tú. Después de una buena lluvia, el cielo queda de un azul intenso, porque el agua se llevó el polvo.",
+"Y un día de humo o de mucha humedad, se pone blancuzco. El azul del cielo también te cuenta qué estás respirando.",
+]),
 ("atardecer","Un camino mucho más largo","Corte de la Tierra: el camino de la luz es corto al mediodía y larguísimo al atardecer; los azules se pierden.",[
 "Vamos con el atardecer. El aire es el mismo. Lo que cambia es el camino.",
 "Al mediodía, la luz cae casi en vertical y cruza una capa fina de aire.",

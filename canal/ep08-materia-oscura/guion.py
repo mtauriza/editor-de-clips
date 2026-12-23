@@ -58,6 +58,15 @@ ESCENAS=[
 "Esa es la firma de la materia oscura: tiene gravedad, pero casi no choca. Ni con nosotros, ni con ella misma.",
 "Por eso puede atravesarte de lado a lado, y ni te enteras.",
 ]),
+("sin","La galaxia que la perdió","Galaxia transparente y tenue; dos lupas; sospechoso ausente que prueba el caso.",[
+"¿Y si no existiera nada raro, y simplemente entendimos mal la gravedad? Es una idea seria, y hay científicos que la estudian.",
+"Pero en dos mil dieciocho apareció una pista inesperada. Una galaxia fantasma, tan tenue que se ve a través de ella.",
+"Midieron a qué velocidad se mueven sus estrellas. ¿Y sabes qué? Iban despacio. Justo lo que toca con la materia que se ve.",
+"En otras palabras: una galaxia casi sin materia oscura. ¡Y esa es, por raro que suene, una prueba a favor!",
+"Piensa en un guiso. Si todos los platos salen salados, quizás es culpa de la olla. Pero si uno sale sin sal, entonces la sal es un ingrediente. Se puede poner, o no.",
+"Si la gravedad funcionara distinto, funcionaría distinto en todas partes.",
+"Todavía se discute, y se siguen buscando más galaxias así. Pero parece que la materia oscura es algo, y que hasta se puede perder en un choque.",
+]),
 ("aqui","¿Hay materia oscura en tu casa?","Habitación atravesada por partículas invisibles; comparación con una hormiga o grano de arena; halo de la Vía Láctea.",[
 "Quizás te imaginas la materia oscura como algo lejano. Pero está aquí, en la habitación donde me estás escuchando.",
 "Nuestra galaxia entera flota dentro de una nube gigantesca de materia oscura. Y el Sol nos arrastra a través de ella, a más de doscientos kilómetros por segundo.",

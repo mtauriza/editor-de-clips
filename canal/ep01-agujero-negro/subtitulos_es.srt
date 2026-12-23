@@ -1,677 +1,677 @@
 1
-00:00:01,400 --> 00:00:05,954
+00:00:00,800 --> 00:00:04,620
 Imagina que estás flotando en el
 espacio, solo, en completo silencio.
 
 2
-00:00:06,554 --> 00:00:11,618
+00:00:04,779 --> 00:00:08,500
 Frente a ti hay un círculo perfectamente
 negro, rodeado por un anillo de fuego.
 
 3
-00:00:12,218 --> 00:00:17,535
+00:00:08,659 --> 00:00:11,950
 No es un planeta. No es una estrella
 apagada. Es un agujero negro.
 
 4
-00:00:18,135 --> 00:00:19,705
+00:00:12,099 --> 00:00:13,469
 Y estás cayendo hacia él.
 
 5
-00:00:20,305 --> 00:00:23,310
+00:00:13,619 --> 00:00:15,969
 ¿Qué verías? ¿Qué sentirías? ¿Dolería?
 
 6
-00:00:23,910 --> 00:00:28,582
+00:00:16,129 --> 00:00:19,479
 Hoy vamos a hacer ese viaje, paso
 a paso, y sin una sola fórmula.
 
 7
-00:00:29,182 --> 00:00:32,479
+00:00:19,629 --> 00:00:21,734
 Y te adelanto algo: lo
 más extraño no es lo que
 
 8
-00:00:32,479 --> 00:00:35,917
+00:00:21,744 --> 00:00:24,049
 le pasa a tu cuerpo. Es
 lo que le pasa al tiempo.
 
 9
-00:00:45,333 --> 00:00:49,550
+00:00:32,549 --> 00:00:35,074
 Empecemos por algo conocido.
 Lanza una pelota hacia
 
 10
-00:00:49,550 --> 00:00:52,858
+00:00:35,084 --> 00:00:37,730
 arriba: sube, se frena, y vuelve a caer.
 
 11
-00:00:53,458 --> 00:00:58,093
+00:00:37,889 --> 00:00:41,029
 Si la lanzas más fuerte, llega
 más alto. Pero siempre vuelve.
 
 12
-00:00:58,693 --> 00:01:04,468
+00:00:41,189 --> 00:00:45,213
 Salvo que la lances a once kilómetros por
 segundo. A esa velocidad, la pelota escapa
 
 13
-00:01:04,468 --> 00:01:06,943
+00:00:45,223 --> 00:00:47,309
 de la Tierra y no regresa nunca más.
 
 14
-00:01:07,543 --> 00:01:10,793
+00:00:47,469 --> 00:00:49,985
 Eso se llama velocidad
 de escape. Es, digamos,
 
 15
-00:01:10,793 --> 00:01:13,902
+00:00:49,995 --> 00:00:51,999
 el precio del boleto
 para salir de un mundo.
 
 16
-00:01:14,502 --> 00:01:17,877
+00:00:52,150 --> 00:00:54,498
 En la Tierra, el boleto
 cuesta once kilómetros por
 
 17
-00:01:17,877 --> 00:01:21,523
+00:00:54,509 --> 00:00:57,639
 segundo. En la superficie
 del Sol, más de seiscientos.
 
 18
-00:01:22,123 --> 00:01:25,584
+00:00:57,800 --> 00:01:00,080
 Ahora hagamos trampa.
 Tomemos la Tierra entera
 
 19
-00:01:25,584 --> 00:01:28,518
+00:01:00,091 --> 00:01:02,139
 y vamos a apretarla, sin quitarle nada.
 
 20
-00:01:29,118 --> 00:01:32,760
+00:01:02,290 --> 00:01:04,700
 Cuanto más pequeña la
 hacemos, más cerca estamos de
 
 21
-00:01:32,760 --> 00:01:35,974
+00:01:04,711 --> 00:01:07,120
 toda su masa, y más caro
 se vuelve el boleto.
 
 22
-00:01:36,574 --> 00:01:41,344
+00:01:07,280 --> 00:01:10,955
 Si pudiéramos aplastarla hasta el tamaño
 de una canica, la velocidad de escape
 
 23
-00:01:41,344 --> 00:01:44,401
+00:01:10,966 --> 00:01:13,490
 llegaría a trescientos mil
 kilómetros por segundo.
 
 24
-00:01:45,001 --> 00:01:50,130
+00:01:13,639 --> 00:01:17,600
 Esa es la velocidad de la luz. Y nada
 en el universo puede viajar más rápido.
 
 25
-00:01:50,730 --> 00:01:57,039
+00:01:17,750 --> 00:01:22,180
 Así que de esa canica no saldría nada. Ni
 un cohete, ni un grito, ni un rayo de luz.
 
 26
-00:01:57,639 --> 00:02:02,963
+00:01:22,329 --> 00:01:26,196
 Eso es un agujero negro: no es un hueco en
 el espacio, sino un lugar del que salir
 
 27
-00:02:02,963 --> 00:02:05,496
+00:01:26,206 --> 00:01:27,989
 cuesta más de lo que nadie puede pagar.
 
 28
-00:02:08,000 --> 00:02:10,570
+00:01:29,550 --> 00:01:31,419
 Antes de saltar, derribemos un mito.
 
 29
-00:02:10,570 --> 00:02:13,998
+00:01:31,429 --> 00:01:34,160
 Los agujeros negros no
 son aspiradoras cósmicas.
 
 30
-00:02:14,598 --> 00:02:20,346
+00:01:34,320 --> 00:01:38,164
 Imagina que esta noche, por arte de magia,
 cambiamos el Sol por un agujero negro con
 
 31
-00:02:20,346 --> 00:02:22,126
+00:01:38,174 --> 00:01:39,860
 exactamente la misma masa.
 
 32
-00:02:22,726 --> 00:02:26,305
+00:01:40,009 --> 00:01:42,880
 ¿Qué le pasaría a la Tierra?
 ¿Saldría disparada hacia él?
 
 33
-00:02:26,905 --> 00:02:30,641
+00:01:43,040 --> 00:01:45,438
 No. Seguiría girando en
 la misma órbita, como si
 
 34
-00:02:30,641 --> 00:02:35,156
+00:01:45,448 --> 00:01:49,000
 nada. Haría muchísimo frío,
 eso sí, y estaría todo oscuro.
 
 35
-00:02:35,756 --> 00:02:40,892
+00:01:49,150 --> 00:01:53,460
 De lejos, un agujero negro atrae igual que
 cualquier otro objeto con su misma masa.
 
 36
-00:02:41,492 --> 00:02:47,676
+00:01:53,610 --> 00:01:58,024
 Lo que cambia es que, al ser tan pequeño,
 puedes acercarte muchísimo más. Y ahí, muy
 
 37
-00:02:47,676 --> 00:02:50,695
+00:01:58,034 --> 00:02:00,280
 cerca, es donde empiezan las cosas raras.
 
 38
-00:02:53,200 --> 00:02:56,981
+00:02:01,816 --> 00:02:04,616
 Acerquémonos. Lo primero que
 llama la atención es el brillo.
 
 39
-00:02:57,581 --> 00:03:03,006
+00:02:04,766 --> 00:02:08,415
 El agujero no brilla. Lo que brilla es el
 gas que gira a su alrededor, a velocidades
 
 40
-00:03:03,006 --> 00:03:05,848
+00:02:08,425 --> 00:02:10,380
 enormes, y se calienta
 por la fricción hasta
 
 41
-00:03:05,848 --> 00:03:08,883
+00:02:10,390 --> 00:02:12,816
 millones de grados. Se
 llama disco de acreción.
 
 42
-00:03:09,483 --> 00:03:13,169
+00:02:12,976 --> 00:02:15,456
 Fíjate en ese arco de luz
 que aparece por encima. No
 
 43
-00:03:13,169 --> 00:03:16,854
+00:02:15,466 --> 00:02:18,116
 es otro disco. Es la parte
 de atrás del mismo disco.
 
 44
-00:03:17,454 --> 00:03:21,277
+00:02:18,266 --> 00:02:20,897
 Debería estar tapada, pero la
 gravedad curva el camino de
 
 45
-00:03:21,277 --> 00:03:24,430
+00:02:20,907 --> 00:02:23,396
 la luz y nos la muestra
 por arriba y por abajo.
 
 46
-00:03:25,030 --> 00:03:29,036
+00:02:23,556 --> 00:02:26,496
 Es como si pudieras ver la nuca de
 una persona mirándola de frente.
 
 47
-00:03:29,636 --> 00:03:33,925
+00:02:26,646 --> 00:02:29,916
 En el centro está la sombra: la
 región de la que ya no nos llega luz.
 
 48
-00:03:34,525 --> 00:03:36,695
+00:02:30,076 --> 00:02:31,773
 Y dentro de esa sombra se esconde la
 
 49
-00:03:36,695 --> 00:03:40,071
+00:02:31,783 --> 00:02:35,036
 frontera más famosa del cosmos:
 el horizonte de sucesos.
 
 50
-00:03:40,671 --> 00:03:43,815
+00:02:35,196 --> 00:02:37,395
 No es una superficie. No hay nada sólido
 
 51
-00:03:43,815 --> 00:03:47,353
+00:02:37,405 --> 00:02:40,336
 ahí. Es, simplemente,
 el punto de no retorno.
 
 52
-00:03:49,866 --> 00:03:55,819
+00:02:41,893 --> 00:02:45,990
 Bien. Saltemos. Caes con los pies por
 delante hacia un agujero negro pequeño, de
 
 53
-00:03:55,819 --> 00:03:58,201
+00:02:46,000 --> 00:02:47,903
 unas diez veces la masa del Sol.
 
 54
-00:03:58,801 --> 00:04:02,025
+00:02:48,063 --> 00:02:50,303
 Al principio no sientes
 nada. Estás en caída
 
 55
-00:04:02,025 --> 00:04:05,761
+00:02:50,313 --> 00:02:52,943
 libre, flotando, igual que
 un astronauta en órbita.
 
 56
-00:04:06,361 --> 00:04:09,324
+00:02:53,093 --> 00:02:54,797
 Pero tus pies están un poco más cerca del
 
 57
-00:04:09,324 --> 00:04:13,082
+00:02:54,807 --> 00:02:58,033
 agujero que tu cabeza. Y
 aquí, un poco es muchísimo.
 
 58
-00:04:13,682 --> 00:04:16,568
+00:02:58,183 --> 00:03:00,292
 La gravedad tira de tus
 pies con más fuerza que
 
 59
-00:04:16,568 --> 00:04:19,760
+00:03:00,302 --> 00:03:03,133
 de tu cabeza. Y la diferencia
 crece a cada instante.
 
 60
-00:04:20,360 --> 00:04:22,965
+00:03:03,283 --> 00:03:05,071
 Es como si dos gigantes
 te agarraran de los
 
 61
-00:04:22,965 --> 00:04:26,659
+00:03:05,081 --> 00:03:08,253
 tobillos y de los hombros, y
 tiraran en direcciones opuestas.
 
 62
-00:04:27,259 --> 00:04:30,612
+00:03:08,413 --> 00:03:11,255
 Primero te estiras un poco.
 Después, demasiado. Y
 
 63
-00:04:30,612 --> 00:04:33,760
+00:03:11,265 --> 00:03:13,593
 al mismo tiempo te
 comprimes por los costados.
 
 64
-00:04:34,360 --> 00:04:37,198
+00:03:13,743 --> 00:03:15,807
 Los físicos le pusieron
 un nombre muy serio
 
 65
-00:04:37,198 --> 00:04:40,894
+00:03:15,817 --> 00:03:19,283
 a este proceso: espaguetización.
 Sí, por los espaguetis.
 
 66
-00:04:41,494 --> 00:04:46,766
+00:03:19,433 --> 00:03:23,300
 Con un agujero negro de este tamaño, no
 llegarías entero ni a la frontera. El final
 
 67
-00:04:46,766 --> 00:04:49,306
+00:03:23,310 --> 00:03:25,473
 te alcanzaría miles de kilómetros antes.
 
 68
-00:04:51,799 --> 00:04:54,505
+00:03:27,016 --> 00:03:28,663
 Pero hay una manera de llegar vivo. Y
 
 69
-00:04:54,505 --> 00:04:58,964
+00:03:28,673 --> 00:03:31,946
 es contraintuitiva: elegir un
 agujero negro mucho más grande.
 
 70
-00:04:59,564 --> 00:05:02,921
+00:03:32,106 --> 00:03:34,205
 El pequeño mide unos sesenta
 kilómetros de lado a
 
 71
-00:05:02,921 --> 00:05:06,553
+00:03:34,215 --> 00:03:36,966
 lado. Cabe sobre una ciudad
 grande y sus alrededores.
 
 72
-00:05:07,153 --> 00:05:12,140
+00:03:37,116 --> 00:03:41,151
 En el centro de nuestra galaxia vive otro,
 Sagitario A estrella. Tiene la masa de
 
 73
-00:05:12,140 --> 00:05:13,679
+00:03:41,161 --> 00:03:42,606
 cuatro millones de soles.
 
 74
-00:05:14,279 --> 00:05:17,945
+00:03:42,756 --> 00:03:45,468
 Su horizonte mide unos veinticinco
 millones de kilómetros.
 
 75
-00:05:17,945 --> 00:05:20,788
+00:03:45,478 --> 00:03:47,706
 Es unas dieciocho veces
 más ancho que el Sol.
 
 76
-00:05:21,388 --> 00:05:26,797
+00:03:47,866 --> 00:03:51,562
 Y hay gigantes. El de la galaxia M ochenta
 y siete es tan grande que las órbitas de
 
 77
-00:05:26,797 --> 00:05:30,185
+00:03:51,572 --> 00:03:54,296
 todos los planetas cabrían
 dentro, y sobraría lugar.
 
 78
-00:05:30,785 --> 00:05:35,752
+00:03:54,446 --> 00:03:57,986
 ¿Por qué el grande es más amable? Porque
 su frontera está lejísimos del centro.
 
 79
-00:05:36,352 --> 00:05:40,995
+00:03:58,136 --> 00:04:01,721
 A esa distancia, tus pies y tu cabeza
 están prácticamente igual de lejos. La
 
 80
-00:05:40,995 --> 00:05:45,210
+00:04:01,731 --> 00:04:04,916
 diferencia de gravedad entre ellos
 es tan pequeña que ni la notarías.
 
 81
-00:05:45,810 --> 00:05:51,124
+00:04:05,066 --> 00:04:09,436
 Es como pararse en una colina suave, en
 lugar de hacerlo al borde de un precipicio.
 
 82
-00:05:53,133 --> 00:05:58,696
+00:04:10,633 --> 00:04:14,159
 Si te está gustando el viaje, dale me
 gusta, compártelo con alguien curioso y
 
 83
-00:05:58,696 --> 00:06:02,742
+00:04:14,169 --> 00:04:17,013
 suscríbete. Seguimos, porque
 ahora viene lo más extraño.
 
 84
-00:06:05,233 --> 00:06:08,609
+00:04:18,716 --> 00:04:21,021
 Así que elegimos el
 gigante. Tú caes, y una
 
 85
-00:06:08,609 --> 00:06:13,006
+00:04:21,031 --> 00:04:23,916
 amiga te observa desde una
 nave, a una distancia segura.
 
 86
-00:06:13,606 --> 00:06:18,710
+00:04:24,076 --> 00:04:28,286
 Los dos llevan relojes idénticos. Y
 aquí empieza lo verdaderamente extraño.
 
 87
-00:06:19,310 --> 00:06:25,516
+00:04:28,446 --> 00:04:32,686
 La gravedad frena el tiempo. Y no es una
 metáfora: ocurre también aquí, ahora mismo.
 
 88
-00:06:26,116 --> 00:06:31,244
+00:04:32,846 --> 00:04:36,381
 Los relojes de los satélites de navegación
 avanzan un poquito más rápido que los del
 
 89
-00:06:31,244 --> 00:06:36,006
+00:04:36,391 --> 00:04:40,336
 suelo. Si no lo corrigiéramos, el mapa
 de tu teléfono fallaría por kilómetros.
 
 90
-00:06:36,606 --> 00:06:40,473
+00:04:40,486 --> 00:04:43,596
 Cerca de un agujero negro, ese
 efecto se vuelve gigantesco.
 
 91
-00:06:41,073 --> 00:06:47,340
+00:04:43,746 --> 00:04:47,618
 Tu amiga ve que tu reloj va cada vez más
 lento. Tus movimientos también. Tu saludo
 
 92
-00:06:47,340 --> 00:06:50,244
+00:04:47,628 --> 00:04:50,256
 dura minutos, luego horas, luego años.
 
 93
-00:06:50,844 --> 00:06:55,915
+00:04:50,406 --> 00:04:54,216
 La luz que le llega de ti pierde energía,
 se vuelve roja, y se va apagando.
 
 94
-00:06:56,515 --> 00:07:02,501
+00:04:54,366 --> 00:04:59,006
 Para ella, nunca llegas a cruzar. Te
 desvaneces, casi congelado, justo en el borde.
 
 95
-00:07:03,101 --> 00:07:05,089
+00:04:59,166 --> 00:05:00,459
 ¿Y tú? Tú miras tu reloj, y
 
 96
-00:07:05,089 --> 00:07:09,432
+00:05:00,469 --> 00:05:03,296
 funciona perfectamente. Un
 segundo sigue siendo un segundo.
 
 97
-00:07:10,032 --> 00:07:16,079
+00:05:03,456 --> 00:05:07,621
 Los dos tienen razón. El tiempo no es un
 reloj universal que marca lo mismo para
 
 98
-00:07:16,079 --> 00:07:18,347
+00:05:07,631 --> 00:05:09,396
 todos. Cada uno lleva el suyo.
 
 99
-00:07:20,833 --> 00:07:25,650
+00:05:10,950 --> 00:05:14,340
 Entonces llega el gran momento.
 Cruzas el horizonte. ¿Y qué sientes?
 
 100
-00:07:26,250 --> 00:07:29,062
+00:05:14,500 --> 00:05:16,595
 Según la teoría de Einstein, nada. Ni un
 
 101
-00:07:29,062 --> 00:07:32,647
+00:05:16,605 --> 00:05:19,430
 golpe, ni un destello, ni
 un cartel de advertencia.
 
 102
-00:07:33,247 --> 00:07:37,710
+00:05:19,580 --> 00:05:22,650
 Para entenderlo, piensa en un
 río que corre hacia una cascada.
 
 103
-00:07:38,310 --> 00:07:40,774
+00:05:22,810 --> 00:05:24,950
 Lejos de la caída, el agua va lenta, y
 
 104
-00:07:40,774 --> 00:07:44,210
+00:05:24,960 --> 00:05:27,510
 un pez puede nadar contra
 la corriente sin problemas.
 
 105
-00:07:44,810 --> 00:07:50,113
+00:05:27,669 --> 00:05:30,967
 Pero el río se acelera. Y hay un punto
 donde el agua corre exactamente a la
 
 106
-00:07:50,113 --> 00:07:51,880
+00:05:30,977 --> 00:05:32,519
 velocidad máxima del pez.
 
 107
-00:07:52,480 --> 00:07:58,103
+00:05:32,669 --> 00:05:36,535
 En ese lugar no hay ninguna pared. El agua
 es la misma. El pez ni se entera. Pero
 
 108
-00:07:58,103 --> 00:08:02,129
+00:05:36,545 --> 00:05:39,329
 después de ese punto, por más
 que nade, la corriente gana.
 
 109
-00:08:02,729 --> 00:08:06,534
+00:05:39,479 --> 00:05:42,306
 En un agujero negro, el
 río es el propio espacio.
 
 110
-00:08:06,534 --> 00:08:09,640
+00:05:42,316 --> 00:05:44,459
 Y el pez más veloz que existe es la luz.
 
 111
-00:08:10,240 --> 00:08:15,315
+00:05:44,610 --> 00:05:48,605
 El horizonte es ese punto exacto: donde el
 espacio cae hacia adentro tan rápido como
 
 112
-00:08:15,315 --> 00:08:17,249
+00:05:48,615 --> 00:05:50,219
 la luz puede nadar hacia afuera.
 
 113
-00:08:19,733 --> 00:08:21,746
+00:05:51,783 --> 00:05:53,503
 Ya estás adentro. ¿Y ahora?
 
 114
-00:08:22,346 --> 00:08:27,594
+00:05:53,663 --> 00:05:57,593
 Aquí el espacio y el tiempo, en cierto
 modo, intercambian sus papeles.
 
 115
-00:08:28,194 --> 00:08:33,099
+00:05:57,743 --> 00:06:01,523
 Afuera puedes moverte hacia donde quieras,
 pero no puedes evitar que llegue mañana.
 
 116
-00:08:33,699 --> 00:08:36,764
+00:06:01,683 --> 00:06:03,938
 Adentro, el centro del
 agujero deja de ser un
 
 117
-00:08:36,764 --> 00:08:39,965
+00:06:03,948 --> 00:06:06,493
 lugar. Se convierte en
 un momento de tu futuro.
 
 118
-00:08:40,565 --> 00:08:43,831
+00:06:06,653 --> 00:06:08,809
 Por eso no puedes
 esquivarlo: está adelante en
 
 119
-00:08:43,831 --> 00:08:46,672
+00:06:08,819 --> 00:06:10,763
 el tiempo, igual que el lunes que viene.
 
 120
-00:08:47,272 --> 00:08:50,743
+00:06:10,913 --> 00:06:13,258
 En el agujero negro de
 nuestra galaxia, tardarías,
 
 121
-00:08:50,743 --> 00:08:53,867
+00:06:13,268 --> 00:06:15,673
 como mucho, alrededor
 de un minuto en llegar.
 
 122
-00:08:54,467 --> 00:08:59,636
+00:06:15,823 --> 00:06:19,070
 Y al final está la singularidad: el punto
 donde nuestras ecuaciones dicen que la
 
 123
-00:08:59,636 --> 00:09:01,445
+00:06:19,080 --> 00:06:20,443
 densidad se vuelve infinita.
 
 124
-00:09:02,045 --> 00:09:07,853
+00:06:20,593 --> 00:06:24,339
 Pero cuando a un físico le aparece un
 infinito, no suele pensar que descubrió algo
 
 125
-00:09:07,853 --> 00:09:11,535
+00:06:24,349 --> 00:06:26,993
 infinito. Piensa que a su
 teoría le falta una pieza.
 
 126
-00:09:12,135 --> 00:09:15,300
+00:06:27,153 --> 00:06:29,288
 La verdad es que no sabemos
 qué hay ahí. Nadie lo
 
 127
-00:09:15,300 --> 00:09:19,046
+00:06:29,298 --> 00:06:32,183
 sabe. Y ese es uno de los
 mayores misterios de la ciencia.
 
 128
-00:09:21,533 --> 00:09:23,030
+00:06:33,727 --> 00:06:34,886
 Repasemos el viaje.
 
 129
-00:09:23,630 --> 00:09:29,042
+00:06:35,046 --> 00:06:38,691
 Uno. Un agujero negro no es una aspiradora.
 Es un lugar del que salir costaría
 
 130
-00:09:29,042 --> 00:09:31,053
+00:06:38,701 --> 00:06:40,226
 viajar más rápido que la luz.
 
 131
-00:09:31,653 --> 00:09:37,099
+00:06:40,376 --> 00:06:44,503
 Dos. Si es pequeño, te estira como un
 espagueti antes de llegar. Si es enorme,
 
 132
-00:09:37,099 --> 00:09:40,101
+00:06:44,513 --> 00:06:46,576
 puedes cruzar la frontera
 sin darte cuenta.
 
 133
-00:09:40,701 --> 00:09:44,921
+00:06:46,726 --> 00:06:50,356
 Y tres. El tiempo no es igual para
 todos. Depende de dónde estés.
 
 134
-00:09:45,521 --> 00:09:51,367
+00:06:50,516 --> 00:06:54,391
 Lo más increíble es que esto no es ciencia
 ficción. En dos mil diecinueve, vimos por
 
 135
-00:09:51,367 --> 00:09:54,220
+00:06:54,401 --> 00:06:56,513
 primera vez la imagen de uno: una sombra,
 
 136
-00:09:54,220 --> 00:09:57,699
+00:06:56,523 --> 00:06:59,326
 rodeada de luz, tal como
 predecían las ecuaciones.
 
 137
-00:09:58,299 --> 00:10:03,940
+00:06:59,476 --> 00:07:03,604
 Quizás nunca viajemos a un agujero negro.
 Pero con lápiz, papel y curiosidad, ya
 
 138
-00:10:03,940 --> 00:10:06,055
+00:07:03,614 --> 00:07:04,976
 hemos llegado hasta su orilla.
 
 139
-00:10:06,655 --> 00:10:12,563
+00:07:05,136 --> 00:07:08,980
 Si te gustó el viaje, dale me gusta,
 compártelo y suscríbete. Y cuéntanos en los
 
 140
-00:10:12,563 --> 00:10:15,222
+00:07:08,990 --> 00:07:10,896
 comentarios: ¿te animarías a cruzar?
 
 141
-00:10:15,822 --> 00:10:20,989
+00:07:11,046 --> 00:07:14,451
 En el próximo episodio: ¿por qué el cielo
 de noche es negro, si está lleno de
 
 142
-00:10:20,989 --> 00:10:24,613
+00:07:14,461 --> 00:07:17,806
 estrellas? Hasta entonces.
 Y recuerda: ahora lo sabes.

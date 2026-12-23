@@ -98,6 +98,15 @@ ESCENAS=[
 "Solo doce personas caminaron por allí. Todas en la cara que vemos. Nadie, nunca, ha pisado la otra.",
 "Tal vez la primera persona que lo haga ya nació. Y tal vez, ahora mismo, está mirando este video.",
 ]),
+("ilusion","El truco de la Luna gigante","Luna enorme en el horizonte y pequeña arriba; pulgar que la tapa; círculos de una ilusión óptica.",[
+"Antes de terminar, un truco para tu próxima Luna llena. ¿Viste que al salir, pegada al horizonte, parece gigantesca?",
+"Y unas horas después, allá arriba, se ve chiquita. ¿Se alejó? ¿Se encogió? Nada de eso.",
+"Estira el brazo y tápala con el dedo meñique. Hazlo cuando sale, y repítelo a medianoche. Mide exactamente lo mismo.",
+"El truco está en tu cabeza. Abajo, tu cerebro la compara con casas y árboles. Arriba, no tiene con qué compararla.",
+"Es como estos dos círculos. El de la izquierda parece más grande, ¿verdad? Son idénticos.",
+"La gente discute esto desde la antigua Grecia, y los científicos todavía no se ponen de acuerdo en todos los detalles.",
+"¿Quieres romper el hechizo? Mírala boca abajo, entre tus piernas. Para mucha gente, la Luna gigante se desinfla. Eso sí: que no te vean los vecinos.",
+]),
 ("cierre","Lo que nos llevamos","Resumen en tres ideas y tarjeta final.",[
 "Hagamos un repaso.",
 "Uno. La Luna sí gira. Tarda lo mismo en girar sobre sí misma que en dar una vuelta a la Tierra.",

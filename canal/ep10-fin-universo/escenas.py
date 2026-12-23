@@ -207,3 +207,19 @@ def vacio(m,t,q):
         k=R(4,.35,5,.95);m.cielo(120+t*.4,8,.6,.8);r=np.random.default_rng(8);[galaxia(m,x*1920,y*1080,40+80*z,.3+.6*z,z*6,t*.05) for x,y,z in r.random((9,3))];c=m.lienzo(.6);R_=30+1000*k;p=pin(BL);p.setShader(skia.GradientShader.MakeRadial(skia.Point(420,760),R_,[col((90,20,120),.95),col((150,50,190),.9),col((230,150,255),.95)],[0,.8,1]));c.drawCircle(420,760,R_,p) if t>q(4,.3) else None;circ(c,420,760,R_,BL,1 if t>q(4,.3) else 0,5,24);[poli(c,[(420+R_*.9*j/14*math.cos(z+.5*math.sin(t+j*.4)),760+R_*.9*j/14*math.sin(z+.5*math.sin(t+j*.4))) for j in range(15)],(255,170,240),.25,3) for z in np.linspace(0,6.28,13)] if t>q(4,.3) else None;rot(c,"otras reglas adentro",560,820,A(4,.75,5),50,BL);rot(c,"llegaría junto con la luz del aviso",1180,180,A(5,.25),54,CO)
     else:
         paisaje(m,t,monte=.7,estrellas=1);c=m.lienzo(.5);persona(c,960,1010,1.4,CI,brazo=0);b=A(6,.3);texto(c,"10",890,470,170,AM,b,"ExtraBold");texto(c,"100",1090,390,86,AM,b,"ExtraBold");rot(c,"años, o incluso más",960,590,b,52);rot(c,"puedes dormir tranquilo",960,200,A(6,.12,6,.3),60,VE)
+# --- escena extra
+def fogata10(m,t,q):
+    A,R=fases(t,q);t2=q(2)-.3;t3=q(3)-.3;t5=q(5)-.3
+    def estacion(c,x,y,e,a=1.):c.save();c.translate(x,y);c.rotate(t*8);c.scale(e,e);circ(c,0,0,80,GR,a,16);[linea(c,0,0,80*math.cos(z),80*math.sin(z),GR,a,8) for z in np.linspace(0,2*PI,7)[:-1]];bola(c,0,0,26,BL,a);[circ(c,80*math.cos(z),80*math.sin(z),6,AM,a,glow=12) for z in np.linspace(0,2*PI,13)[:-1]];c.restore()
+    if t<t2:
+        c=espacio(m,t,60,k=lerp(.8,.12,R(0,.1,0,.8)));estacion(c,960,480,1.7);rot(c,"¿podría alguien sobrevivir?",960,890,A(0,.5,1),60,CI);rot(c,"quizás sí",960,890,A(1,.55),84,VE,"ExtraBold")
+    elif t<t3:
+        m.cielo(100+t*.3,8,.6,.15);m.esfera(1180,500,230,1,T=t*.6,luz=.75);c=m.lienzo(.6);circ(c,1180,500,232,(255,40,20),.5,glow=60);estacion(c,560+20*math.sin(t*.4),520,1.2);dato(c,"billones de años","una enana roja",960,900,A(2,.5),80,CO)
+    elif t<t5:
+        m.bh(26,9,30+t*.7,t,fov=.42,skyk=.12,disco=.35+.65*R(3,.4,3,.8));c=m.lienzo(.7)
+        for i,(x,y) in enumerate(((330,330),(1600,360),(420,850),(1530,820),(960,960))):estacion(c,x,y+10*math.sin(t+i),.7,A(3,.5) if i<2 else A(4,.1))
+        flujo(c,[(330,330),(620,420),(820,520)],t,6,.5,CI,A(3,.45,4),9,9);rot(c,"la última fogata",960,140,A(4,.05),72,AM,"ExtraBold")
+    else:
+        c=espacio(m,t,60,k=.10);k=R(5,.05,5,.8)
+        if t<q(6)-.3:reloj(c,960,470,210,(t-t5)*(12*(1-k)+.6),CI,1);rot(c,"dormir siglos para vivir un día",960,880,A(5,.4),58,CI)
+        else:fogata(c,900,860,1.1,t,1,1);persona(c,1180,880,1.7,CI,brazo=.25);resplandor(c,960,760,560,(255,150,60),.4);texto(c,"?",1290,560+10*math.sin(t*2),130,AM,A(6,.65),"ExtraBold")

@@ -234,3 +234,22 @@ def huellas(m,t,q):
         m.cielo(90+t*.4,8,.6,.8);m.esfera(300,640,190,0,rot=.5+t*.02,T=t,L=(-.3,.4,.8));luna(m,1600,380,120);c=m.lienzo(.8);u=((t-q(2))/2.6)%1;v=1-abs(2*u-1);x0,y0,x1,y1=420,520,1500,420;linea(c,x0,y0,x1,y1,(110,255,150),.22,4);X,Y=lerp(x0,x1,v),lerp(y0,y1,v);d=1 if u<.5 else -1;linea(c,X,Y,X-d*120,Y+d*11,(110,255,150),1,9,16);circ(c,x1,y1,12,CI,1,glow=16);circ(c,x0,y0,12,AM,1,glow=16);dato(c,f"{2.6*u:.1f} s".replace(".",","),"ida y vuelta de la luz",960,740,A(2,.2,3,.1),110,VE);rot(c,"distancia medida casi al milímetro",960,900,A(3,.15),56,CI)
     else:
         paisaje(m,t,monte=.7,estrellas=.9);luna(m,960,330,200);c=m.lienzo(.5);persona(c,960,1010,1.15,AM,brazo=R(6,.3,6,.5));rot(c,"tal vez seas tú",960,690,A(6,.7),80,AM,"ExtraBold")
+# --- escena extra
+def ilusion(m,t,q):
+    A,R=fases(t,q);t3=q(3)-.3;t4=q(4)-.3;t5=q(5)-.3
+    if t<t4:
+        k=R(1,.05,1,.35) if t<q(2)-.3 else (R(2,.55,2,.75) if t<t3 else (0 if t<q(3,.62) else 1));e=1-.5*(1-0)*0;up=k
+        X,Y=lerp(1180,1180,up),lerp(700,250,up);Rm=(150-85*k) if t<q(2)-.3 else 92
+        paisaje(m,t,monte=.35,estrellas=1);m.esfera(X,Y,Rm,3,L=(-.1,.1,1),luz=1.3);c=m.lienzo(.6);relleno(c,ruta([(0,860),(700,820,1300,850),(1700,870,1920,840),(1920,1090),(0,1090)]),(20,34,40),(8,12,20),1,820,1080)
+        [casa(c,x,866,.5) for x in(760,1480)];[arbol(c,x,866,.55) for x in(920,1390,1600)];d=A(2,.1,3)
+        if d>0:c.save();c.translate(X,Y-10);relleno(c,ruta([(-60,500),(-58,20),(-58,-70,0,-72),(58,-70,58,20),(60,500)]),(232,182,146),(196,140,108),.93*d,-70,500);relleno(c,ruta([(-34,10),(-36,-50,0,-54),(36,-50,34,10),(0,30,-34,10)]),(250,214,190),None,d);c.restore();rot(c,"mide lo mismo",480,330,A(2,.75),66,AM)
+        rot(c,"¿gigante?",480,330,A(0,.6,1),66,AM);rot(c,"¿chiquita?",480,330,A(1,.2,2),66,CI);rot(c,"comparada con casas",480,330,A(3,.25,3,.58),54,AM);rot(c,"sin nada al lado",480,330,A(3,.64),54,CI)
+    elif t<t5:
+        c=fondo(m,t,(40,50,90));k=A(4,.65)
+        for x,r,n,d in((560,46,8,150),(1360,130,6,290)):[circ(c,x+d*math.cos(i*2*PI/n),500+d*math.sin(i*2*PI/n),r,(120,140,190),1-.75*k) for i in range(n)];bola(c,x,500,84,AM,1,10)
+        [linea(c,480,y,1520,y,BL,.8*k,4) for y in(416,584)];rot(c,"idénticos",960,980,k,72,AM,"ExtraBold")
+    else:
+        s=t>=q(6)-.3;paisaje(m,t,monte=.4,estrellas=1);k=1-.42*R(6,.35,6,.6) if s else 1;m.esfera(1240,560,150*k,3,L=(-.1,.1,1),luz=1.3);c=m.lienzo(.6)
+        if not s:[cientifico(c,380+i*250,1000,1.6,t+i,co,p,1,.3+.3*math.sin(t*2+i*2),False,True) for i,(co,p) in enumerate((((236,230,214),(200,200,200)),((90,130,220),(80,50,30))))];rot(c,"2.000 años de discusión",960,170,A(5,.2),60,CI)
+        else:
+            x,y=560,1000;[poli(c,[(x+d*20,y-190),(x+d*78,y-90),(x+d*84,y)],(40,50,90),1,40) for d in(-1,1)];caja(c,x-62,y-262,124,100,46,(40,50,90));[linea(c,x+d*44,y-180,x+d*30,y-60,CI,1,26) for d in(-1,1)];bola(c,x,y-104,42,(232,182,146));p=skia.Path();p.addArc(skia.Rect.MakeLTRB(x-44,y-146,x+44,y-60),0,180);c.drawPath(p,pin((60,40,30)));[circ(c,x+d*15,y-112,5,(30,20,20)) for d in(-1,1)];rot(c,"boca abajo, se desinfla",960,170,A(6,.3),58,AM)

@@ -86,6 +86,15 @@ ESCENAS=[
 "¿Lo veríamos venir? No. Llegaría junto con la luz del aviso.",
 "¿Y es para preocuparse? Para nada. Los cálculos dicen que habría que esperar un tiempo muchísimo más largo que la edad del universo. Muchísimo más. Hay mil cosas por las que perder el sueño, y esta no es una de ellas.",
 ]),
+("fogata10","La última fogata","Civilización lejana alrededor de una enana roja; agujero negro como fuente de energía; mensaje final.",[
+"Supongamos que gana el gran frío. ¿Podría alguien sobrevivir en un universo casi apagado?",
+"Los físicos se han divertido mucho con esta pregunta. Y la respuesta es: quizás sí, por muchísimo tiempo.",
+"Primero habría que mudarse junto a una enana roja. Son estrellas pequeñas y tacañas, que gastan tan poco que brillan durante billones de años.",
+"Y cuando se apague la última, quedan los agujeros negros. Si les arrojas cosas de la manera correcta, devuelven muchísima energía.",
+"Sería la última fogata del universo. Una civilización entera, calentándose las manos alrededor de la oscuridad.",
+"¿Y después? Pensar cada vez más lento, gastar cada vez menos, dormir siglos para vivir un día. Hay un físico que hizo las cuentas en serio.",
+"Me gusta esa imagen. En el lugar más frío que se pueda imaginar, alguien, todavía, haciéndose preguntas.",
+]),
 ("hoy","¿Y qué sabemos hoy?","Telescopio mapea millones de galaxias; tres caminos con signos de pregunta; persona mirando el cielo.",[
 "Entonces, ¿cuál va a ser? Lo más honesto es decir que todavía no lo sabemos.",
 "Hace muy poco, un gran proyecto que hizo un mapa de millones de galaxias encontró una pista: tal vez la energía oscura se esté debilitando.",

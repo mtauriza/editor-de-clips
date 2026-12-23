@@ -98,6 +98,16 @@ ESCENAS = [
  "Pero cuando a un físico le aparece un infinito, no suele pensar que descubrió algo infinito. Piensa que a su teoría le falta una pieza.",
  "La verdad es que no sabemos qué hay ahí. Nadie lo sabe. Y ese es uno de los mayores misterios de la ciencia.",
 ]),
+("prueba","La foto imposible","Estrellas que orbitan un punto vacío; planeta convertido en telescopio; la foto naranja de 2019.",[
+"Un momento. Si no dejan salir la luz, ¿cómo sabemos que existen? ¿No será todo un invento?",
+"La primera pista fue ver bailar a las estrellas. En el centro de nuestra galaxia, varias giran a toda velocidad alrededor de un punto donde no hay nada.",
+"Una de ellas da la vuelta cada dieciséis años. Los astrónomos la siguieron una vuelta completa, noche tras noche. Eso vale un premio Nobel.",
+"Pero faltaba la foto. Y hacía falta un telescopio tan grande como la Tierra.",
+"¿La solución? Usar ocho observatorios en distintos países, todos mirando al mismo tiempo, como si fueran uno solo.",
+"Con esa vista, podrías leer un diario en Nueva York, desde un café de París.",
+"En dos mil diecinueve, el mundo la vio por primera vez: un anillo naranja, borroso, con un hueco negro en el medio.",
+"Parecía una rosquilla desenfocada. Y era la sombra de un monstruo de seis mil quinientos millones de soles.",
+]),
 ("cierre", "Lo que nos llevamos", "Vuelta al agujero negro, resumen en tres ideas y tarjeta final.", [
  "Repasemos el viaje.",
  "Uno. Un agujero negro no es una aspiradora. Es un lugar del que salir costaría viajar más rápido que la luz.",

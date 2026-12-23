@@ -73,6 +73,15 @@ ESCENAS=[
 "Al llegar a la costa se frena, y toda esa agua se amontona en una ola enorme.",
 "Y los temblores no son algo excepcional: en el mundo hay cientos de temblores pequeños cada día. La mayoría, ni los sentimos.",
 ]),
+("monta","Lo que construyen los terremotos","India choca con Asia y levanta el Himalaya; fósiles marinos en la cima; auto que se arruga.",[
+"Pero los terremotos no solo destruyen. También construyen, y a lo grande. Mira el Himalaya.",
+"Hace unos cincuenta millones de años, India, que venía viajando sola por el océano, chocó contra Asia. Y sigue empujando.",
+"Es como un choque de autos en cámara lentísima: el metal se arruga, y se levanta. Esa chapa arrugada son las montañas más altas del mundo.",
+"¿La prueba? En la cima del Everest hay restos de animales marinos. Esa roca fue, alguna vez, el fondo de un mar.",
+"Cada gran terremoto es un pasito más. En Nepal, en dos mil quince, una zona cercana a la capital subió alrededor de un metro, en menos de un minuto.",
+"Y las montañas frenan las nubes, guardan la nieve y alimentan los ríos de los que beben millones de personas.",
+"La misma fuerza que nos asusta es la que le da forma al mundo. Sin ella, la lluvia y el viento habrían dejado el planeta plano hace mucho tiempo.",
+]),
 ("edificio","El secreto de los edificios que bailan","Edificio rígido y edificio flexible sobre una mesa que tiembla; péndulo gigante en una torre; columpio y resonancia.",[
 "Entonces, ¿por qué en un mismo barrio un edificio se cae, y el de al lado queda en pie?",
 "Piensa en un columpio. Si empujas en el momento justo, con muy poca fuerza llega altísimo. No hace falta ser fuerte, hace falta acertar el ritmo.",

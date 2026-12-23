@@ -137,3 +137,7 @@ def cta_rapido():pass
 def playa(c,t=0.,y=930,oc=0.,a=1.):
     """Orilla de arena en primer plano, para apoyar personajes frente al mar."""
     A=tuple(lerp(u,v,oc) for u,v in zip((232,206,150),(96,62,84)));B=tuple(lerp(u,v,oc) for u,v in zip((176,142,96),(40,24,48)));q=ruta([(0,y+30),(480,y-26+5*math.sin(t*.9),960,y+4),(1440,y+34+5*math.sin(t*.9+1),1920,y-10),(1920,1090),(0,1090)]);c.drawPath(q,pin(BL,.55*a,14));relleno(c,q,A,B,a,y-20,1090)
+def resplandor(c,x,y,R,co,a=1.):
+    """Luz difusa sin borde."""
+    if a<=.004:return
+    p=pin(BL);p.setShader(skia.GradientShader.MakeRadial(skia.Point(x,y),R,[col(co,a),col(co,a*.35),col(co,0)],[0,.45,1]));c.drawCircle(x,y,R,p)

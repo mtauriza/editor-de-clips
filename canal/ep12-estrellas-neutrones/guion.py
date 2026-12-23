@@ -66,6 +66,15 @@ Eran estrellas de neutrones. Lanzan un chorro de ondas por sus polos, y al girar
 Cada vez que nos apunta, recibimos un pulso. Por eso se llaman púlsares.
 El premio Nobel por ese hallazgo se lo dieron a su director. Ella no fue incluida. Hoy casi todo el mundo recuerda quién miró el papel.
 """)),
+("mapa12","Un mapa para extraterrestres","Placa con líneas de 14 púlsares; planetas alrededor de un púlsar; nave que se orienta por faros.",[
+"Con el tiempo, aprendimos a usarlos. Porque un faro sirve para eso: para saber dónde estás.",
+"En los años setenta lanzamos sondas que iban a salir del sistema solar. Y alguien preguntó: ¿y si un día las encuentran?",
+"Así que les pusimos una dirección. Un dibujo con catorce púlsares, y a qué ritmo late cada uno. Cualquiera que sepa contar pulsos podría encontrar nuestra casa.",
+"Es como decirle a un amigo: vivo entre el semáforo que parpadea y la panadería.",
+"Hay más. Alrededor de un púlsar se confirmaron, en mil novecientos noventa y dos, los primeros planetas fuera del sistema solar.",
+"Mundos girando alrededor de una estrella muerta, bañados en radiación. Nadie se lo esperaba.",
+"Y ahora estamos probando naves que se orientan solas mirando púlsares, igual que los marinos con los faros. Un GPS para toda la galaxia.",
+]),
 ("dentro","Un viaje al interior","Corte de la estrella: corteza, pasta nuclear, superfluido y núcleo desconocido.",F("""
 ¿Y si pudiéramos cortarla por la mitad? Por fuera hay una corteza dura, miles de millones de veces más resistente que el acero.
 Un poco más abajo, la materia adopta formas muy raras. Los científicos las llaman pasta nuclear. En serio: espaguetis, lasañas y ñoquis.

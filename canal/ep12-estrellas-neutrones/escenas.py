@@ -246,3 +246,26 @@ def oro(m,t,q):
 def cierre(m,t,q):c=espacio(m,t,120,k=.9);nstar(c,1430,430,150,t,1,.8,24,1.5);cierre_comun(c,t,q,G.IDEAS,G.PROX)
 def mini(m):
     c=espacio(m,3,120,k=.5,bloom=.8);cucharita(c,1190,400,2.0,1,1,1);montana(c,1400,1040,1.35);return c
+# --- escena extra
+def mapa12(m,t,q):
+    A,R=fases(t,q);t1=q(1)-.3;t3=q(3)-.3;t4=q(4)-.3;t6=q(6)-.3
+    if t<t1:c=espacio(m,t,120,k=.8);nstar(c,1150,420,90,t,1,1,50,1.6);nave(c,480,680+10*math.sin(t),1.2,1,t);rot(c,"un faro dice dónde estás",960,960,A(0,.5),58,AM)
+    elif t<t3:
+        k=R(1,.1,1,.9);c=espacio(m,t,120,k=.7)
+        if t<q(2)-.3:nave(c,lerp(300,1100,k),lerp(700,460,k),1.8,1,t);rot(c,"¿y si alguien las encuentra?",960,930,A(1,.6),58,CI)
+        else:
+            caja(c,300,150,1320,740,30,(226,184,96),(160,116,50));r=np.random.default_rng(12);x,y=900,520
+            for i in range(14):
+                z=i*2*PI/14+.2*r.random();L=230+240*r.random();k=R(2,.15+i*.03,2,.25+i*.03);X,Y=x+L*1.25*math.cos(z)*k,y+L*.68*math.sin(z)*k;linea(c,x,y,X,Y,(70,44,14),1 if k>0 else 0,6);n=3+i%4
+                [linea(c,x+(X-x)*u-9*math.sin(z),y+(Y-y)*u+9*math.cos(z),x+(X-x)*u+9*math.sin(z),y+(Y-y)*u-9*math.cos(z),(70,44,14),k if k>.95 else 0,5) for u in np.linspace(.6,.92,n)];circ(c,X,Y,9+5*math.sin(t*(3+i%5)*1.5),(255,250,220),k if k>.95 else 0,glow=16)
+            circ(c,x,y,15,CO,1,glow=20);rot(c,"14 púlsares",1420,230,A(2,.25),50,AM);rot(c,"nuestra casa",900,960,A(2,.8),58,CO)
+    elif t<t4:
+        c=fondo(m,t,(90,70,110),(24,18,40),60,AM);ciudad_(c,960,t,.7,1,3,0,1920,.8);caja(c,-10,950,1940,140,0,(70,72,90),(40,40,54));caja(c,440,560,24,400,6,GR);caja(c,390,330,124,250,24,(40,44,60));on=(t*1.6)%1<.5;[circ(c,452,375+i*78,30,co,1 if (on and i==1) else .2,glow=26 if (on and i==1) else 0) for i,co in enumerate((CO,AM,VE))];caja(c,1290,540,440,420,12,(214,150,96),(150,90,60));caja(c,1270,540,480,76,10,CO);texto(c,"PANADERÍA",1510,594,48,BL,1,"ExtraBold");caja(c,1330,660,220,160,8,(255,230,160));caja(c,1590,680,100,280,8,(110,64,40));casa(c,900,960,1.2);flecha(c,900,470,900,610,AM,A(3,.35),14);rot(c,"aquí",900,420,A(3,.35),64,AM)
+    elif t<t6:
+        c=espacio(m,t,120,k=.8);nstar(c,960,500,46,t,1,.8,50,4)
+        for i,(d,v,r_,co) in enumerate(((250,1.2,16,GR),(420,.7,30,(200,140,110)),(600,.5,28,(120,150,190)))):c.drawOval(skia.Rect.MakeLTRB(960-d,500-d*.38,960+d,500+d*.38),pin(BL,.25,3));bola(c,960+d*math.cos(t*v+i*2),500+d*.38*math.sin(t*v+i*2),r_,co,A(4,.2))
+        dato(c,"1992","los primeros planetas lejanos",960,900,A(4,.15,5),92,AM);rot(c,"mundos de una estrella muerta",960,940,A(5,.1),58,CO)
+    else:
+        c=espacio(m,t,120,k=.7);x,y=960+60*math.sin(t*.4),620
+        for i,(X,Y) in enumerate(((330,260),(1580,240),(1500,900),(360,860))):f=.5+.5*math.cos(t*(4+i*1.3));circ(c,X,Y,24+10*f,AZN,.5+.5*f,glow=40);linea(c,X,Y,x,y,CI,A(6,.1+.05*i)*(.3+.6*f),5,6)
+        nave(c,x,y,1.4,1,t);rot(c,"GPS para la galaxia",960,150,A(6,.6),70,AM,"ExtraBold")

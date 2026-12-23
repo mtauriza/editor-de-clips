@@ -230,3 +230,28 @@ def franklin(m,t,q):
         texto(c,"N",0,0)
         for i in range(19):x=70+i*98;h=(50+190*g)*(.8+.3*math.sin(i*2.3));linea(c,x,1080,x+8*math.sin(t*1.5+i),1050-h,(70,170,90),1,9);[forma(c,[(x,1050-h*w),(x+s*56*g+s*10,1020-h*w),(x+s*20,1056-h*w)],(110,210,110),(50,130,70)) for s,w in((-1,.45),(1,.65),(-1,.85))];circ(c,x+8*math.sin(t*1.5+i),1046-h,14*g,(255,220,110),g)
         rot(c,"el nitrógeno del aire baja con la lluvia",960,140,A(5,.35,6),54,(150,190,255));rot(c,"crecen gracias a las tormentas",960,140,A(6,.35),64,VE,"ExtraBold")
+# --- escena extra
+def huella(m,t,q):
+    A,R=fases(t,q);t3=q(3)-.3;t4=q(4)-.3;t6=q(6)-.3
+    if t<t3:
+        g=q(1,.12);f=fl(t,g);c=fondo(m,t,(40,46,86),(12,14,34),40);caja(c,-10,560,1940,540,0,(226,190,130),(130,96,70));r=np.random.default_rng(4);[circ(c,1920*r.random(),570+500*r.random(),2.5,(150,110,70),.6) for i in range(260)]
+        if t>g:rayo(c,960,-10,960,565,8,5,max(0,f)**.6)
+        k=sm(t,g,g+.5);ca=lerp(1,0,R(1,.3,1,.6));u=R(2,.0,2,.4);c.save();c.translate(0,-260*u);co=tuple(lerp(a,b,ca) for a,b in zip((206,214,190),(255,170,70)))
+        for P,w in(([(960,565),(940,650),(985,740),(950,830),(975,930)],44),([(985,740),(1070,800),(1090,880)],26),([(950,830),(870,880)],22)):poli(c,P,co,k,w,30*ca);poli(c,[(x-w*.18,y) for x,y in P],BL,.5*k,w*.2)
+        c.restore();velo(c,.6*f,BL) if t>g else None;rot(c,"arena derretida",1420,760,A(1,.35,1,.7),52,AM);rot(c,"fulgurita",1420,480,A(1,.78),84,CI,"ExtraBold");rot(c,"un rayo congelado",1420,600,A(2,.1),50,BL)
+    elif t<t4:
+        g=q(3,.62);u=max(0,t-g);f=fl(t,g);paisaje(m,t,tormenta=1,fla=f*.8);c=m.lienzo(.5);arbol(c,960,1000,2.0) if u<.02 else None
+        if u<=.02:pass
+        else:
+            relleno(c,ruta([(910,1000),(930,800),(900,700),(960,760),(985,660),(1000,780),(1040,720),(1010,1000)]),(150,100,64),(80,50,36),1,660,1000);r=np.random.default_rng(3)
+            for i in range(60):z=-PI*r.random();v=300+700*r.random();x=960+v*math.cos(z)*min(u,1.6);y=820+v*math.sin(z)*u+420*u*u;c.save();c.translate(x,y);c.rotate(u*400*r.random());caja(c,-22,-5,44,10,3,(176,120,76));c.restore()
+            [circ(c,960+(r.random()-.5)*360*min(1,u*1.5),760-260*r.random()*min(1.5,u),60*r.random()+30,BL,.35*math.exp(-u*.5),glow=20) for i in range(24)];velo(c,max(0,.9-u*4),BL)
+        rayo(c,1000,-10,965,700,8,9,f**.6) if t>g else None;rot(c,"el agua hierve de golpe",960,200,A(3,.2,3,.6),56,CI);rot(c,"revienta desde adentro",960,200,A(3,.66),60,CO)
+    elif t<t6:
+        g=q(4,.12);g2=q(5,.2);f=max(fl(t,g),fl(t,g2));paisaje(m,t,tormenta=1,fla=f*.7,monte=0,hor=-.4);c=m.lienzo(.5);y=520+14*math.sin(t*1.4);avion(c,960,y,1.5,0,1,t,BL)
+        for g0,sd in((g,3),(g2,8)):
+            h=fl(t,g0)
+            if t>g0:rayo(c,1560,-20,1300,y-20,7,sd,h**.6);rayo(c,620,y+10,420,1090,7,sd+1,h**.6)
+        flujo(c,[(1300,y-30),(1100,y-90),(850,y-86),(620,y+6)],t,7,.7,CI,A(5,.1),11,9);velo(c,.4*f,BL);dato(c,"1 vez al año","le toca a cada avión",960,170,A(4,.5,5),84,AM);rot(c,"la corriente va por fuera",960,170,A(5,.25),58,CI)
+    else:
+        g=q(6,.1);f=fl(t,g);paisaje(m,t,tormenta=1,fla=f*.7);c=m.lienzo(.5);auto(c,960,960,1.7);rayo(c,1000,-10,960,650,7,6,f**.6) if t>g else None;flujo(c,[(960,650),(1190,760),(1260,960)],t,5,.8,CI,A(6,.1),10,8);flujo(c,[(960,650),(730,760),(660,960)],t,5,.8,CI,A(6,.1),10,8);rot(c,"no son las ruedas: es el metal",960,230,A(6,.5),60,AM)

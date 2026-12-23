@@ -99,6 +99,15 @@ ESCENAS=[
 "Y el aire también empuja. Un globo aerostático flota en el aire igual que un barco en el agua.",
 "Porque el aire caliente de adentro pesa menos que el aire frío que aparta.",
 ]),
+("ludion","Un submarino en una botella","Botella de plástico con un tubito que sube y baja al apretar; comparación con submarino.",[
+"Y para cerrar, el experimento que más me gusta. Vas a construir un submarino con una botella de plástico.",
+"Necesitas la tapa de un bolígrafo, y una bolita de plastilina en la punta, para que flote apenas, de pie. Debe quedarle una burbuja de aire adentro.",
+"Llena la botella con agua hasta arriba, mete la tapita y cierra bien. Ahora, aprieta la botella con la mano.",
+"¡Baja! Sueltas, y vuelve a subir. Parece magia, pero ya sabes la respuesta.",
+"Al apretar, el agua empuja y achica la burbuja. Entra un poquito de agua, la tapita pesa más, y se hunde.",
+"Al soltar, la burbuja se estira, echa el agua, y todo vuelve a flotar.",
+"Es exactamente lo que hace un submarino de verdad. Y a este truco, que tiene más de tres siglos, lo puedes hacer hoy en tu mesa.",
+]),
 ("cierre","Lo que nos llevamos","Resumen en tres ideas y tarjeta final.",[
 "Hagamos un repaso.",
 "Uno. El agua empuja hacia arriba todo lo que se mete en ella.",

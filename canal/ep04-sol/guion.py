@@ -76,6 +76,15 @@ ESCENAS=[
 "En mil ochocientos cincuenta y nueve llegó una tan fuerte que se vieron auroras en el Caribe, y algunos telégrafos funcionaron sin batería, solo con la electricidad de la tormenta.",
 "Hoy, una tormenta así podría afectar satélites y redes eléctricas. Por eso vigilamos al Sol día y noche.",
 ]),
+("campana","El Sol suena como una campana","Superficie del Sol que late; ondas que rebotan en su interior; médico con ecografía; mancha del otro lado.",[
+"Y hay algo más, casi secreto: el Sol canta.",
+"Toda esa sopa hirviendo golpea la superficie, y la hace vibrar. Sube y baja, cada cinco minutos, como el parche de un tambor.",
+"Nosotros no podemos oírlo. En el espacio no hay aire que lleve el sonido, y además es demasiado grave para un oído humano.",
+"Pero los telescopios ven cómo late la superficie. Y con eso, los científicos hacen algo genial: una ecografía del Sol.",
+"Es como cuando golpeas una sandía para saber si está madura. Según cómo suena, adivinas lo que hay adentro.",
+"Así descubrimos cómo gira por dentro, y a qué profundidad empieza a hervir.",
+"Incluso podemos detectar manchas que están del otro lado, antes de que la rotación nos las muestre. Escuchamos, literalmente, a través de una estrella.",
+]),
 ("final","¿Y cuándo se termina?","Línea de vida del Sol: crece a gigante roja, engulle planetas y deja una enana blanca.",[
 "Entonces, ¿la pelea dura para siempre? No. El combustible del centro se va a terminar.",
 "Pero tranquilo: le quedan unos cinco mil millones de años. El Sol está justo en la mitad de su vida.",

@@ -3,6 +3,7 @@ import math,numpy as np,skia
 from motor import W,H
 from dibujo import *
 from comunes import *
+from piezas import *
 import guion as G
 pi=math.pi
 def fmt(v):return f"{v:,.0f}".replace(",",".")
@@ -316,3 +317,23 @@ def cierre(m,t,q):
     cierre_comun(c,t,q,G.IDEAS,G.PROX);velo(c,max(sm(t,e0,e0+.6)*(t<e1),1-sm(t,e1-.1,e1+.7) if t>=e1-.1 else 0),(0,0,0))
 def mini(m):
     m.bh(19,9,20,6.,fov=.36,off=(.36,.0),brillo=.7);c=m.lienzo(.6,1.1);astronauta(c,1090,860,1.05,1.5,24);return c
+# --- escena extra
+def prueba(m,t,q):
+    A,R=fases(t,q);t1=q(1)-.3;t3=q(3)-.3;t6=q(6)-.3
+    if t<t1:c=espacio(m,t,60,k=.7);circ(c,960,500,170,(0,0,0));circ(c,960,500,172,GR,.5,4,8,(12,14));texto(c,"?",960,570,200,AM,A(0,.3),"ExtraBold");return
+    if t<t3:
+        c=espacio(m,t,80,k=.5);circ(c,960,520,10,(0,0,0));circ(c,960,520,30+6*math.sin(t*3),CO,A(1,.6),4,10,(8,8))
+        for i,(a,e,g,v,co) in enumerate(((430,.86,20,1.0,CI),(330,.6,100,1.6,AM),(260,.7,200,2.1,(255,170,140)),(480,.5,300,.7,BL))):
+            M=t*v+i;E=M
+            for _ in range(6):E=E-(E-e*math.sin(E)-M)/(1-e*math.cos(E))
+            f=lambda E:(960+a*(math.cos(E)-e)*math.cos(math.radians(g))-a*math.sqrt(1-e*e)*math.sin(E)*math.sin(math.radians(g)),520+(a*(math.cos(E)-e)*math.sin(math.radians(g))+a*math.sqrt(1-e*e)*math.sin(E)*math.cos(math.radians(g)))*.8)
+            k=1 if i==0 or t<q(2)-.3 else .3;poli(c,[f(z) for z in np.linspace(0,2*PI,70)],co,.35*k,3);bola(c,*f(E),14,co,k,22)
+        dato(c,"16 años","una vuelta completa",1560,840,A(2,.05),84,CI);rot(c,"giran alrededor de... nada",960,980,A(1,.6,2),56,AM);return
+    if t<t6:
+        m.cielo(100+t*.4,8,.6,.6);m.esfera(760,520,330,0,rot=t*.03+1.2,T=t,L=(-.2,.3,.95));c=m.lienzo(.5);P=[(760+330*x,520+330*y) for x,y in((-.62,-.45),(-.35,-.72),(-.72,.02),(-.2,.55),(.1,.8),(.35,-.55),(.62,-.2),(-.5,.35))]
+        for i,(x,y) in enumerate(P):
+            a=A(4,.05+i*.05);bola(c,x,y,13,AM,a,24);linea(c,x,y,1500,300,AM,.35*a,3)
+        circ(c,760,520,350,CI,A(3,.5),6,14,(20,16));circ(c,1500,300,34,(0,0,0),1);circ(c,1500,300,38,(255,170,80),1,9,16);rot(c,"un telescopio como la Tierra",760,980,A(3,.4,5),54,CI);panel(c,1230,520,540,300,A(5,.0));texto(c,"Nueva York → París",1500,620,42,BL,A(5,.0),"Bold");texto(c,"leer un diario",1500,710,60,AM,A(5,.2),"ExtraBold");return
+    c=espacio(m,t,60,k=.35);k=R(6,.2,6,.7)
+    for i in range(46):z=i*PI/23+.05*math.sin(t);w=.55+.45*math.sin(z-.2);circ(c,960+190*math.cos(z),500+190*math.sin(z),66,(255,int(110+90*w),int(30+50*w)),.10+.24*w*k,glow=46)
+    circ(c,960,500,112,(6,3,2),.92*k,glow=26);dato(c,"2019","",330,250,A(6,.05),110,AM);rot(c,"6.500 millones de soles",960,950,A(7,.45),64,AM,"ExtraBold")

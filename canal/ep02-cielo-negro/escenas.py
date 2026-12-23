@@ -227,3 +227,25 @@ def gracias(m,t,q):
         for i in range(4):flujo(c,[(1270+60*i,770),(1270+60*i,440),(1230+90*i,560)],t+i*.23,4,.3,CO,.9*k,6)
         [nube(c,1210+i*150,360+14*math.sin(t+i),1.05,k) for i in range(3)];rot(c,"cielo limpio: el calor se va",560,1040,A(5,.1),42,CI);rot(c,"nubes: hacen de manta",1360,1040,A(5,.5),42,AM);termometro(c,900,800,360,.25);termometro(c,1700,800,360,.25+.4*k)
     else:paisaje(m,t,monte=.8,aurora=.35);c=m.lienzo(.5);persona(c,960,985,1.5,AM,brazo=R(6,.1,6,.3));rot(c,"por eso estás aquí",960,250,A(6,.5),74,AM,"ExtraBold")
+# --- escena extra
+def perdida2(m,t,q):
+    A,R=fases(t,q);t4=q(4)-.3;t5=q(5)-.3
+    if t<t4:
+        o=R(2,.2,2,.45);paisaje(m,t,monte=.5,estrellas=.15+.85*o);c=m.lienzo(.6);a=o*(.7+.3*A(3,0));r=np.random.default_rng(7)
+        for i in range(420):x=r.random()*2200-140;d=r.normal()*85;circ(c,x,640-x*.27+d,1.5+3*r.random()**3,(230,232,255),a*.8*r.random())
+        for i in range(34):x=i*64-60;resplandor(c,x,640-x*.27+18*math.sin(i*1.7),190,(180,180,240),.17*a)
+        p=pin(BL);p.setShader(skia.GradientShader.MakeLinear([skia.Point(0,250),skia.Point(0,1000)],[col((255,190,110),0),col((255,190,110),.55*(1-o))]));c.drawRect(skia.Rect.MakeWH(W,H),p);ciudad_(c,1090,t,1,1-o,5,0,1920,1.0)
+        dato(c,"8 de cada 10","viven bajo un cielo manchado",960,260,A(1,.0,1,.5),92,AM);rot(c,"1 de cada 3 no ve la Vía Láctea",960,260,A(1,.55,2),60,CO);dato(c,"Los Ángeles, 1994","",960,170,A(2,.05,2,.8),70,CI);rot(c,"nuestra galaxia",960,170,A(3,.35),70,CI,"ExtraBold")
+    elif t<t5:
+        c=fondo(m,t,(16,26,60),(6,10,26),60);relleno(c,ruta([(0,700),(700,690,1300,640),(1600,620,1920,600),(1920,1090),(0,1090)]),(170,150,120),(90,76,70),1,600,1080);caja(c,-10,690,520,400,0,(40,90,140),(16,40,80));[linea(c,30+i*110,740+i%3*60,110+i*110,740+i%3*60,BL,.3,4) for i in range(4)];caja(c,1500,330,330,330,10,(120,110,130),(60,56,80));[caja(c,1530+i*95,360+j*95,64,64,6,(255,226,140)) for i in range(3) for j in range(3)];resplandor(c,1660,480,460,(255,210,120),.5);k=R(4,.4,4,1.)
+        for i in range(5):
+            x=lerp(640,1240,k)+i*70-(i%2)*30;y=800+i*40;c.save();c.translate(x,y);c.scale(.9,.9);[linea(c,dx,0,dx+s*22,26+6*math.sin(t*9+i+dx),(80,130,90),1,12) for dx in(-26,26) for s in(1,)];relleno(c,ruta([(-46,6),(-40,-44,0,-46),(40,-44,46,6)]),(90,120,80),(44,66,48),1,-46,6);bola(c,60,-6,15,(110,150,100));c.restore()
+        rot(c,"el mar",240,620,A(4,.2),50,CI);rot(c,"van hacia el hotel",1000,560,A(4,.6),54,CO)
+    else:
+        z=R(5,.35,5,.6);paisaje(m,t,monte=.6,estrellas=.2+.8*z);c=m.lienzo(.5);persona(c,1300,1000,1.5,CI,brazo=.8*A(6,.6))
+        if t<q(6)-.3:
+            caja(c,690,420,20,600,8,(90,96,120));
+            for s in((-1,1) if True else ()):
+                q_=skia.Path();L=430;sp=.45;u=[(700,410),(700+s*L*lerp(1,.35,z),lerp(130,1010,z)),(700+s*L*lerp(.35,.02,z),lerp(10,1010,z))];q_.addPoly([skia.Point(*v) for v in u],True);c.drawPath(q_,pin((255,226,150),.35))
+            bola(c,700,412,26,(255,236,170),1,40);caja(c,650,372,100,26,12,(60,66,90),None,z);rot(c,"luz hacia abajo",700,250,A(5,.45),52,VE)
+        else:dato(c,"20 minutos","para que tus ojos se acostumbren",620,420,A(6,.4),92,AM)

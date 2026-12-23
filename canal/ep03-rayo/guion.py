@@ -85,6 +85,15 @@ ESCENAS=[
 "Y los rayos también nos hacen un favor. Su calor rompe el nitrógeno del aire, la lluvia lo lleva al suelo, y las plantas lo usan para crecer.",
 "Así que una parte de la vida que ves en el campo, creció gracias a las tormentas.",
 ]),
+("huella","Lo que deja un rayo","Arena que se vuelve vidrio; avión alcanzado por un rayo; árbol que estalla en vapor.",[
+"¿Y qué queda en el lugar donde cayó? A veces, una joya.",
+"Si el rayo cae en la arena, la derrite en un instante, y al enfriarse queda un tubo de vidrio con la forma de su camino. Se llama fulgurita.",
+"Es un rayo congelado. Puedes sostener en la mano la huella de algo que duró menos que un parpadeo.",
+"Si cae en un árbol, el agua de la madera hierve de golpe, y se convierte en vapor. El tronco revienta por dentro, como una palomita de maíz.",
+"¿Y si cae en un avión? Pasa más de lo que crees: a cada avión comercial le toca, en promedio, alrededor de una vez por año.",
+"Y no ocurre casi nada. La corriente recorre el fuselaje por fuera, y sale por la otra punta. Los pasajeros ven un destello, y escuchan un golpe.",
+"Es lo mismo que te protege en un auto cerrado. No son las ruedas de goma: es la carcasa de metal.",
+]),
 ("misterio","Lo que todavía no sabemos","Rayo cósmico que entra a la nube; duendes rojos sobre la tormenta vistos desde el espacio.",[
 "Y ahora, la parte que más me gusta: hay algo que la ciencia aún no termina de explicar.",
 "Cuando los científicos miden la electricidad dentro de las nubes, casi nunca encuentran la suficiente para romper el aire.",

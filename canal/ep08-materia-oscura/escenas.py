@@ -232,3 +232,19 @@ def neutrino(m,t,q):
         for i in range(17):x=960+(i-8)*lerp(0,110,k);poli(c,[(x+20*math.sin(j*.5+t*1.4),130+j*46) for j in range(18)],CI,.6*k,3)
         for j in range(18):poli(c,[(960+(i-8)*lerp(0,110,k)+20*math.sin(j*.5+t*1.4),130+j*46) for i in range(17)],CI,.6*k,3)
         rot(c,"hay que inventar una red mejor",960,980,A(6,.65),62,AM,"ExtraBold")
+# --- escena extra
+def sin(m,t,q):
+    A,R=fases(t,q);t1=q(1)-.3;t4=q(4)-.3;t5=q(5)-.3
+    if t<t1:
+        c=fondo(m,t,(50,44,90));cientifico(c,480,1010,2.2,t,(90,130,220),brazo=.4);panel(c,800,240,860,420,A(0,.1));texto(c,"F = G · m · M / r²",1230,450,86,BL,A(0,.15),"ExtraBold");texto(c,"¿y si está mal?",1230,570,56,CO,A(0,.4),"Bold");return
+    if t<t4:
+        s=t>=q(3)-.3;galaxia(m,520,420,60,.5,.4,t*.05,.7);galaxia(m,1500,300,50,.8,1.2,t*.05,.6);c=m.lienzo(.6);r=np.random.default_rng(8);a=R(1,.35,1,.7);resplandor(c,960,520,470,(200,210,240),.32*a);v=.10
+        for i in range(260):z=r.random()*6.28+t*v;d=390*math.sqrt(r.random());circ(c,960+d*math.cos(z),520+d*.72*math.sin(z),2+2.4*r.random(),(236,236,255),a*(.35+.5*r.random()))
+        for i in range(8):z=i*.785+t*v*1.4;d=170+(i*67)%180;x,y=960+d*math.cos(z),520+d*.72*math.sin(z);b=A(2,.1,3);bola(c,x,y,10,AM,a,16);flecha(c,x,y,x-60*math.sin(z),y+44*math.cos(z),AM,b,6)
+        dato(c,"2018","",330,220,A(1,.05,2),96,CI);rot(c,"van despacio",960,970,A(2,.45,3),62,AM);circ(c,960,520,450,(170,130,255),A(3,.1),5,10,(22,20));rot(c,"casi sin materia oscura",960,970,A(3,.1),62,(190,160,255));return
+    if t<t5:
+        c=fondo(m,t,(100,64,44),(30,18,18),60,AM);caja(c,-10,780,1940,310,0,(130,86,56),(70,44,34))
+        for i in range(4):
+            x=330+i*420;b=A(4,.08+.05*i);u=i==2 and t>q(4,.45);c.drawOval(skia.Rect.MakeLTRB(x-150,650,x+150,730),pin((236,238,246),b));relleno(c,ruta([(x-150,690),(x-130,840,x,846),(x+130,840,x+150,690)]),(236,238,246),(170,176,196),b,690,846);c.drawOval(skia.Rect.MakeLTRB(x-128,662,x+128,718),pin((190,104,50),b));[circ(c,x-70+j*46,690+8*math.sin(j*3),13,((240,170,60),(110,170,80),(230,110,60),(240,220,160))[j],b) for j in range(4)];texto(c,"sin sal" if u else "salado",x,600,46,CI if u else CO,b,"ExtraBold");circ(c,x,740,200,CI,1 if u else 0,7,14) 
+        rot(c,"la sal es un ingrediente",960,250,A(4,.72),70,AM,"ExtraBold");return
+    m.cielo(100+t*.4,8,.6,.6);k=R(6,.45,6,.95);[galaxia(m,960+s*(420-200*k if k<.5 else 320+240*(k-.5)*2)*1,500,190,.6,.4+s,t*.1,1) for s in(-1,1)];c=m.lienzo(.6);[halo(c,960+s*(420-200*k if k<.5 else (320-600*(k-.5))),500,330,A(5,.0),t) for s in(-1,1)];rot(c,"la gravedad es igual en todas partes",960,950,A(5,.3,6),56,CI);rot(c,"se puede perder en un choque",960,950,A(6,.65),58,(190,160,255))

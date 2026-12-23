@@ -290,3 +290,30 @@ def luna7(m,t,q):
         for f in range(6):
             for i in range(31):bola(c,(i*66-20+33*(f%2)),330+f*74-26*abs(math.sin(t*5+i*.35+f)),21,((90,150,255),(255,255,255),(255,220,90))[(i*7+f*3)%3],1)
         forma(c,[(0,790),(1920,790),(1920,1090),(0,1090)],(70,160,80),(34,96,50));[linea(c,x,790,x-120,1080,BL,.6,5) for x in(560,960,1360)];r=np.random.default_rng(2);N=r.normal(size=260);_sismo(c,410,930,1100,t,lambda u:float(N[int(u*259+t*30)%260])*.42*max(0,math.sin(t*5-u*30))**2*(1 if t<q(4)-.2 else .25),AM,g);rot(c,"¡GOL!",960,220,A(3,.55,4),110,AM,"ExtraBold");rot(c,"apenas un cosquilleo",960,220,A(4,.05),66,VE)
+# --- escena extra
+def monta(m,t,q):
+    A,R=fases(t,q);t2=q(2)-.3;t3=q(3)-.3;t5=q(5)-.3;t6=q(6)-.3
+    def corte(c,k,y0=760):
+        P=[(0,y0)]+[(x,y0-k*430*math.exp(-((x-1040)/270)**2)*(.72+.28*abs(math.sin(x*.021)))) for x in range(520,1580,26)]+[(1920,y0)]
+        relleno(c,ruta(P+[(1920,1090),(0,1090)]),(150,130,120),(64,50,56),1,y0-430,1080)
+        for j in range(1,5):poli(c,[(x,y+j*58*(1-.25*k)) for x,y in P],(96,76,76),.6,5)
+        S=[p for p in P if y0-p[1]>210]
+        if len(S)>2:relleno(c,ruta(S+[(S[-1][0]-14,S[-1][1]+44)]+[(x,y+40+16*math.sin(x*.09)) for x,y in S[::-1]]),BL,(210,224,244),1,y0-430,y0-200)
+        return P
+    if t<t2 or t3<=t<t5:
+        k=R(1,.35,1,1.) if t<t2 else 1;u=R(4,.35,4,.45);sh=14*math.sin(t*50)*math.exp(-max(0,t-q(4,.35))*1.6)*(t>q(4,.35));c=fondo(m,t,(120,170,226),(60,100,170),0);c.save();c.translate(sh,-46*u if t>t3 else 0)
+        if t<q(1)-.3:k=1
+        corte(c,max(.02,k));c.restore();kk=R(1,.1,1,.5)
+        if q(1)-.3<=t<t2:
+            texto(c,"INDIA",360,950,70,BL,1,"ExtraBold");texto(c,"ASIA",1660,950,70,BL,1,"ExtraBold");flecha(c,180,860,460,860,CO,1,18)
+        rot(c,"también construyen",960,160,A(0,.35,1),66,AM);dato(c,"50 millones de años","",960,160,A(1,.05,2),66,CI);e=A(3,.15,4)
+        if e>0:
+            panel(c,1360,120,440,340,e);[(c.save(),c.translate(1480+i*200,260),[c.drawArc(skia.Rect.MakeLTRB(-70+j*9,-70+j*9,70-j*9,70-j*9),j*40,300,False,pin((200,170,130),e,8)) for j in range(6)],c.restore()) for i in range(1)];relleno(c,ruta([(1610,330),(1600,200,1680,190),(1760,200,1750,330),(1680,350,1610,330)]),(200,170,130),(140,110,84),e,190,350);[linea(c,1680,336,1624+i*28,216,(110,84,60),e,4) for i in range(5)];texto(c,"animales marinos",1580,420,40,AM,e,"Bold");linea(c,1360,300,1080,350,AM,e,4)
+        dato(c,"+1 metro","Nepal, 2015",960,160,A(4,.2),92,AM)
+    elif t<t3:
+        k=R(2,.15,2,.75);c=fondo(m,t,(90,96,120),(30,32,46),40);caja(c,-10,800,1940,300,0,(80,84,100),(40,42,54));caja(c,1500,380,430,420,10,(150,150,164),(90,90,108));X=1500;L=560-190*k;x0=X-L
+        P=[(x0,800-90),(x0,800-200),(x0+110*(1-.1*k),620),(x0+190*(1-.1*k),500),(x0+350*(1-.2*k),500),(x0+400*(1-.25*k),620)];n=7;P+=[(x0+400*(1-.25*k)+(L-400*(1-.25*k))*i/n,632-(90 if i%2 else 20)*k) for i in range(1,n)]+[(X,640),(X,710)];relleno(c,ruta(P),(230,80,76),(130,30,40),1,480,710);[(circ(c,x0+d,716,58,(24,26,34)),circ(c,x0+d,716,26,GR)) for d in(110,L-110)];rot(c,"el metal se arruga y se levanta",960,200,A(2,.3),60,AM)
+    elif t<t6:
+        paisaje(m,t,dia=1,nubes=.6,monte=.3);c=m.lienzo(.4);c.save();c.translate(-100,60);corte(c,1,820);c.restore();[nube(c,300+i*150+30*math.sin(t*.4+i),420+i*50,.9,.95) for i in range(3)];r=np.random.default_rng(1);[circ(c,240+500*r.random(),(520+300*((t*.6+r.random())%1)),4,BL,.8) for i in range(70)];P=[(1080,640),(1180,730),(1140,800),(1330,860),(1300,960),(1560,1090)];poli(c,P,(90,190,250),1,26);flujo(c,P,t,8,.35,BL,1,7,8);rot(c,"nieve, ríos, agua para millones",1290,190,A(5,.3),56,CI)
+    else:
+        k=1-R(6,.42,6,.85);c=fondo(m,t,(230,160,120),(110,90,130),0);corte(c,max(.02,k),820);r=np.random.default_rng(5);[linea(c,(x:=(2100*r.random()-t*160)%2100-60),(y:=(1100*r.random()+t*700)%800),x-14,y+40,BL,.35*A(6,.4),3) for i in range(110)];rot(c,"sin esa fuerza: un planeta plano",960,170,A(6,.5),60,CO)

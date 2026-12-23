@@ -167,3 +167,23 @@ def cierre(m,t,q):
     c=cielo_(m,t,dia=.3,ocaso=.7);nubes_(c,t,1.4,.55,5,7,500,1050);avion(c,1420,620+12*math.sin(t*.8),1.5,-5,1-sm(t,q(5)-.4,q(5)),t);cierre_comun(c,t,q,G.IDEAS,G.PROX)
 def mini(m):
     c=cielo_(m,3,dia=.5,ocaso=.5);nubes_(c,3,1,.7,9,6,700,1050);avion(c,1230,470,3.1,-12);[flecha(c,1000+i*170,760+i*-20,980+i*170,960+i*-20,CI,1,24) for i in range(4)];return c
+# --- escena extra
+def flaps(m,t,q):
+    A,R=fases(t,q);t3=q(3)-.3;t4=q(4)-.3;t6=q(6)-.3
+    if t<t3 or t4<=t<t6:
+        f=R(1,.45,1,.8) if t<t3 else 1;s=R(4,.1,4,.4) if t>=t4 else 0;c=fondo(m,t,(130,190,240),(210,230,248),0,BL);[nube(c,(300+i*600-t*60)%2200-140,230+i*120,1.0,.7) for i in range(3)]
+        if t<q(1)-.3:
+            c=fondo(m,t,(200,206,220),(150,156,176),0,BL);caja(c,560,140,800,820,300,(150,206,250),(220,236,250));c.save();p=skia.Path();p.addRoundRect(skia.Rect.MakeXYWH(560,140,800,820),300,300);c.clipPath(p,True);[nube(c,(700+i*400-t*50)%1700+300,300+i*120,.9,.9) for i in range(3)];relleno(c,ruta([(560,960),(980,640),(1290,420),(1330,440),(1180,700),(1100,960)]),(214,220,234),(140,150,176),1,420,960);c.restore();c.drawPath(p,pin(BL,1,26));return
+        x,y=960,520;relleno(c,ruta([(x-430,y+20),(x-420,y-90,x-160,y-96),(x+120,y-86,x+300,y-6),(x+290,y+26),(x-100,y+44,x-430,y+20)]),(222,228,240),(140,150,178),1,y-96,y+44)
+        c.save();c.translate(x+290+60*f,y+8+16*f);c.rotate(36*f);relleno(c,ruta([(-20,-14),(60,-22,200,10),(60,26,-20,16),(-34,0,-20,-14)]),AM,(200,120,40),1,-22,26);c.restore()
+        if s>0:[(c.save(),c.translate(x+40+i*90,y-78+i*26),c.rotate(18-70*s),caja(c,-100,-8,100,14,5,CO),c.restore()) for i in range(2)]
+        for j in range(6):
+            dy=-150+j*52;up=dy<0;P=[(x-900,y+dy*1.2),(x-430,y+dy*1.1-(30 if up else -30)),(x-100,y+dy-(60 if up else -50)),(x+300,y+dy*.8+40*f+(0 if up else 40)),(x+900,y+dy*.8+(60+260*f)*(1-s))]
+            if s>0 and up:P=P[:3]+[(x+200,y+dy-150*s+20*math.sin(t*9+j)),(x+900,y+dy-160*s+50*math.sin(t*7+j*2))]
+            xs=np.linspace(0,1,40);P=[(np.interp(u,np.linspace(0,1,5),[p[0] for p in P]),np.interp(u,np.linspace(0,1,5),[p[1] for p in P])) for u in xs];poli(c,P,(70,120,200) if not(s and up) else CO,.35,4);flujo(c,P,t+j*.13,6,.5,(30,80,180) if not(s and up) else CO,.9,8,9)
+        rot(c,"flaps",1480,300,A(1,.72,2),84,AM,"ExtraBold");flecha(c,1560,650,1560,860,VE,A(2,.4,3),18);rot(c,"más aire hacia abajo",960,930,A(2,.4,3),58,VE);rot(c,"tapas arriba, a propósito",960,930,A(4,.5,5),58,CO)
+        if t>=q(5)-.3:flecha(c,x-60,y+90,x-60,y+300,CO,A(5,.35),26);rot(c,"todo el peso a las ruedas",960,930,A(5,.4),58,AM)
+    elif t<t4:
+        paisaje(m,t,dia=1,nubes=.4,monte=.7);c=m.lienzo(.4);k=R(3,.2,3,.85);x,y=lerp(300,1080,k),lerp(260,640,k**1.5);caja(c,980,850,460,26,10,(130,90,60));caja(c,1190,870,40,220,6,(110,76,52));c.save();c.translate(x,y);c.rotate(-34*k);c.scale(1.5,1.5);w=(60*math.sin(t*(9-3*k)))
+        relleno(c,ruta([(-60,10),(-190,-40-40*k),(-200,10),(-190,60*k+20),(-60,30)]),(170,176,196),(110,116,140),1,-80,80);relleno(c,ruta([(-80,10),(-40,-50,40,-44),(90,-60,110,-40),(120,-10,70,20),(0,70,-80,30)]),(190,196,214),(120,128,156),1,-60,70);bola(c,96,-46,30,(130,150,170));forma(c,[(122,-50),(156,-40),(122,-34)],AM);circ(c,104,-52,5,(20,20,24));relleno(c,ruta([(-30,-20),(-70,-130-w,-10,-210-w),(60,-150-w,50,-20)]),(214,218,232),(140,148,176),1,-230,0);[linea(c,d,56,d+4,90,CO,1,6) for d in(-6,16)];c.restore();rot(c,"alas abiertas, cola abierta",620,900,A(3,.45),54,AM)
+    else:paisaje(m,t,dia=1,ocaso=.8,nubes=.4,monte=.5);c=m.lienzo(.5);k=R(6,.1,6,.8);caja(c,-10,900,1940,200,0,(70,74,90),(40,42,54));[caja(c,(i*300-t*240*(1-.7*k))%2100-160,975,150,14,4,BL) for i in range(7)];avion(c,960,lerp(420,790,k),1.6,-5*(1-k)*0-4*(1-k),1,t,BL);rot(c,"dejar de volar, justo a tiempo",960,180,A(6,.5),62,AM)

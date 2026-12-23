@@ -89,6 +89,15 @@ Y si ves que el ala se mueve, ¡mejor! Está hecha para doblarse, como la rama d
 En las pruebas, antes de dejar volar un modelo nuevo, las doblan varios metros hacia arriba, con mucha más fuerza de la que encontrarán en cualquier tormenta.
 Así que ponte el cinturón, y disfruta del paseo. El ala sabe lo que hace. Y quienes van adelante, también.
 """)),
+("flaps","Lo que ves por la ventanilla","Ala con flaps que se extienden al aterrizar y frenos de aire que se levantan; ave que aterriza.",[
+"La próxima vez, pide el asiento junto al ala. Vas a ver un espectáculo.",
+"Al despegar y al aterrizar, el ala crece. Por detrás salen unas piezas que se estiran y se doblan hacia abajo. Se llaman flaps.",
+"¿Para qué? El avión va lento, y necesita empujar mucho aire hacia abajo. Con el ala más grande y más curva, lo logra sin levantar tanto la nariz.",
+"Los pájaros hacen lo mismo. Mira una paloma cuando va a posarse: abre las alas, abre la cola, y casi se detiene en el aire.",
+"Y apenas toca la pista, se levantan unas tapas sobre el ala. Parece que algo se rompió, pero es a propósito.",
+"Esas tapas arruinan el flujo del aire. El ala deja de sostener, y todo el peso cae sobre las ruedas, para que puedan frenar.",
+"Volar es empujar aire hacia abajo. Aterrizar, es dejar de hacerlo justo a tiempo.",
+]),
 ("cierre","Lo que nos llevamos","Resumen en tres ideas y tarjeta final.",F("""
 Hagamos un repaso.
 Uno. El ala sostiene al avión porque empuja el aire hacia abajo, y el aire la empuja hacia arriba.

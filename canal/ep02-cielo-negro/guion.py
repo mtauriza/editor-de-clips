@@ -97,6 +97,15 @@ ESCENAS=[
 "Puedes comprobarlo tú mismo: después de una noche despejada, amanece más frío. Las nubes hacen de manta, y el cielo limpio deja escapar el calor.",
 "O sea que la noche no es solo una pista sobre el origen de todo. Es también la razón por la que estás aquí, preguntándote por ella.",
 ]),
+("perdida2","La noche que estamos perdiendo","Ciudad que tapa el cielo; apagón y Vía Láctea; tortugas; luz con sombrero.",[
+"Y sin embargo, esa oscuridad se nos está escapando. No por culpa del universo, sino nuestra.",
+"Ocho de cada diez personas viven bajo un cielo manchado de luz. Un tercio de la humanidad ya no puede ver la Vía Láctea desde su casa.",
+"En mil novecientos noventa y cuatro, un terremoto dejó sin electricidad a Los Ángeles. Cuentan que algunos vecinos llamaron, preocupados por una nube extraña y plateada en el cielo.",
+"No era una nube. Era nuestra propia galaxia. Nunca la habían visto.",
+"Y no solo perdemos una vista bonita. Las tortugas recién nacidas buscan el mar siguiendo el brillo del agua, y terminan caminando hacia los hoteles.",
+"Lo bueno es que se arregla fácil: focos que apunten hacia abajo, y apagar lo que nadie usa.",
+"Haz la prueba: aléjate una noche de la ciudad, espera veinte minutos a que tus ojos se acostumbren, y levanta la vista.",
+]),
 ("cierre","Lo que nos llevamos","Resumen en tres ideas y tarjeta final.",[
 "Hagamos un repaso.",
 "Uno. Si el universo fuera infinito y eterno, el cielo de noche sería tan brillante como el Sol.",
