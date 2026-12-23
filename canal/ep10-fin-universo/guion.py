@@ -71,10 +71,10 @@ ESCENAS=[
 ("rebote","Final tres: el gran colapso","La expansión se detiene y se invierte; todo se junta en un punto y rebota.",[
 "Tercer final: el gran colapso.",
 "¿Y si la energía oscura se debilita, y hasta cambia de signo? Entonces la gravedad podría ganar la pulseada.",
-"La expansión se frenaría, se detendría, y empezaría a ir hacia atrás.",
+"La expansión se frenaría, se detendría, y empezaría a ir hacia atrás. Como una pelota que lanzas al aire. Sube cada vez más lento, se queda quieta un instante, y vuelve a tu mano.",
 "Las galaxias se acercarían, el cielo se llenaría de luz, y todo volvería a juntarse en un punto increíblemente caliente.",
 "Algunos se animan a imaginar algo más: que después de ese final, haya un rebote. Otro Big Bang. Otro universo.",
-"Es una idea hermosa. Pero por ahora, es solo eso: una idea.",
+"Es una idea hermosa. Pero por ahora, es solo eso: una idea. Nadie ha encontrado una huella de un universo anterior al nuestro.",
 "Y la ciencia necesita algo más que belleza: necesita pruebas.",
 ]),
 ("vacio","El final sorpresa","Bola en un valle que cae a uno más profundo; burbuja que se expande a la velocidad de la luz.",[

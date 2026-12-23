@@ -14,7 +14,7 @@ Hoy sabemos los ingredientes de una estrella, su temperatura, su peso, su edad, 
 Todo empieza con algo que ya viste mil veces. Si la luz del Sol pasa por un vidrio en punta, se abre en colores. Un arcoíris.
 Pero si lo miras con muchísimo cuidado, ese arcoíris tiene agujeros. Líneas negras, finísimas, justo donde debería haber un color.
 Las estudió un fabricante de lentes alemán, hace doscientos años. Contó más de quinientas. Y murió sin saber qué significaban.
-Eran como un código de barras. Estaba ahí, impreso en la luz del Sol, desde siempre.
+Eran como un código de barras. Estaba ahí, impreso en la luz del Sol, desde siempre. Había caído sobre los dinosaurios, sobre las pirámides, y sobre la cabeza de todos nosotros.
 Solo faltaba el lector.
 """)),
 ("fuego","El fuego de colores","Mechero con sal amarilla, cobre verde; cada elemento su código; fuegos artificiales.",F("""

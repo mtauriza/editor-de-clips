@@ -14,7 +14,7 @@ Fue la primera vez que la humanidad escuchó al universo.
 Para entenderlo, hay que aceptar una idea rara. El espacio no es un vacío quieto. Es algo que se dobla, y se estira.
 Imagina una cama elástica. Si pones una bola pesada en el medio, se hunde. Eso es la gravedad, según Einstein. Las cosas pesadas doblan el espacio, y lo demás rueda por esa curva.
 Ahora imagina dos bolas muy pesadas, dando vueltas una alrededor de la otra, muy rápido. ¿Qué le pasa a la tela?
-Se llena de olas. Y esas olas se van, hacia todos lados.
+Se llena de olas. Y esas olas se van, hacia todos lados. Como cuando mueves la mano en la bañera, y el patito de goma del otro lado empieza a bailar.
 Son las ondas gravitacionales. No viajan por el espacio. Son el espacio, ondulando.
 """)),
 ("einstein","Einstein no se lo creía","Einstein 1916; carta de rechazo 1936; número con ceros.",F("""

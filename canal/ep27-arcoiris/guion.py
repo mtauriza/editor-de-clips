@@ -18,9 +18,9 @@ Y ahora busca la sombra de tu cabeza en el suelo. Ese es el centro del arco. Sie
 """)),
 ("gota","El viaje dentro de la gota","Rayo que entra, rebota al fondo y sale en abanico de colores.",F("""
 Ahora sí, metámonos en una gota. Sigamos un rayito de Sol.
-Llega, y entra. Al entrar, se tuerce un poco. Le pasa a toda la luz cuando cambia de sitio. Mira una cuchara dentro de un vaso de agua. Parece quebrada.
+Llega, y entra. Al entrar, se tuerce un poco. Le pasa a toda la luz cuando cambia de sitio. Mira una cuchara dentro de un vaso de agua. Parece quebrada. No lo está. Es la luz la que dobló la esquina.
 Pero no todos los colores se tuercen igual. El violeta gira más. El rojo, menos. Así que se van abriendo.
-Llegan al fondo de la gota, y rebotan, como en un espejo.
+Llegan al fondo de la gota, y rebotan, como en un espejo. Una parte se escapa por atrás, y se pierde. Pero la que rebota es la que nos interesa.
 Y salen por donde vinieron, torciéndose otra vez. Entró luz blanca. Salió un abanico.
 """)),
 ("antes","La gota gigante","Puente vikingo, serpiente; monje con bola de vidrio llena de agua; dos sabios a la vez.",F("""

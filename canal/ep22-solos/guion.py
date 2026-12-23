@@ -13,7 +13,7 @@ Hoy: lo que sabemos, lo que no, y por qué el silencio es lo más extraño.
 ("cuentas","Las cuentas no mienten","Playa con granos de arena; estrellas; planetas de la zona habitable.",F("""
 Empecemos por las cuentas. Nuestra galaxia tiene, por lo menos, cien mil millones de estrellas.
 Si contaras una por segundo, sin dormir, tardarías más de tres mil años.
-Y esa es una sola galaxia. Hay cientos de miles de millones más.
+Y esa es una sola galaxia. Hay cientos de miles de millones más. Cada manchita borrosa que ves en las fotos del cielo profundo es otra ciudad de estrellas, tan enorme como la nuestra.
 Dicen que hay más estrellas en el universo que granos de arena en todas las playas de la Tierra. Y es muy probable que sea cierto.
 Ahora toma un solo grano. Uno. Ese es el Sol. Y alrededor de él hay un planeta donde alguien está escuchando esto.
 ¿De verdad es el único grano con alguien encima?

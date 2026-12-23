@@ -14,7 +14,7 @@ Hoy vas a entender por qué vuela realmente un avión. Y lo vas a sentir con tu 
 La historia que nos contaron es así. El ala es curva por arriba y plana por abajo.
 El aire que pasa por arriba tiene que recorrer más camino. Entonces corre más, para reencontrarse al final con el aire de abajo.
 Y ahí está la trampa. ¿Por qué tendrían que reencontrarse? ¿Acaso el aire hizo una cita?
-En los túneles de viento se ve clarísimo: el aire de arriba llega mucho antes. No espera a nadie.
+En los túneles de viento se ve clarísimo: el aire de arriba llega mucho antes. No espera a nadie. Es como si dos amigos se separan en una esquina, y uno llega al cine mucho antes que el otro. Nadie los obliga a entrar juntos.
 Además, hay aviones acrobáticos con alas iguales por arriba y por abajo. Y un avión de papel tiene alas completamente planas.
 Todos vuelan. Así que la forma ayuda, y mucho. Pero no es el secreto. El secreto es mucho más sencillo.
 """)),

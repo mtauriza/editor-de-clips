@@ -28,7 +28,7 @@ Con esa idea, por cierto, ganó Einstein su premio Nobel. No fue por la relativi
 Y ahora, el experimento más hermoso, y más desconcertante, de toda la física.
 Pon una pared con dos ranuras. Lánzale bolitas de pintura. Detrás se forman dos franjas. Lógico. Cada bolita pasó por una ranura, o por la otra.
 Ahora hazlo con agua. La ola pasa por las dos a la vez, y del otro lado, las dos mitades se cruzan. Donde se suman, sube. Donde chocan, se anula. Y quedan muchas franjas.
-Hasta aquí, todo normal. Bolitas, dos franjas. Olas, muchas franjas.
+Hasta aquí, todo normal. Bolitas, dos franjas. Olas, muchas franjas. Guarda bien esa regla, porque está a punto de romperse.
 ¿Y qué pasa si lanzas electrones? Son bolitas de materia. Deberían dejar dos franjas.
 Dejan muchas.
 """)),

@@ -12,7 +12,7 @@ Y de ese algo depende que estés vivo.
 ("intro","Presentación","Logo animado del canal.",[]),
 ("iman","Un imán gigante, pero flojito","Tierra con líneas de campo; imán de nevera 100 veces más fuerte.",F("""
 La Tierra se comporta como un imán. De un polo salen unas líneas invisibles, dan la vuelta al planeta, y entran por el otro.
-Una brújula es solo eso. Un imán pequeñito, que gira hasta acomodarse con el grande.
+Una brújula es solo eso. Un imán pequeñito, que gira hasta acomodarse con el grande. Lo puedes hacer en casa, con una aguja imantada, un corcho y un plato con agua.
 Y aquí va una rareza. El polo norte de un imán busca al polo sur de otro. Entonces, si tu brújula apunta al norte, es porque allí arriba, en realidad, hay un polo sur. Le decimos norte por costumbre.
 ¿Y es muy fuerte ese imán? Para nada. El imancito que sostiene la lista de compras en tu nevera es unas cien veces más potente.
 ¿Cómo puede protegernos algo tan débil? Por el tamaño. Es flojito, pero mide decenas de miles de kilómetros.

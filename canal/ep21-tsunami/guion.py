@@ -31,7 +31,7 @@ Y ahora viene lo más extraño. En alta mar, un tsunami casi no se ve.
 Puede medir medio metro de alto. Si pasas por encima en un barco, ni te despiertas de la siesta.
 Pero entre una cresta y la siguiente, hay cien o doscientos kilómetros. Y viaja a setecientos kilómetros por hora. La velocidad de un avión de pasajeros.
 ¿Por qué tan rápido? Porque la velocidad depende de la profundidad. Cuanto más hondo el mar, más corre.
-Con cuatro kilómetros de agua debajo, cruza el Pacífico entero en menos de un día.
+Con cuatro kilómetros de agua debajo, cruza el Pacífico entero en menos de un día. Puede nacer frente a Chile, y a la mañana siguiente, estar tocando la puerta en Japón.
 Silencioso. Invisible. Y con la energía de miles de bombas.
 """)),
 ("freno","El frenazo","Autopista con choque en cadena; ola que frena en la orilla, se apila y crece.",F("""

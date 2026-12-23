@@ -11,7 +11,7 @@ ESCENAS=[
 ("intro","Presentación","Logo animado del canal.",[]),
 ("empuje","El agua también empuja","Pelota hundida que salta; flechas de presión mayores abajo que arriba.",[
 "Empecemos en una piscina. Toma una pelota e intenta hundirla. ¿Qué sientes?",
-"Que el agua la empuja hacia arriba. Y si la sueltas, sale disparada.",
+"Que el agua la empuja hacia arriba. Y si la sueltas, sale disparada. Como si el agua no la quisiera adentro, y te la devolviera de un salto.",
 "El agua empuja todo lo que se mete en ella. ¿Y por qué hacia arriba?",
 "Porque la presión aumenta con la profundidad. Es lo que sientes en los oídos cuando buceas.",
 "Entonces, el agua aprieta más la parte de abajo de un objeto que la de arriba.",

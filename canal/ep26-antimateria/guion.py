@@ -45,8 +45,8 @@ En un plátano, eso pasa más o menos una vez cada setenta y cinco minutos.
 ("tormenta","También cae de las nubes","Tormenta eléctrica que dispara positrones hacia el espacio; satélite; rayos cósmicos.",F("""
 Y no hace falta ir a la cocina. A veces, está encima de tu cabeza.
 En dos mil nueve, un telescopio espacial que buscaba explosiones lejanas sintió algo raro. Un golpe de antimateria. Y no venía del cosmos. Venía de abajo.
-Era una tormenta eléctrica. Las nubes más violentas funcionan como un acelerador de partículas gigante, y lanzan positrones hacia el espacio.
-Piensa en eso la próxima vez que cuentes los segundos entre el rayo y el trueno. Ahí arriba, por un instante, puede haber antimateria.
+Era una tormenta eléctrica. Las nubes más violentas funcionan como un acelerador de partículas gigante, y lanzan positrones hacia el espacio. Lo que a nosotros nos cuesta un túnel de kilómetros, una nube lo hace con viento y hielo.
+Piensa en eso la próxima vez que cuentes los segundos entre el rayo y el trueno. Ahí arriba, por un instante, puede haber antimateria. La sustancia más cara del mundo, regalada, sobre el techo de tu casa.
 """)),
 ("hospital","Antimateria que salva vidas","Tomografía PET: azúcar con positrones; tumor brillante; anillo detector.",F("""
 Y hay un lugar donde la usamos todos los días. El hospital.

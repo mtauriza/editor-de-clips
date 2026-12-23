@@ -20,8 +20,8 @@ Así que cuando te gritaban «cierra, que entra el frío», era exactamente al r
 """)),
 ("fondo_","Por eso hay un fondo","Música que baja hasta cero; partículas quietas; -273,15.",F("""
 Y ahora se entiende por qué hay un fondo.
-La música puede subir todo lo que quieras. Pero si la bajas, y la bajas, y la bajas, en algún momento llega el silencio. No hay nada más bajo que el silencio.
-Cuando las partículas ya no pueden bailar más lento, no queda más calor para sacar. Ese es el cero absoluto.
+La música puede subir todo lo que quieras. Pero si la bajas, y la bajas, y la bajas, en algún momento llega el silencio. No hay nada más bajo que el silencio. Puedes apagar la radio, cerrar la puerta y taparte los oídos. Pero no puedes escuchar menos que nada.
+Cuando las partículas ya no pueden bailar más lento, no queda más calor para sacar. Llegaste al último escalón de la escalera. Ese es el cero absoluto.
 No es que no tengamos una nevera lo bastante buena. Es que no puedes quitarle nada a un bolsillo vacío.
 """)),
 ("globo_","Cómo lo encontraron sin llegar","Globo que se achica en frío; gráfica que apunta a -273; Kelvin.",F("""

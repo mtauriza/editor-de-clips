@@ -13,15 +13,17 @@ Cada episodio es una carpeta con `guion.py` (texto, título, descripción, short
 
 ```bash
 sudo apt-get install -y ffmpeg libegl1 libgl1-mesa-dri libegl-mesa0 fonts-montserrat
-pip install piper-tts soundfile moderngl skia-python scipy pillow numpy
+pip install soundfile moderngl skia-python scipy pillow numpy          # animación y montaje
+pip install qwen-tts praat-parselmouth sherpa-onnx torch torchaudio     # voz (mejor en un entorno aparte)
 ```
 
-La voz es Piper `es_MX-claude-high` (licencia Apache 2.0), un archivo `.onnx` más su `.json`.
+La voz del canal es una voz creada por descripción (no pertenece a ninguna persona), guardada en `voz_nueva/referencia.wav` y clonada con Qwen3-TTS. `narrar.py` graba varias tomas por bloque, las transcribe, mide acento y melodía, elige la mejor y recorta las pausas.
 
 ## Producir un episodio
 
 ```bash
-./armar.sh ep02-cielo-negro /ruta/es_MX-claude-high.onnx   # voz, música, animación y montaje
+python narrar.py ep02-cielo-negro                          # voz (entorno de voz)
+./armar.sh ep02-cielo-negro                                # música, animación y montaje
 python publicar.py ep02-cielo-negro                        # miniatura, descripción y guion
 python cortos.py ep02-cielo-negro                          # los tres shorts
 ./verificar.sh ep02-cielo-negro                            # control de calidad

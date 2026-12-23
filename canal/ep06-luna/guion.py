@@ -92,9 +92,9 @@ ESCENAS=[
 ("huellas","Lo que dejamos allá","Huella en el polvo lunar, espejo y láser desde la Tierra, bandera; futuro regreso.",[
 "Queda una pregunta: ¿cómo sabemos con tanta precisión que la Luna se aleja? Porque dejamos un espejo.",
 "Los astronautas del Apolo once lo apoyaron en el suelo, en mil novecientos sesenta y nueve.",
-"Desde la Tierra se le dispara un láser. La luz va, rebota y vuelve en unos dos segundos y medio.",
+"Desde la Tierra se le dispara un láser. La luz va, rebota y vuelve en unos dos segundos y medio. Lo que tardas en decir: ahí está la Luna, aquí estoy yo.",
 "Con ese tiempo se calcula la distancia, casi al milímetro. Y el espejo sigue funcionando hoy, sin pilas ni mantenimiento, más de medio siglo después.",
-"A su lado siguen las huellas. Como no hay viento ni lluvia, pueden durar millones de años.",
+"A su lado siguen las huellas. Como no hay viento ni lluvia, pueden durar millones de años. Ninguna escultura hecha en la Tierra va a durar tanto.",
 "Solo doce personas caminaron por allí. Todas en la cara que vemos. Nadie, nunca, ha pisado la otra.",
 "Tal vez la primera persona que lo haga ya nació. Y tal vez, ahora mismo, está mirando este video.",
 ]),

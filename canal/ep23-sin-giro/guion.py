@@ -62,7 +62,7 @@ Un poco más rápido todavía, y el planeta empezaría a perder el mar.
 """)),
 ("reves","¿Y si girara al revés?","Sol que sale por el oeste; Sahara verde; Brasil desierto.",F("""
 ¿Y si girara a la misma velocidad, pero para el otro lado? Un grupo de científicos lo probó, en una computadora.
-El Sol saldría por el oeste. Pero eso sería lo de menos. Los vientos cambiarían de sentido. Y con ellos, la lluvia.
+El Sol saldría por el oeste. Pero eso sería lo de menos. Los vientos cambiarían de sentido. Y con ellos, la lluvia. Y donde cambia la lluvia, cambia todo lo que crece debajo.
 El Sahara se llenaría de verde. Y buena parte de Brasil, y el sur de Estados Unidos, se volverían un desierto.
 Misma Tierra. Mismos continentes. Mismo Sol. Solo cambiamos el sentido del giro, y cambia dónde crece un árbol, dónde llueve, y quizás hasta dónde habrían nacido las ciudades.
 """)),

@@ -27,9 +27,9 @@ Y la tercera es un soplete. En algunos puntos sube una columna muy caliente desd
 """)),
 ("burbujas","La gaseosa","Magma que sube con burbujas que crecen; botella cerrada y abierta; explosión.",F("""
 Ya tenemos roca derretida. Mientras está bajo tierra, se llama magma. Cuando sale, se llama lava.
-El magma es más liviano que la roca que lo rodea, así que sube. Como un corcho en el agua.
+El magma es más liviano que la roca que lo rodea, así que sube. Como un corcho en el agua. Despacio, a veces durante siglos, buscando cualquier grieta por donde pasar.
 Y lleva un secreto adentro: gas disuelto. Vapor de agua, sobre todo.
-En una gaseosa cerrada, tú no ves burbujas. El gas está ahí, escondido, porque la presión lo aplasta. Cuando destapas, la presión baja, y aparecen todas de golpe.
+En una gaseosa cerrada, tú no ves burbujas. El gas está ahí, escondido, porque la presión lo aplasta. Cuando destapas, la presión baja, y aparecen todas de golpe. Y si antes la agitaste, ya sabes cómo termina tu camisa.
 Al magma le pasa igual. A medida que sube, le nacen burbujas. Y crecen. Y empujan.
 La lava no sale porque sí. La escupe su propia espuma.
 """)),
