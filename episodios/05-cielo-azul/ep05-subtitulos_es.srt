@@ -1,0 +1,700 @@
+1
+00:00:00,810 --> 00:00:03,720
+Mira este cielo. Azul,
+inmenso, de lado a lado.
+
+2
+00:00:03,880 --> 00:00:06,040
+Ahora espera unas horas. El mismo aire, el
+
+3
+00:00:06,050 --> 00:00:08,440
+mismo Sol... y todo se
+vuelve naranja y rojo.
+
+4
+00:00:08,590 --> 00:00:11,090
+¿Qué pasó? Nadie pintó
+nada. Nadie cambió el aire.
+
+5
+00:00:11,240 --> 00:00:13,004
+Y aquí hay algo todavía más raro: si
+
+6
+00:00:13,014 --> 00:00:16,140
+llenas un frasco con aire, es
+completamente transparente.
+
+7
+00:00:16,290 --> 00:00:19,740
+Entonces, ¿de dónde sale el azul?
+¿Y por qué se convierte en rojo?
+
+8
+00:00:19,890 --> 00:00:21,934
+Hoy vas a entenderlo de
+una vez y para siempre.
+
+9
+00:00:21,944 --> 00:00:24,869
+Y además vas a poder fabricar
+un atardecer en tu cocina.
+
+10
+00:00:33,383 --> 00:00:37,353
+Empecemos por la luz del Sol. A simple
+vista parece blanca. Pero es una mezcla.
+
+11
+00:00:37,513 --> 00:00:41,378
+Hace más de trescientos años, Isaac Newton
+la hizo pasar por un trozo de vidrio, y
+
+12
+00:00:41,388 --> 00:00:42,973
+se abrió en todos los colores.
+
+13
+00:00:43,133 --> 00:00:46,369
+Rojo, naranja, amarillo,
+verde, azul y violeta. Lo
+
+14
+00:00:46,379 --> 00:00:48,683
+mismo que hace la lluvia
+cuando ves un arcoíris.
+
+15
+00:00:48,843 --> 00:00:51,713
+¿Y qué diferencia a un color
+de otro? El tamaño de su onda.
+
+16
+00:00:51,863 --> 00:00:54,107
+Piensa en las olas del
+mar. La luz roja es como
+
+17
+00:00:54,117 --> 00:00:57,303
+una ola larga y tranquila.
+La azul es corta y apretada.
+
+18
+00:00:57,453 --> 00:00:59,758
+Aunque la palabra larga
+aquí engaña: en el grosor
+
+19
+00:00:59,768 --> 00:01:02,253
+de un cabello entran unas
+cien ondas de luz roja.
+
+20
+00:01:02,413 --> 00:01:04,591
+Guarda esa imagen,
+porque todo lo que viene
+
+21
+00:01:04,601 --> 00:01:08,113
+depende de ella: rojo, onda
+larga. Azul, onda corta.
+
+22
+00:01:09,650 --> 00:01:13,477
+Ahora la luz llega a la Tierra y entra en
+la atmósfera. El aire parece vacío, pero
+
+23
+00:01:13,487 --> 00:01:15,490
+está repleto de moléculas diminutas.
+
+24
+00:01:15,640 --> 00:01:19,871
+Imagina un muelle con postes finos. Una
+ola larga pasa casi sin enterarse. En
+
+25
+00:01:19,881 --> 00:01:23,430
+cambio, las olitas cortas rebotan
+y salen para todos lados.
+
+26
+00:01:23,580 --> 00:01:27,490
+Con la luz pasa algo parecido. La roja
+atraviesa el aire casi en línea recta.
+
+27
+00:01:27,650 --> 00:01:29,828
+La azul, en cambio, se desvía una y otra
+
+28
+00:01:29,838 --> 00:01:33,130
+vez. Rebota de molécula en
+molécula, por todo el cielo.
+
+29
+00:01:33,290 --> 00:01:35,270
+La diferencia es enorme: la luz azul se
+
+30
+00:01:35,280 --> 00:01:37,670
+desparrama unas cuatro
+veces más que la roja.
+
+31
+00:01:37,820 --> 00:01:40,311
+Por eso, cuando miras hacia
+cualquier parte del cielo,
+
+32
+00:01:40,321 --> 00:01:42,550
+lejos del Sol, te llega
+luz azul desde ahí.
+
+33
+00:01:42,700 --> 00:01:46,748
+El cielo no está pintado de azul. Es luz
+del Sol que se perdió en el camino y te
+
+34
+00:01:46,758 --> 00:01:48,240
+llega desde todas partes.
+
+35
+00:01:48,390 --> 00:01:50,439
+A esto se lo llama
+dispersión de Rayleigh, por
+
+36
+00:01:50,449 --> 00:01:53,200
+el físico inglés que lo explicó
+en el siglo diecinueve.
+
+37
+00:01:54,750 --> 00:01:57,570
+Si estuviste atento, quizás
+ya encontraste el problema.
+
+38
+00:01:57,720 --> 00:02:01,613
+El violeta tiene una onda todavía más
+corta que el azul. Se desparrama aún más.
+
+39
+00:02:01,623 --> 00:02:04,010
+Entonces, ¿el cielo no
+debería ser violeta?
+
+40
+00:02:04,160 --> 00:02:07,130
+Es una pregunta excelente, y la
+respuesta está en dos lugares.
+
+41
+00:02:07,290 --> 00:02:11,635
+El primero es el Sol: nos manda bastante
+menos luz violeta que azul, y una parte se
+
+42
+00:02:11,645 --> 00:02:13,270
+pierde en lo alto de la atmósfera.
+
+43
+00:02:13,420 --> 00:02:15,603
+El segundo son tus ojos.
+Vemos los colores con
+
+44
+00:02:15,613 --> 00:02:18,880
+tres tipos de sensores, y son
+poco sensibles al violeta.
+
+45
+00:02:19,030 --> 00:02:22,960
+Tu cerebro suma toda esa mezcla, y el
+resultado que te muestra es celeste.
+
+46
+00:02:23,120 --> 00:02:24,614
+O sea que el color del cielo no está
+
+47
+00:02:24,624 --> 00:02:27,450
+solo allá arriba. También se
+fabrica dentro de tu cabeza.
+
+48
+00:02:27,609 --> 00:02:31,650
+Un ave, que ve luz ultravioleta, seguramente
+ve un cielo muy distinto al tuyo.
+
+49
+00:02:33,226 --> 00:02:35,326
+Hagamos otra prueba. Si
+el azul viene del aire,
+
+50
+00:02:35,336 --> 00:02:37,766
+¿qué pasa si subimos hasta
+donde casi no hay aire?
+
+51
+00:02:37,926 --> 00:02:41,776
+Sube a una montaña alta. El cielo ya
+se ve más oscuro, de un azul profundo.
+
+52
+00:02:41,936 --> 00:02:46,057
+Sigue subiendo, en un globo, hasta treinta
+kilómetros. Debajo de ti quedó casi todo
+
+53
+00:02:46,067 --> 00:02:49,616
+el aire. Y arriba, el cielo es
+negro, ¡aunque sea pleno mediodía!
+
+54
+00:02:49,776 --> 00:02:53,659
+Los astronautas que caminaron por la Luna
+vieron lo mismo: el suelo brillante, el
+
+55
+00:02:53,669 --> 00:02:56,136
+Sol encendido, y un cielo
+negro como la tinta.
+
+56
+00:02:56,296 --> 00:02:58,650
+Sin aire no hay nada que
+reparta la luz. El cielo
+
+57
+00:02:58,660 --> 00:03:01,966
+azul no es un techo: es una
+capa finita, pegada al suelo.
+
+58
+00:03:02,126 --> 00:03:05,965
+Si la Tierra fuera una manzana, el aire que
+la rodea sería casi tan delgado como la
+
+59
+00:03:05,975 --> 00:03:08,110
+cáscara. Y en esa cáscara caben todas las
+
+60
+00:03:08,120 --> 00:03:10,646
+nubes, todas las aves
+y todas las tormentas.
+
+61
+00:03:12,183 --> 00:03:13,687
+¿Y se puede medir lo azul que está el
+
+62
+00:03:13,697 --> 00:03:16,723
+cielo? Alguien lo hizo, hace
+más de doscientos años.
+
+63
+00:03:16,903 --> 00:03:20,725
+Se llamaba Horace de Saussure. Pintó
+tarjetas de papel con todos los tonos, del
+
+64
+00:03:20,735 --> 00:03:23,403
+blanco al azul casi negro,
+y las puso en una rueda.
+
+65
+00:03:23,563 --> 00:03:25,938
+Luego la levantaba contra
+el cielo, y buscaba cuál
+
+66
+00:03:25,948 --> 00:03:28,573
+coincidía. Como cuando eliges
+la pintura para una pared.
+
+67
+00:03:28,723 --> 00:03:32,770
+Se la llevó hasta la cima del Mont Blanc,
+a casi cinco mil metros. Y arriba, el
+
+68
+00:03:32,780 --> 00:03:34,963
+cielo era mucho más
+oscuro que en el valle.
+
+69
+00:03:35,113 --> 00:03:37,959
+Todavía no sabía por qué. Pero
+sospechó algo muy cierto:
+
+70
+00:03:37,969 --> 00:03:40,433
+el color depende de lo que
+hay flotando en el aire.
+
+71
+00:03:40,583 --> 00:03:44,619
+Pruébalo tú. Después de una buena lluvia,
+el cielo queda de un azul intenso, porque
+
+72
+00:03:44,629 --> 00:03:45,953
+el agua se llevó el polvo.
+
+73
+00:03:46,113 --> 00:03:50,191
+Y un día de humo o de mucha humedad, se pone
+blancuzco. El azul del cielo también te
+
+74
+00:03:50,201 --> 00:03:51,743
+cuenta qué estás respirando.
+
+75
+00:03:53,293 --> 00:03:56,773
+Vamos con el atardecer. El aire es el
+mismo. Lo que cambia es el camino.
+
+76
+00:03:56,933 --> 00:04:00,843
+Al mediodía, la luz cae casi en
+vertical y cruza una capa fina de aire.
+
+77
+00:04:01,003 --> 00:04:04,205
+Pero cuando el Sol está en el horizonte,
+la luz entra de costado. Tiene que
+
+78
+00:04:04,215 --> 00:04:06,403
+atravesar casi cuarenta veces más aire.
+
+79
+00:04:06,563 --> 00:04:08,297
+Y en ese viaje tan largo, el azul se
+
+80
+00:04:08,307 --> 00:04:11,353
+va quedando por el camino,
+desparramado en todas direcciones.
+
+81
+00:04:11,503 --> 00:04:15,449
+Cuando la luz por fin llega a tus ojos, el
+azul ya casi no está. Solo quedan los que
+
+82
+00:04:15,459 --> 00:04:18,063
+saben ir en línea recta:
+el naranja y el rojo.
+
+83
+00:04:18,213 --> 00:04:21,839
+Y aquí viene una idea hermosa: el azul que
+le falta a tu atardecer está pintando el
+
+84
+00:04:21,849 --> 00:04:24,753
+cielo de día de otras personas,
+un poco más al oeste.
+
+85
+00:04:24,903 --> 00:04:28,243
+Tu atardecer rojo y su cielo azul
+son dos mitades de la misma luz.
+
+86
+00:04:29,783 --> 00:04:33,763
+¿Y por qué algunos atardeceres son
+inolvidables, y otros pasan sin pena ni gloria?
+
+87
+00:04:33,913 --> 00:04:36,178
+Depende de lo que flota
+en el aire. El polvo,
+
+88
+00:04:36,188 --> 00:04:38,453
+el humo y la sal del
+mar cambian la mezcla.
+
+89
+00:04:38,603 --> 00:04:42,688
+En mil ochocientos ochenta y tres explotó
+el volcán Krakatoa, en Indonesia. Lanzó
+
+90
+00:04:42,698 --> 00:04:44,711
+tanta ceniza que los
+atardeceres se volvieron
+
+91
+00:04:44,721 --> 00:04:46,963
+rojos en todo el planeta, durante meses.
+
+92
+00:04:47,113 --> 00:04:49,222
+En algunas ciudades
+llamaron a los bomberos,
+
+93
+00:04:49,232 --> 00:04:51,903
+porque creían que el horizonte
+se estaba incendiando.
+
+94
+00:04:52,053 --> 00:04:56,164
+Y ese mismo truco pinta la Luna. En un
+eclipse total, la Tierra le tapa el Sol, pero
+
+95
+00:04:56,174 --> 00:04:59,583
+un poco de luz roja se dobla a
+través de nuestro aire y la alcanza.
+
+96
+00:04:59,733 --> 00:05:03,487
+O sea que cuando ves una Luna roja, estás
+viendo todos los atardeceres del mundo,
+
+97
+00:05:03,497 --> 00:05:05,403
+proyectados al mismo tiempo sobre ella.
+
+98
+00:05:06,609 --> 00:05:10,725
+Si esa idea te gustó tanto como a mí, dale
+me gusta, compártela con alguien que ame
+
+99
+00:05:10,736 --> 00:05:13,819
+los atardeceres y suscríbete.
+Ahora, a la cocina.
+
+100
+00:05:15,526 --> 00:05:17,606
+Llena un vaso grande y
+transparente con agua,
+
+101
+00:05:17,616 --> 00:05:19,946
+y agrégale unas gotas de leche. Muy pocas.
+
+102
+00:05:20,096 --> 00:05:23,586
+Apaga la luz, y alumbra el vaso con la
+linterna del teléfono desde un costado.
+
+103
+00:05:23,746 --> 00:05:27,696
+Si lo miras de lado, el agua se ve
+apenas azulada. Es tu cielo de mediodía.
+
+104
+00:05:27,856 --> 00:05:29,874
+Y si miras la linterna
+a través del vaso, la
+
+105
+00:05:29,884 --> 00:05:33,036
+luz se ve amarilla o anaranjada.
+Es tu propio atardecer.
+
+106
+00:05:33,186 --> 00:05:36,956
+Las partículas de la leche hacen el mismo
+trabajo que las moléculas del aire.
+
+107
+00:05:37,106 --> 00:05:40,986
+¿Y si agregas demasiada leche? Todo se
+vuelve blanco. Y eso explica las nubes.
+
+108
+00:05:41,146 --> 00:05:45,090
+Sus gotitas son mucho más grandes que una
+onda de luz, y desvían todos los colores
+
+109
+00:05:45,100 --> 00:05:47,006
+por igual. Todos juntos dan blanco.
+
+110
+00:05:47,166 --> 00:05:51,346
+Y cuando una nube es muy gruesa, la luz
+casi no llega abajo. Por eso se ve gris.
+
+111
+00:05:52,893 --> 00:05:55,028
+Este juego de luces está por todas partes,
+
+112
+00:05:55,038 --> 00:05:57,463
+aunque no lo sepas.
+Empecemos por los ojos.
+
+113
+00:05:57,613 --> 00:06:01,300
+En un ojo azul no hay ni una gota de pintura
+azul. Lo que hay son fibras diminutas
+
+114
+00:06:01,310 --> 00:06:03,353
+que reparten la luz, igual que el aire.
+
+115
+00:06:03,503 --> 00:06:07,303
+Es decir que quien tiene ojos azules,
+lleva un pedacito de cielo en la cara.
+
+116
+00:06:07,463 --> 00:06:11,725
+Con las alas de algunas mariposas pasa algo
+parecido. Si pudieras molerlas, el polvo
+
+117
+00:06:11,735 --> 00:06:14,703
+sería marrón. El azul nace
+de su forma, no de un color.
+
+118
+00:06:14,853 --> 00:06:18,985
+¿Y el mar? Ese es otro truco. El agua se
+traga la luz roja y deja pasar la azul. En
+
+119
+00:06:18,995 --> 00:06:21,963
+un vaso no lo notas, pero en
+metros y metros de agua, sí.
+
+120
+00:06:22,113 --> 00:06:26,243
+Por eso, a veinte metros de profundidad,
+una manzana roja se vería casi negra.
+
+121
+00:06:26,403 --> 00:06:30,425
+Así que el azul más famoso del mundo, el
+del cielo, el del mar y el de unos ojos,
+
+122
+00:06:30,435 --> 00:06:33,103
+casi nunca es un color
+guardado. Es luz jugando.
+
+123
+00:06:34,650 --> 00:06:38,259
+Y para terminar, viajemos a un lugar
+donde todo ocurre al revés: Marte.
+
+124
+00:06:38,419 --> 00:06:42,196
+Allí el aire es finísimo, pero está lleno
+de polvo rojizo. De día, el cielo se ve de
+
+125
+00:06:42,207 --> 00:06:43,729
+un color parecido al caramelo.
+
+126
+00:06:43,880 --> 00:06:47,260
+Pero al atardecer, alrededor del
+Sol aparece un resplandor azul.
+
+127
+00:06:47,419 --> 00:06:51,337
+Los granitos de polvo tienen el tamaño
+justo para dejar pasar la luz azul hacia
+
+128
+00:06:51,347 --> 00:06:53,349
+adelante, y desparramar la roja.
+
+129
+00:06:53,510 --> 00:06:57,607
+Los robots que enviamos lo han fotografiado
+varias veces. Un Sol pequeño, frío,
+
+130
+00:06:57,617 --> 00:06:59,380
+hundiéndose en un cielo azulado.
+
+131
+00:06:59,539 --> 00:07:01,513
+En la Tierra, días azules y atardeceres
+
+132
+00:07:01,524 --> 00:07:04,569
+rojos. En Marte, días rojizos
+y atardeceres azules.
+
+133
+00:07:04,719 --> 00:07:08,106
+El color de un cielo cuenta de qué está
+hecho su aire. Y con esa misma idea, los
+
+134
+00:07:08,116 --> 00:07:10,739
+astrónomos estudian mundos a
+los que nunca vamos a llegar.
+
+135
+00:07:12,294 --> 00:07:13,433
+Hagamos un repaso.
+
+136
+00:07:13,593 --> 00:07:15,287
+Uno. La luz del Sol es una mezcla de
+
+137
+00:07:15,297 --> 00:07:18,103
+colores, y cada color es una
+onda de distinto tamaño.
+
+138
+00:07:18,253 --> 00:07:22,313
+Dos. El aire desparrama mucho más la luz
+azul. Por eso te llega desde todo el cielo.
+
+139
+00:07:22,473 --> 00:07:25,574
+Y tres. Al atardecer la luz
+cruza muchísimo más aire,
+
+140
+00:07:25,584 --> 00:07:28,193
+el azul se pierde en el
+camino, y queda el rojo.
+
+141
+00:07:28,353 --> 00:07:32,436
+La próxima vez que veas una puesta de Sol,
+acuérdate de que alguien, en otro lugar,
+
+142
+00:07:32,446 --> 00:07:34,773
+está disfrutando del
+azul que a ti te falta.
+
+143
+00:07:34,933 --> 00:07:39,110
+Si te gustó, dale me gusta, compártelo y
+suscríbete. Y cuéntanos: ¿dónde viste el
+
+144
+00:07:39,120 --> 00:07:40,803
+atardecer más lindo de tu vida?
+
+145
+00:07:40,953 --> 00:07:44,559
+En el próximo episodio: ¿por qué la Luna
+siempre nos muestra la misma cara? Hasta
+
+146
+00:07:44,569 --> 00:07:47,013
+entonces. Y recuerda: ahora lo sabes.
