@@ -167,3 +167,27 @@ def espiral(c,x,y,R,t,a=1.,ojo=.07,s=-1,fl=1.,vel=.35):
 def bruma(c,x,y,r,co,a):
     """Bocanada de nube con borde difuso."""
     p=pin(co,a);p.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle,r*.35));c.drawCircle(x,y,r,p)
+def aurora(c,t,a=1.,y=560.,alto=430.,x0=-60.,x1=1980.,n=3,fuerza=1.,cols=None,rosa=.5,sem=0.,paso=9.):
+    """Cortinas de aurora: verde abajo, rojo-violeta arriba, pliegues que ondulan. y = borde inferior medio."""
+    if a<=.004:return
+    ve,al,ro=cols or ((70,255,150),(60,200,190),(200,60,130))
+    for k in range(n):
+        s=sem+k*2.7;w=t*(.22+.05*k)*(.6+.8*fuerza);x=x0
+        while x<x1:
+            u=x*.0021+s;f=math.sin(u*2.1+w)+.55*math.sin(u*4.7-w*1.4)+.3*math.sin(u*11+w*2.1);yb=y-k*70+f*62
+            i=(.55+.45*math.sin(u*3.1-w*1.1+k))*(.62+.38*math.sin(x*.045+f*5+t*1.7*fuerza+k));i=max(0,i)*a*(.75-.15*k)*(.45+.55*min(1,fuerza))
+            if i>.01:
+                h=alto*(.75+.3*math.sin(u*5.3+w*.7))*(.8+.2*math.sin(x*.09+t*2));xx=x+f*22;p=pin(BL);p.setBlendMode(skia.BlendMode.kPlus)
+                p.setShader(skia.GradientShader.MakeLinear([skia.Point(xx,yb+26),skia.Point(xx,yb-h)],[col((255,90,170),0),col((255,110,180),i*rosa),col(ve,i),col(al,i*.42),col(ro,i*.20),col(ro,0)],[0,.045,.13,.42,.74,1]));c.drawRect(skia.Rect.MakeLTRB(xx,yb-h,xx+paso+1.5,yb+26),p)
+            x+=paso
+def cohete(c,x,y,e,a,t,f=1.,ang=0.):
+    """Nave aerodinámica hacia la derecha, con llama de intensidad f."""
+    if a<=.004:return
+    c.saveLayer(None,pin(BL,a));c.translate(x,y);c.rotate(ang);c.scale(e,e)
+    if f>0:
+        L=(150+26*math.sin(t*37)+16*math.sin(t*61))*f;resplandor(c,-150-L*.3,0,120+L*.5,(255,150,60),.55*f);relleno(c,ruta([(-138,-26),(-170-L*.4,-34,-150-L,0),(-170-L*.4,34,-138,26)]),(255,190,90),(255,110,50),.95,-30,30);relleno(c,ruta([(-138,-13),(-160-L*.2,-16,-146-L*.55,0),(-160-L*.2,16,-138,13)]),BL,(255,240,190),1,-14,14)
+    forma(c,[(-120,-40),(-60,-44),(-96,-112),(-150,-118)],CO,(150,50,50));forma(c,[(-120,40),(-60,44),(-96,112),(-150,118)],(200,76,70),(120,40,40));forma(c,[(-142,-30),(-116,-40),(-116,40),(-142,30)],(110,116,136),(56,60,78))
+    relleno(c,ruta([(-120,-42),(-20,-66,60,-52),(130,-38,178,0),(130,38,60,52),(-20,66,-120,42)]),(248,250,255),(140,150,178),1,-58,58);relleno(c,ruta([(92,-44),(140,-30,178,0),(140,30,92,44),(108,0,92,-44)]),CO,(160,56,54),1,-44,44)
+    for X in(-64,-6,52):circ(c,X,-4,19,(90,100,126));circ(c,X,-4,14,(130,215,255));circ(c,X-4,-9,4,BL,.9)
+    forma(c,[(-110,-5),(-20,-2),(-20,8),(-110,10)],(190,70,66),None,0)
+    c.restore()
