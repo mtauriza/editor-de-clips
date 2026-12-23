@@ -11,13 +11,17 @@ El aire es transparente, pero el cielo es azul. Y con el mismo aire, el atardece
 
 CAPÍTULOS
 0:00 Dos cielos, un mismo aire
-0:49 La luz blanca esconde un secreto
-1:46 El aire juega con la luz
-2:54 ¿Y por qué no es violeta?
-3:54 Un camino mucho más largo
-5:03 Un atardecer en tu cocina
-6:02 Un atardecer azul
-7:00 Lo que nos llevamos
+0:32 La luz blanca esconde un secreto
+1:08 El aire juega con la luz
+1:54 ¿Y por qué no es violeta?
+2:32 Dónde se acaba el azul
+3:11 El medidor de azules
+3:52 Un camino mucho más largo
+4:29 Los mejores atardeceres
+5:14 Un atardecer en tu cocina
+5:52 El azul que no es azul
+6:33 Un atardecer azul
+7:11 Lo que nos llevamos
 
 SOBRE ESTE VIDEO
 Animaciones originales, hechas para explicar: los tamaños y las distancias no siempre están a escala.
