@@ -1,5 +1,0 @@
-"""Prueba de la voz nueva: solo el short 1 del episodio 1."""
-PAUSA=.2
-ESCENAS=[("espagueti","Te conviertes en espagueti","",['Caes con los pies por delante hacia un agujero negro pequeño, de unas diez veces la masa del Sol.', 'Al principio no sientes nada. Estás en caída libre, flotando, ¡igual que un astronauta en órbita!', 'Pero tus pies están un poco más cerca del agujero que tu cabeza. Y aquí, un poco... es muchísimo.', 'La gravedad tira de tus pies con más fuerza que de tu cabeza. ¡Y la diferencia crece a cada instante!', 'Es como si dos gigantes te agarraran de los tobillos y de los hombros, y tiraran en direcciones opuestas.', 'Primero te estiras un poco. Después, ¡demasiado! Y al mismo tiempo te comprimes por los costados.', 'Los físicos le pusieron un nombre muy serio a este proceso: espaguetización. Sí, ¡por los espaguetis!', 'Con un agujero negro de este tamaño, no llegarías entero ni a la frontera.', 'El final te alcanzaría miles de kilómetros antes.'])]
-SFX=[("espagueti",6,.62,"brillo")]
-SHORTS=[("espagueti",0,8,"Así te estiraría un agujero negro")]
