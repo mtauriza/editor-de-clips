@@ -76,7 +76,7 @@ def platano(m,t,q):
     if n<=0:c=cocina(m,t);c.drawOval(skia.Rect.MakeLTRB(560,740,1360,900),pin((240,242,248)));platano_(c,960,680,1.5,0);manz(c,1230,700,80)
     elif n==1:
         c=fondo(m,t,(90,74,40),(30,22,18),30,AM);platano_(c,520,520,1.5,-8);k=A(1,.15);circ(c,1300,500,330,(26,24,40),k);circ(c,1300,500,330,AM,k,8,10);linea(c,640,520,980,440,AM,.6*k,5,0,[14,12]);j=t*7 if t>q(1,.3) else 0;g=q(1,.78);[nucleo(c,1300+(i%4-1.5)*125,360+(i//4)*130,8,9,10,k,i,t,3 if (i==5 and t>q(1,.35)) else 0) for i in range(12) if abs((i//4)-1)*1+abs((i%4)-1.5)<2.6];texto(c,"potasio",1300,900,50,AM,k,"Bold");u=t-g;(u>0 and (destello(c,1237,490,u,120),part(c,1237+u*260,490-u*160,26,True)));rot(c,"¡un positrón!",1620,170,A(1,.8),52,AN)
-    elif n==2:c=cocina(m,t);platano_(c,560,650,1.4);reloj(c,1360,420,230,R(2,0,2,1)*4500*1.,AM,1);dato(c,"cada 75 min","un positrón",1360,800,A(2,.35),76,AN)
+    elif n==2:c=cocina(m,t);platano_(c,560,650,1.4);hora(c,1360,420,230,8+1.25*R(2,0,2,1),AM,1);dato(c,"cada 75 min","un positrón",1360,800,A(2,.35),76,AN)
     elif n==3:
         c=fondo(m,t,(110,90,40),(40,28,18),0,AM);[circ(c,(i*293)%1920,(i*197)%1080,60+(i*37)%50,(255,224,110),.12) for i in range(26)];g=q(3,.55);u=t-g;k=min(1,max(0,(t-T[3])/(g-T[3])));z=lerp(0,1,k)
         [part(c,X,Y,34) for X,Y in((420,300),(560,860),(1500,260),(1620,800))]

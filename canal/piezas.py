@@ -191,3 +191,10 @@ def cohete(c,x,y,e,a,t,f=1.,ang=0.):
     for X in(-64,-6,52):circ(c,X,-4,19,(90,100,126));circ(c,X,-4,14,(130,215,255));circ(c,X-4,-9,4,BL,.9)
     forma(c,[(-110,-5),(-20,-2),(-20,8),(-110,10)],(190,70,66),None,0)
     c.restore()
+def hora(c,x,y,r,h,co=AM,a=1.):
+    """Reloj que marca la hora h (decimal)."""
+    if a<=.004:return
+    circ(c,x,y,r,(8,13,26),a*.94);circ(c,x,y,r,co,a,5,9)
+    for i in range(12):q=i*PI/6;linea(c,x+math.sin(q)*r*.76,y-math.cos(q)*r*.76,x+math.sin(q)*r*.88,y-math.cos(q)*r*.88,BL,a*.8,5 if i%3==0 else 3)
+    for q,l,w,cc in((h/12*2*PI,.46,9,BL),(h%1*2*PI,.7,6,co)):linea(c,x,y,x+math.sin(q)*r*l,y-math.cos(q)*r*l,cc,a,w)
+    circ(c,x,y,8,co,a)
