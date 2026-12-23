@@ -16,7 +16,7 @@ ESCENAS=[
 "Porque la presión aumenta con la profundidad. Es lo que sientes en los oídos cuando buceas.",
 "Entonces, el agua aprieta más la parte de abajo de un objeto que la de arriba.",
 "La diferencia entre los dos empujones siempre apunta hacia arriba. Eso se llama empuje, o fuerza de flotación.",
-"Por eso en el agua te sientes tan liviano, y puedes levantar a un amigo con un solo brazo.",
+"Por eso en el agua te sientes tan liviano, y puedes levantar a un amigo con un solo brazo. Tu cuerpo no perdió ni un gramo. Es el agua, que está cargando casi todo tu peso por ti.",
 ]),
 ("arquimedes","La bañera más famosa","Bañera que desborda; corona; balanza que compara el peso con el agua desplazada.",[
 "Vamos con el hombre de la bañera: Arquímedes, que vivió en la ciudad de Siracusa.",
@@ -53,7 +53,7 @@ ESCENAS=[
 ("barcos","Cuánto puede cargar un barco","Barco que se carga y baja; línea de carga; agujero que lo inunda; submarino.",[
 "¿Y si cargamos el barco? Pesa más, así que baja un poco, aparta más agua, y encuentra un nuevo equilibrio.",
 "Pero hay un límite. Por eso los barcos llevan una marca pintada en el costado, que indica hasta dónde se puede cargar.",
-"Se hizo obligatoria en Inglaterra en el siglo diecinueve, porque muchos dueños los cargaban de más, y los marineros morían.",
+"Se hizo obligatoria en Inglaterra en el siglo diecinueve, porque muchos dueños los cargaban de más, y los marineros morían. Una simple raya de pintura salvó miles de vidas.",
 "¿Y por qué se hunde un barco con un agujero? Porque el agua entra y reemplaza al aire.",
 "Deja de ser un cuenco lleno de aire, y se convierte en un pedazo de metal lleno de agua.",
 "Los submarinos usan justamente ese truco. Para bajar, llenan unos tanques con agua de mar.",
@@ -82,7 +82,7 @@ ESCENAS=[
 ]),
 ("lava","El barco que desapareció sin olas","Burbujas de gas reducen la densidad del agua; piscina de mercurio con bala de cañón flotando; densidades apiladas en un vaso.",[
 "Hasta aquí hablamos de agua. ¿Y si cambiamos el líquido?",
-"En el mercurio, que es un metal líquido, ¡flota hasta una bala de cañón! Porque el mercurio pesa casi el doble que el hierro.",
+"En el mercurio, que es un metal líquido, ¡flota hasta una bala de cañón! Porque el mercurio pesa casi el doble que el hierro. Para una bala de hierro, un balde de mercurio es como un colchón.",
 "Puedes ver esta pelea en tu cocina. Echa en un vaso miel, después agua, y después aceite, con mucho cuidado.",
 "No se mezclan: se ordenan solos, el más pesado abajo y el más ligero arriba. ¡Un arcoíris de líquidos! Y puedes dejarlo toda la tarde en la mesa: no se van a desordenar.",
 "Ahora suelta una uva, un tapón de plástico y un trozo de corcho. Cada cosa baja hasta encontrar su piso, y ahí se queda.",
@@ -94,7 +94,7 @@ ESCENAS=[
 "El hielo flota porque, al congelarse, el agua se expande. Es un poco más liviana que la misma cantidad de agua líquida.",
 "Pero solo un poco. Por eso, de un iceberg vemos apenas la punta. Casi el noventa por ciento está abajo.",
 "Y menos mal que flota. Si el hielo se hundiera, los lagos se congelarían desde el fondo, y muchos peces no sobrevivirían al invierno.",
-"El agua salada pesa más que la dulce, y empuja más. En el mar Muerto puedes flotar leyendo un libro.",
+"El agua salada pesa más que la dulce, y empuja más. En el mar Muerto puedes flotar leyendo un libro. Tiene casi diez veces más sal que un mar común, y hundirse ahí cuesta trabajo.",
 "Los peces tienen una bolsita de gas en el cuerpo. La inflan o la desinflan, y así suben y bajan sin esfuerzo.",
 "Y el aire también empuja. Un globo aerostático flota en el aire igual que un barco en el agua.",
 "Porque el aire caliente de adentro pesa menos que el aire frío que aparta.",
