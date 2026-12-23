@@ -53,6 +53,19 @@ También el clima. El giro tuerce los vientos. Por eso los huracanes dan vueltas
 Y un mito, ya que estamos. El agua del baño no gira al revés en el otro hemisferio. El lavabo es demasiado chico, y el efecto es demasiado débil. Depende de la forma del lavabo.
 Lo siento. Era una linda historia.
 """)),
+("rapido","¿Y si girara más rápido?","Persona en balanza en polo y ecuador; Tierra acelerando; personas flotando; cohete desde el ecuador.",F("""
+¿Y si fuera al revés? ¿Si girara cada vez más rápido?
+El giro intenta lanzarte hacia afuera, como en un carrusel. Hoy es muy poquito. Pero se nota: si pesas cien kilos en el polo, en el ecuador la balanza marca medio kilo menos. La dieta más cara del mundo.
+Por eso, los cohetes se lanzan lo más cerca posible del ecuador. El planeta les regala el primer empujón.
+Pero si la Tierra girara diecisiete veces más rápido, el día duraría una hora y veinticuatro minutos. Y en el ecuador, no pesarías nada. Darías un saltito, y te quedarías flotando.
+Un poco más rápido todavía, y el planeta empezaría a perder el mar.
+""")),
+("reves","¿Y si girara al revés?","Sol que sale por el oeste; Sahara verde; Brasil desierto.",F("""
+¿Y si girara a la misma velocidad, pero para el otro lado? Un grupo de científicos lo probó, en una computadora.
+El Sol saldría por el oeste. Pero eso sería lo de menos. Los vientos cambiarían de sentido. Y con ellos, la lluvia.
+El Sahara se llenaría de verde. Y buena parte de Brasil, y el sur de Estados Unidos, se volverían un desierto.
+Misma Tierra. Mismos continentes. Mismo Sol. Solo cambiamos el sentido del giro, y cambia dónde crece un árbol, dónde llueve, y quizás hasta dónde habrían nacido las ciudades.
+""")),
 ("pendulo","Cómo se demostró","Péndulo de Foucault en París; dibuja en la arena; el plano gira; en el polo 24 horas.",F("""
 ¿Y cómo sabemos que gira, si no se siente? En mil ochocientos cincuenta y uno, un francés llamado Foucault lo mostró de la forma más elegante posible.
 Colgó una bola de veintiocho kilos, de un cable altísimo, dentro de un edificio en París. Y la dejó balancearse.
