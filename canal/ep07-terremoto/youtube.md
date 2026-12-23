@@ -13,13 +13,17 @@ Importante: sigue siempre las indicaciones de protección civil de tu zona.
 
 CAPÍTULOS
 0:00 El suelo que no era firme
-0:41 Vives sobre una balsa
-1:42 La regla que se dobla
-2:34 Un aviso escondido
-3:51 Un número que engaña
-4:49 ¿Dónde tiembla más?
-5:58 ¿Se puede predecir?
-7:03 Lo que nos llevamos
+0:29 Vives sobre una balsa
+1:07 Un viaje al centro
+1:50 La regla que se dobla
+2:23 Un aviso escondido
+3:12 Un número que engaña
+3:48 Temblores fuera de casa
+4:22 ¿Dónde tiembla más?
+5:04 Lo que construyen los terremotos
+5:49 El secreto de los edificios que bailan
+6:44 ¿Se puede predecir?
+7:25 Lo que nos llevamos
 
 SOBRE ESTE VIDEO
 Animaciones originales, hechas para explicar: los tamaños y las distancias no siempre están a escala.

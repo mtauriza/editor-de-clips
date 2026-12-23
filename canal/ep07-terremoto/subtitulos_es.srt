@@ -1,472 +1,731 @@
 1
-00:00:01,400 --> 00:00:05,884
+00:00:00,810 --> 00:00:04,070
 Hay algo en lo que confías todos
 los días sin pensarlo: el suelo.
 
 2
-00:00:06,834 --> 00:00:11,670
+00:00:04,229 --> 00:00:07,570
 Es lo más firme que conocemos.
 Hasta que un día, deja de serlo.
 
 3
-00:00:12,620 --> 00:00:17,300
+00:00:07,729 --> 00:00:11,310
 En unos segundos, una ciudad entera
 se sacude como si fuera de juguete.
 
 4
-00:00:18,250 --> 00:00:20,895
+00:00:11,459 --> 00:00:13,043
 ¿De dónde sale una fuerza capaz de mover
 
 5
-00:00:20,895 --> 00:00:24,134
+00:00:13,053 --> 00:00:15,659
 montañas? ¿Y por qué nadie
 puede avisarnos antes?
 
 6
-00:00:25,084 --> 00:00:30,389
+00:00:15,809 --> 00:00:19,203
 Hoy vamos a bajar varios kilómetros por
 debajo de tus pies, para ver qué pasa ahí en
 
 7
-00:00:30,389 --> 00:00:33,168
+00:00:19,212 --> 00:00:21,479
 el momento exacto en
 que la Tierra se rompe.
 
 8
-00:00:42,933 --> 00:00:45,935
+00:00:29,983 --> 00:00:31,928
 Empecemos por una sorpresa: el piso donde
 
 9
-00:00:45,935 --> 00:00:49,084
+00:00:31,938 --> 00:00:34,323
 estás parado se está
 moviendo. Ahora mismo.
 
 10
-00:00:50,034 --> 00:00:55,352
+00:00:34,483 --> 00:00:37,879
 La capa de afuera de la Tierra no es una
 pieza entera. Está partida en grandes
 
 11
-00:00:55,352 --> 00:00:58,760
+00:00:37,889 --> 00:00:40,353
 trozos, como la cáscara de
 un huevo duro golpeado.
 
 12
-00:00:59,710 --> 00:01:03,541
+00:00:40,503 --> 00:00:43,168
 Esos trozos se llaman placas
 tectónicas, y encima de
 
 13
-00:01:03,541 --> 00:01:07,150
+00:00:43,178 --> 00:00:46,083
 ellas van los continentes,
 los océanos y tu casa.
 
 14
-00:01:08,100 --> 00:01:14,623
+00:00:46,233 --> 00:00:50,006
 Debajo hay roca tan caliente que, aunque
 es sólida, fluye muy despacio, como una
 
 15
-00:01:14,623 --> 00:01:17,885
+00:00:50,016 --> 00:00:52,303
 masilla. Y las placas viajan sobre ella.
 
 16
-00:01:18,835 --> 00:01:24,817
+00:00:52,463 --> 00:00:56,723
 Se mueven apenas unos centímetros por año.
 Es el mismo ritmo al que crecen tus uñas.
 
 17
-00:01:25,767 --> 00:01:31,846
+00:00:56,883 --> 00:01:01,073
 Parece ridículo. Pero dale cien millones
 de años, y puedes abrir un océano entero.
 
 18
-00:01:32,796 --> 00:01:36,573
+00:01:01,223 --> 00:01:03,372
 Así se separaron África
 y Sudamérica. Mira un
 
 19
-00:01:36,573 --> 00:01:41,020
+00:01:03,382 --> 00:01:06,393
 mapa: todavía encajan como
 piezas de un rompecabezas.
 
 20
-00:01:43,866 --> 00:01:48,305
+00:01:07,950 --> 00:01:11,716
+¿Y cómo sabemos lo que hay ahí abajo, si
+nadie ha ido? El pozo más profundo que
+
+21
+00:01:11,726 --> 00:01:14,750
+hemos hecho está en Rusia, y
+apenas pasa los doce kilómetros.
+
+22
+00:01:14,910 --> 00:01:18,811
+Suena a mucho. Pero hasta el centro hay
+más de seis mil trescientos. Si la Tierra
+
+23
+00:01:18,821 --> 00:01:22,090
+fuera una manzana, ni siquiera
+habríamos atravesado la cáscara.
+
+24
+00:01:22,250 --> 00:01:26,086
+Lo curioso es que la respuesta nos la
+dieron los propios terremotos. Sus ondas
+
+25
+00:01:26,096 --> 00:01:28,740
+cruzan el planeta entero,
+y salen por el otro lado.
+
+26
+00:01:28,890 --> 00:01:33,017
+En el camino se doblan, rebotan, o
+desaparecen, según lo que encuentran. Es como
+
+27
+00:01:33,027 --> 00:01:34,630
+hacerle una ecografía a la Tierra.
+
+28
+00:01:34,780 --> 00:01:38,586
+Así descubrimos que el centro es una bola
+de hierro, tan caliente como la superficie
+
+29
+00:01:38,596 --> 00:01:41,420
+del Sol. Y que a su alrededor
+hay un mar de metal líquido.
+
+30
+00:01:41,570 --> 00:01:45,821
+Ese calor es el motor de todo. Sin él no
+habría placas en movimiento, ni montañas,
+
+31
+00:01:45,830 --> 00:01:49,440
+ni terremotos. Seríamos un planeta
+quieto, y probablemente sin vida.
+
+32
+00:01:50,983 --> 00:01:54,393
 El problema está en los bordes, donde
 una placa se encuentra con otra.
 
-21
-00:01:49,255 --> 00:01:52,874
+33
+00:01:54,553 --> 00:01:56,832
 Allí hay grietas enormes
 llamadas fallas. Y sus
 
-22
-00:01:52,874 --> 00:01:56,492
+34
+00:01:56,842 --> 00:01:59,813
 paredes no son lisas: son
 ásperas, y se traban.
 
-23
-00:01:57,442 --> 00:02:00,557
+35
+00:01:59,973 --> 00:02:02,208
 Las placas siguen
 empujando, pero el borde no
 
-24
-00:02:00,557 --> 00:02:03,810
+36
+00:02:02,218 --> 00:02:04,763
 se mueve. ¿Qué pasa
 entonces? La roca se dobla.
 
-25
-00:02:04,760 --> 00:02:08,103
+37
+00:02:04,923 --> 00:02:07,037
 Sí, la roca se dobla.
 Haz la prueba con una
 
-26
-00:02:08,103 --> 00:02:12,690
+38
+00:02:07,047 --> 00:02:10,013
 regla de plástico: la vas
 curvando, y va guardando energía.
 
-27
-00:02:13,640 --> 00:02:17,899
+39
+00:02:10,163 --> 00:02:13,653
 Puedes seguir y seguir. Hasta que
 en un momento, se suelta de golpe.
 
-28
-00:02:18,849 --> 00:02:21,735
+40
+00:02:13,803 --> 00:02:15,687
 Eso es un terremoto. Décadas o siglos
 
-29
-00:02:21,735 --> 00:02:25,479
+41
+00:02:15,697 --> 00:02:18,283
 de empuje acumulado,
 liberados en unos segundos.
 
-30
-00:02:26,429 --> 00:02:32,514
+42
+00:02:18,443 --> 00:02:22,483
 No es que la Tierra se enoje. Es que venía
 aguantando desde hacía muchísimo tiempo.
 
-31
-00:02:35,366 --> 00:02:41,433
+43
+00:02:24,016 --> 00:02:27,902
 El lugar donde empieza la rotura, allá
 abajo, se llama hipocentro. Y el punto de la
 
-32
-00:02:41,433 --> 00:02:45,015
+44
+00:02:27,912 --> 00:02:30,396
 superficie que está justo
 encima es el epicentro.
 
-33
-00:02:45,965 --> 00:02:51,285
+45
+00:02:30,556 --> 00:02:34,273
 Desde ahí salen ondas en todas direcciones,
 como cuando tiras una piedra a un
 
-34
-00:02:51,285 --> 00:02:53,703
+46
+00:02:34,283 --> 00:02:36,206
 estanque. Pero a través de la roca.
 
-35
-00:02:54,653 --> 00:03:00,579
+47
+00:02:36,366 --> 00:02:40,250
 Las primeras en llegar son las ondas P.
 Viajan a unos seis kilómetros por segundo, y
 
-36
-00:03:00,579 --> 00:03:03,048
+48
+00:02:40,260 --> 00:02:42,066
 suelen sentirse como un golpe seco.
 
-37
-00:03:03,998 --> 00:03:07,710
+49
+00:02:42,216 --> 00:02:44,906
 Detrás vienen las ondas
 S. Son más lentas, pero
 
-38
-00:03:07,710 --> 00:03:11,421
+50
+00:02:44,916 --> 00:02:47,646
 sacuden de lado a lado,
 y hacen mucho más daño.
 
-39
-00:03:12,371 --> 00:03:15,062
+51
+00:02:47,806 --> 00:02:49,485
 Y esa diferencia es un regalo. Porque
 
-40
-00:03:15,062 --> 00:03:18,480
+52
+00:02:49,495 --> 00:02:51,986
 entre unas y otras puede
 haber varios segundos.
 
-41
-00:03:19,430 --> 00:03:22,358
+53
+00:02:52,146 --> 00:02:54,281
 Hay sistemas que detectan
 las primeras ondas y
 
-42
-00:03:22,358 --> 00:03:25,795
+54
+00:02:54,291 --> 00:02:56,836
 mandan una alerta antes de
 que lleguen las peligrosas.
 
-43
-00:03:26,745 --> 00:03:32,783
+55
+00:02:56,986 --> 00:03:00,932
 En Ciudad de México o en Japón, eso puede
 dar desde unos segundos hasta un minuto.
 
-44
-00:03:32,783 --> 00:03:36,171
+56
+00:03:00,942 --> 00:03:03,446
 Alcanza para salir, o
 para ponerse a cubierto.
 
-45
-00:03:38,533 --> 00:03:44,635
+57
+00:03:04,633 --> 00:03:08,745
 Si vives en una zona sísmica, comparte
 este video con tu familia, dale me gusta y
 
-46
-00:03:44,635 --> 00:03:49,381
+58
+00:03:08,755 --> 00:03:11,983
 suscríbete. Ahora viene un número
 que casi todos entienden mal.
 
-47
-00:03:52,233 --> 00:03:57,523
+59
+00:03:13,693 --> 00:03:17,373
 Hablo de la magnitud. ¿Cuánto más fuerte
 es un terremoto de siete que uno de seis?
 
-48
-00:03:58,473 --> 00:04:03,673
+60
+00:03:17,523 --> 00:03:20,873
 No es un poquito más. Libera unas
 treinta y dos veces más energía.
 
-49
-00:04:04,623 --> 00:04:09,337
+61
+00:03:21,033 --> 00:03:24,413
 Y uno de ocho, comparado con uno
 de seis, unas mil veces más.
 
-50
-00:04:10,287 --> 00:04:15,878
+62
+00:03:24,573 --> 00:03:28,155
 El más grande que se haya medido ocurrió
 en Valdivia, Chile, en mil novecientos
 
-51
-00:04:15,878 --> 00:04:19,205
+63
+00:03:28,165 --> 00:03:30,833
 sesenta. Tuvo una magnitud
 de nueve coma cinco.
 
-52
-00:04:20,155 --> 00:04:26,727
+64
+00:03:30,993 --> 00:03:35,058
 La falla se rompió a lo largo de casi mil
 kilómetros. Y sus olas cruzaron el océano
 
-53
-00:04:26,727 --> 00:04:29,102
+65
+00:03:35,068 --> 00:03:36,793
 Pacífico hasta llegar a Japón.
 
-54
-00:04:30,052 --> 00:04:36,362
+66
+00:03:36,943 --> 00:03:40,890
 Pero la magnitud no lo dice todo. También
 importa la profundidad, la distancia, y el
 
-55
-00:04:36,362 --> 00:04:38,766
+67
+00:03:40,900 --> 00:03:42,463
 suelo sobre el que está tu casa.
 
-56
-00:04:39,716 --> 00:04:42,708
+68
+00:03:42,623 --> 00:03:44,237
 Un terreno blando, como el fondo de un
 
-57
-00:04:42,708 --> 00:04:47,588
+69
+00:03:44,247 --> 00:03:47,513
 antiguo lago, amplifica el
 movimiento, como si fuera gelatina.
 
-58
-00:04:50,433 --> 00:04:53,052
+70
+00:03:49,049 --> 00:03:53,143
+¿Y solo tiembla la Tierra? ¡Para nada! Los
+astronautas dejaron aparatos en la Luna,
+
+71
+00:03:53,154 --> 00:03:55,280
+y descubrieron que
+también tiene temblores.
+
+72
+00:03:55,439 --> 00:03:57,959
+Allá los sacudones pueden
+durar más de diez minutos,
+
+73
+00:03:57,969 --> 00:04:00,719
+porque la roca está seca,
+y vibra como una campana.
+
+74
+00:04:00,869 --> 00:04:03,454
+En Marte, una sonda llamada
+InSight registró más
+
+75
+00:04:03,464 --> 00:04:06,609
+de mil trescientos martemotos,
+en cuatro años de escucha.
+
+76
+00:04:06,769 --> 00:04:10,585
+Y a veces, los que hacemos temblar el
+suelo somos nosotros. Un estadio lleno,
+
+77
+00:04:10,596 --> 00:04:13,840
+saltando con un gol, aparece
+clarito en los aparatos cercanos.
+
+78
+00:04:13,989 --> 00:04:17,960
+Tranquilo: es un cosquilleo. Harían falta
+muchísimos más saltos para igualar a un
+
+79
+00:04:17,971 --> 00:04:21,559
+terremoto de verdad. Pero demuestra
+lo sensibles que son esos aparatos.
+
+80
+00:04:23,116 --> 00:04:25,000
 ¿Y dónde tiembla más? Si marcas en un
 
-59
-00:04:53,052 --> 00:04:57,724
+81
+00:04:25,010 --> 00:04:28,536
 mapa todos los terremotos grandes,
 aparece un dibujo sorprendente.
 
-60
-00:04:58,674 --> 00:05:01,496
+82
+00:04:28,686 --> 00:04:30,696
 Casi todos siguen los
 bordes de las placas,
 
-61
-00:05:01,496 --> 00:05:04,909
+83
+00:04:30,706 --> 00:04:32,996
 como si alguien los hubiera
 trazado con un marcador.
 
-62
-00:05:05,859 --> 00:05:12,794
+84
+00:04:33,146 --> 00:04:37,233
 El borde más famoso rodea el océano Pacífico.
 Va desde Chile hasta Alaska, baja por
 
-63
-00:05:12,794 --> 00:05:15,301
+85
+00:04:37,243 --> 00:04:38,866
 Japón y llega a Nueva Zelanda.
 
-64
-00:05:16,251 --> 00:05:19,222
+86
+00:04:39,016 --> 00:04:41,081
 Lo llaman el cinturón
 de fuego, y ahí ocurren
 
-65
-00:05:19,222 --> 00:05:22,919
+87
+00:04:41,091 --> 00:04:43,796
 unos cuatro de cada cinco de
 los terremotos más grandes.
 
-66
-00:05:23,869 --> 00:05:29,318
+88
+00:04:43,946 --> 00:04:47,994
 Cuando la rotura ocurre bajo el mar, el
 fondo puede levantarse de golpe y empujar
 
-67
-00:05:29,318 --> 00:05:31,336
+89
+00:04:48,004 --> 00:04:49,486
 toda el agua que tiene encima.
 
-68
-00:05:32,286 --> 00:05:35,619
+90
+00:04:49,636 --> 00:04:51,746
 Así nace un tsunami.
 En mar abierto casi no
 
-69
-00:05:35,619 --> 00:05:39,108
+91
+00:04:51,756 --> 00:04:54,226
 se nota, pero viaja tan
 rápido como un avión.
 
-70
-00:05:40,058 --> 00:05:46,479
+92
+00:04:54,376 --> 00:04:58,176
 Al llegar a la costa se frena, y toda
 esa agua se amontona en una ola enorme.
 
-71
-00:05:47,429 --> 00:05:52,910
+93
+00:04:58,326 --> 00:05:01,592
 Y los temblores no son algo excepcional:
 en el mundo hay cientos de temblores
 
-72
-00:05:52,910 --> 00:05:56,256
+94
+00:05:01,602 --> 00:05:04,166
 pequeños cada día. La
 mayoría, ni los sentimos.
 
-73
-00:05:59,100 --> 00:06:04,048
+95
+00:05:05,716 --> 00:05:07,821
+Pero los terremotos no
+solo destruyen. También
+
+96
+00:05:07,831 --> 00:05:10,296
+construyen, y a lo
+grande. Mira el Himalaya.
+
+97
+00:05:10,446 --> 00:05:14,240
+Hace unos cincuenta millones de años, India,
+que venía viajando sola por el océano,
+
+98
+00:05:14,250 --> 00:05:16,296
+chocó contra Asia. Y sigue empujando.
+
+99
+00:05:16,446 --> 00:05:20,512
+Es como un choque de autos en cámara
+lentísima: el metal se arruga, y se levanta.
+
+100
+00:05:20,522 --> 00:05:23,246
+Esa chapa arrugada son las
+montañas más altas del mundo.
+
+101
+00:05:23,406 --> 00:05:27,330
+¿La prueba? En la cima del Everest hay
+restos de animales marinos. Esa roca fue,
+
+102
+00:05:27,340 --> 00:05:29,186
+alguna vez, el fondo de un mar.
+
+103
+00:05:29,336 --> 00:05:33,527
+Cada gran terremoto es un pasito más. En
+Nepal, en dos mil quince, una zona cercana
+
+104
+00:05:33,537 --> 00:05:36,906
+a la capital subió alrededor de
+un metro, en menos de un minuto.
+
+105
+00:05:37,056 --> 00:05:40,583
+Y las montañas frenan las nubes, guardan
+la nieve y alimentan los ríos de los que
+
+106
+00:05:40,593 --> 00:05:42,196
+beben millones de personas.
+
+107
+00:05:42,356 --> 00:05:46,238
+La misma fuerza que nos asusta es la que le
+da forma al mundo. Sin ella, la lluvia y
+
+108
+00:05:46,248 --> 00:05:49,016
+el viento habrían dejado el
+planeta plano hace mucho tiempo.
+
+109
+00:05:50,550 --> 00:05:52,656
+Entonces, ¿por qué en un
+mismo barrio un edificio
+
+110
+00:05:52,666 --> 00:05:54,610
+se cae, y el de al lado queda en pie?
+
+111
+00:05:54,760 --> 00:05:58,425
+Piensa en un columpio. Si empujas en el
+momento justo, con muy poca fuerza llega
+
+112
+00:05:58,435 --> 00:06:01,880
+altísimo. No hace falta ser fuerte,
+hace falta acertar el ritmo.
+
+113
+00:06:02,030 --> 00:06:05,782
+Con los edificios pasa igual. Cada uno
+tiene su propio ritmo. Si el suelo se mueve
+
+114
+00:06:05,792 --> 00:06:08,340
+justo a ese ritmo, la
+sacudida crece y crece.
+
+115
+00:06:08,500 --> 00:06:12,455
+Se llama resonancia. En el terremoto de
+México de mil novecientos ochenta y cinco,
+
+116
+00:06:12,465 --> 00:06:16,530
+los más castigados fueron los edificios
+medianos, de entre seis y quince pisos.
+
+117
+00:06:16,690 --> 00:06:20,545
+Muchas casas bajas y varias torres altas
+resistieron. El suelo había elegido su
+
+118
+00:06:20,555 --> 00:06:22,667
+víctima por el tamaño. No por lo viejo, ni
+
+119
+00:06:22,677 --> 00:06:25,099
+por lo pobre, ni por
+lo feo: por el tamaño.
+
+120
+00:06:25,250 --> 00:06:28,816
+Por eso los ingenieros inventaron trucos
+geniales. Uno es apoyar el edificio sobre
+
+121
+00:06:28,826 --> 00:06:31,690
+enormes bloques de goma,
+como si llevara zapatillas.
+
+122
+00:06:31,850 --> 00:06:35,853
+Otro es colgar un péndulo gigante en lo
+más alto. En una torre de Taiwán hay una
+
+123
+00:06:35,863 --> 00:06:38,270
+bola de acero de más de
+seiscientas toneladas.
+
+124
+00:06:38,420 --> 00:06:40,468
+Cuando la torre se va hacia
+un lado, la bola tira
+
+125
+00:06:40,478 --> 00:06:43,670
+hacia el otro. Y el edificio,
+en vez de caerse, baila.
+
+126
+00:06:45,216 --> 00:06:48,566
 La gran pregunta: ¿podemos predecirlos?
 La respuesta honesta es no.
 
-74
-00:06:04,998 --> 00:06:08,545
+127
+00:06:48,726 --> 00:06:50,645
 Nadie en el mundo puede decirte el día, la
 
-75
-00:06:08,545 --> 00:06:12,766
+128
+00:06:50,655 --> 00:06:53,226
 hora y el lugar. Si alguien
 lo asegura, desconfía.
 
-76
-00:06:13,716 --> 00:06:16,413
+129
+00:06:53,386 --> 00:06:55,020
 Lo que sí podemos saber es dónde son
 
-77
-00:06:16,413 --> 00:06:20,234
+130
+00:06:55,030 --> 00:06:57,956
 más probables. Y ahí está
 la clave: construir bien.
 
-78
-00:06:21,184 --> 00:06:24,845
+131
+00:06:58,106 --> 00:07:00,336
 Un edificio preparado
 no es más rígido, sino
 
-79
-00:06:24,845 --> 00:06:28,340
+132
+00:07:00,346 --> 00:07:02,996
 más flexible. Se balancea, pero no se cae.
 
-80
-00:06:29,290 --> 00:06:32,176
+133
+00:07:03,156 --> 00:07:05,033
 ¿Y tú qué puedes hacer? Si te sorprende
 
-81
-00:06:32,176 --> 00:06:36,764
+134
+00:07:05,043 --> 00:07:08,896
 adentro, recuerda tres palabras:
 agáchate, cúbrete y agárrate.
 
-82
-00:06:37,714 --> 00:06:41,735
+135
+00:07:09,046 --> 00:07:11,891
 Ponte debajo de una mesa
 firme, lejos de las ventanas.
 
-83
-00:06:41,735 --> 00:06:45,534
+136
+00:07:11,901 --> 00:07:14,686
 No corras por las escaleras,
 y no uses el ascensor.
 
-84
-00:06:46,484 --> 00:06:52,630
+137
+00:07:14,836 --> 00:07:18,190
 Y si estás en la costa y el temblor es
 muy fuerte o muy largo, no esperes ningún
 
-85
-00:06:52,630 --> 00:06:54,781
+138
+00:07:18,200 --> 00:07:19,966
 aviso: vete a un lugar alto.
 
-86
-00:06:55,731 --> 00:06:59,366
+139
+00:07:20,126 --> 00:07:22,648
 En cada zona hay indicaciones
 propias. Averigua cuáles
 
-87
-00:06:59,366 --> 00:07:02,127
+140
+00:07:22,658 --> 00:07:24,706
 son las de la tuya antes de necesitarlas.
 
-88
-00:07:04,966 --> 00:07:06,436
+141
+00:07:26,250 --> 00:07:27,419
 Hagamos un repaso.
 
-89
-00:07:07,386 --> 00:07:10,322
+142
+00:07:27,580 --> 00:07:29,659
 Uno. La superficie de
 la Tierra está partida
 
-90
-00:07:10,322 --> 00:07:13,591
+143
+00:07:29,670 --> 00:07:32,099
 en placas que se mueven
 unos centímetros por año.
 
-91
-00:07:14,541 --> 00:07:17,630
+144
+00:07:32,250 --> 00:07:34,615
 Dos. En los bordes se traban, la roca se
 
-92
-00:07:17,630 --> 00:07:21,259
+145
+00:07:34,625 --> 00:07:37,270
 dobla, y cuando se suelta,
 eso es un terremoto.
 
-93
-00:07:22,209 --> 00:07:28,051
+146
+00:07:37,420 --> 00:07:41,840
 Y tres. No se pueden predecir, pero sí
 podemos prepararnos. Y eso salva vidas.
 
-94
-00:07:29,001 --> 00:07:34,356
+147
+00:07:42,000 --> 00:07:45,701
 Esa misma fuerza que a veces nos asusta
 levantó las montañas y dio forma a los
 
-95
-00:07:34,356 --> 00:07:39,024
+148
+00:07:45,711 --> 00:07:48,979
 continentes. Vivimos en un planeta
 que todavía está en construcción.
 
-96
-00:07:39,974 --> 00:07:46,205
+149
+00:07:49,140 --> 00:07:53,457
 Si te gustó, dale me gusta, compártelo
 y suscríbete. Y cuéntanos: ¿alguna vez
 
-97
-00:07:46,205 --> 00:07:49,118
+150
+00:07:53,467 --> 00:07:55,289
 sentiste un temblor? ¿Dónde estabas?
 
-98
-00:07:50,068 --> 00:07:56,981
+151
+00:07:55,440 --> 00:07:59,551
 En el próximo episodio, algo que está en
 todas partes y nadie ha visto: la materia
 
-99
-00:07:56,981 --> 00:08:01,281
+152
+00:07:59,561 --> 00:08:02,870
 oscura. Hasta entonces. Y
 recuerda: ahora lo sabes.
